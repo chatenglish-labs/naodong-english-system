@@ -1,197 +1,236 @@
-[000-000] 第7笑
-[001-001] 脑洞* レibali / 8已送入 / 霜7無
-[002-002] $已送 / 强酵字习系飲 / 勷笑
-[003-003] 立100个关卡 / 葡笑
-[004-004] 通过100个关卡
-[005-005] 脑洞部k biiali / 实现从零到用英语无障碍交流」
-[006-006] 实现从零到用英语无障碍交流
-[007-007] 脑洞鄂* bibi / ⑥ ENGLISH LEARNNG SYSTE / 实现从零到用英语无障碍交流_
-[008-008] O ENGLISH LEARNING SYSTEM / 并回到现实世界 / 间 STATUS / ACTWE
-[009-009] 脑硐部长/ / TENGLISH LEARNING SYSTEM / 现在开始第1关 / STATUS / ACTIVE
-[010-010] ENGLISH LEARNING SYSTEM / 现在开始第1关 / STATUS / ACTIVE
-[011-011] 好
-[012-012] ENGLISH LEARNING SYSTEM / 等 等 / STATUS /ACTIVE
-[013-014] ENGLISH LEARNING SYSTEM / 经过我扫描发现你是零基础 / STATUS /ACTIVE
-[015-016] ENGLISH LEARNING SYSTEM / 还不能开始第1关 / STATUS / ACTIVE
-[017-019] ENGLISH LEARNING SYSTEM / STATUS /ACTIVE
-[020-020] ENGLISH LEARNING SYSTEM / STATUS / ACTIVE
-[021-022] 但我不是零基础啊
-[023-023] ENGLISH LEARNING SYSTEM / 你是 / STATUS /ACTIVE
-[024-025] 我不是，我只是英语差
-[027-027] ENGLISHLEARNING SYSTEM / 那这是什么意思？ / come go yes / no / STATUS /ACTIVE
-[028-030] 来是come 去是go 点头yes 摇头no
-[031-031] 脑銅部長 / IENGLISH LEARNING SYSTEM / 这句话怎么往下接 / How are you？ / STATUS / ACTIVE
-[033-033] I'm fine,thank you
-[034-034] and you？
-[035-035] ENGLISH LEARNING SYSTEM / 搞错了 / STATUS / ACTIVE
-[036-036] 脑湖醫长 / ENGLISH LEARNING SYSTEM / 你还真不是零基础 / STATUS / ACTIVE
-[037-037] ENGLISH LEARNING SYSTEM / 你还真不是零基础 / STATUS / ACTIVE
-[039-039] ENGLISHLEARNING SYSTEM / 现在开始第1关 / STATUS / ACTIVE
-[040-040] 请观看本关小短片 / 脑部张
-[041-041] 脑部张 / 请观看本关小短片 / www
-[042-042] 脑酮农 / ENGL / 会用英语说出短片中所有台词就能通过本关
-[043-046] ENGL / 会用英语说出短片中所有台词就能通过本关
-[047-047] 脑洞來
-[048-048] 脑洞部來
-[050-050] 脑桐部長 / ENGL / 嗨你叫什么名字 / STATUS
-[051-051] ENGL / STATUS / 嗨你叫什么名字
-[052-052] 脳部長 / ENGL / 我的名字叫丹尼
-[053-053] 脳部长 / ENGL / 你呢
-[054-054] ENGL / 我叫奥利
-[055-055] 脑報部來 / ENGL / 很高兴认识你 / STATUS
-[056-056] ENGL / STATUS / 滷桐部來 / 我也很高兴认识你
-[057-057] ENGL / STATUS / 脳部長 / 我也很高兴认识你
-[058-058] 脑關部來 / ENGL / 我们能加个微信吗
-[059-059] 脑朝部 / ENGL / 我们能加个微信吗
-[060-060] 脑桐部 / 我没有微信 / STATUS
-[061-061] NG
-[062-062] ENGL / 滷桐部來 / 哦那算了 / www
-[063-063] 口 STATUS
-[064-064] 脑銅部 / ENGL / 啊我现在就下载
-[065-065] STATUS
-[066-066] 脑銅部長 / ENGL / 太好了我扫你吧 / STATUS
-[067-067] 脑桐部來 / ENGL / 这是你的头像吗真可爱
-[068-068] 脑關部來 / ENGL / 这是你的头像吗真可爱 / STATUS
-[069-069] 脑桐部张 / ENGL / 这是你的头像吗真可爱 / STATUS
-[070-070] 脑銅部 / ENG / 谢谢你的头像也很帅
-[071-071] 脑銅部长 / ENGI / 谢谢你的头像也很帅 / STATUS
-[073-073] 脑銅部長 / ENGL / 现在我们是朋友了
-[074-074] 脑關部 / ENGL / 也是室友
-[075-075] 口 STATU
-[076-076] 口 STATUS
-[077-079] ENGI / 请逐可说出短片中英文台词 / STATUS
-[080-080] 脑銅部長 / ENGL / 嗨你叫什么名字
-[081-081] ENGL / STATUS / 嗨你叫什么名字
-[082-083] ENGL / ！提示单词 / namelname］n.字 / 嗨你叫什么名字
-[085-085] 这我会啊
-[086-086] ENGLISH LEARNING SYSTEM / 我提示我 / STATUS / RUNNING / 滷銅部長 / 你说你时 / 少管我
-[087-088] ENGLISH LEARNING SYSTEM / 我提示我 / STATUS /RUNNING / 脳洞部长 / 你说你邮 / 少管我
-[090-092] O ENGL / STATUS / ！提示单词 / n.字 name iname］ / 嗨你叫什么名字 / www
-[093-094] What's your name？
-[095-095] 脳部长 / ENGL / Hi！
-[096-096] 脳部长 / ENGL / What's your name？
-[097-097] ENGL / 脳有部！ / 我的名字叫丹尼，你呢 / www
-[098-098] ENGL / 我的名字叫丹尼，你呢
-[099-099] ENGL / ！提示单词 / 丹尼 Dannyideenil / 我的名字叫丹尼，你呢 / STATUS
+[0-0] 第1笑 / 脑洞部长 bilfbaili
+[1-1] 脑洞* レibali / 8已送入 / 霜7無
+[2-2] 脑洞部长 bilbii / $已送 / 强酵字习系飲 / 勷笑
+[3-3] 脑洞部长.bilbili / 立100个关卡 / 葡笑
+[4-4] 脑洞部长 Lilibali / 通过100个关卡
+[5-5] 脑洞部k biiali / 实现从零到用英语无障碍交流」
+[6-6] 脑洞部长 bifpii / 实现从零到用英语无障碍交流
+[7-7] 脑洞鄂* bibi / ⑥ ENGLISH LEARNNG SYSTE / 实现从零到用英语无障碍交流_
+[8-8] 脑洞部长 bil bii / O ENGLISH LEARNING SYSTEM / 并回到现实世界 / 间 STATUS / ACTWE
+[9-9] 脑硐部长/ / TENGLISH LEARNING SYSTEM / 现在开始第1关 / STATUS / ACTIVE
+[10-10] ENGLISH LEARNING SYSTEM / 现在开始第1关 / STATUS / ACTIVE
+[11-11] 脑洞部长 ballbil / 好
+[12-12] ENGLISH LEARNING SYSTEM / 等 等 / STATUS /ACTIVE
+[13-14] ENGLISH LEARNING SYSTEM / 经过我扫描发现你是零基础 / STATUS /ACTIVE
+[15-16] ENGLISH LEARNING SYSTEM / 还不能开始第1关 / STATUS / ACTIVE
+[17-19] ENGLISH LEARNING SYSTEM / 请先去观看脑洞部长英语零基础入门9集教程 / STATUS /ACTIVE
+[20-20] ENGLISH LEARNING SYSTEM / 请先去观看脑洞部长英语零基础入门9集教程 / STATUS / ACTIVE
+[21-21] 脑洞部长 bil bii / 但我不是零基础啊
+[22-22] 脑洞部长 bilf bii / 但我不是零基础啊
+[23-23] ENGLISH LEARNING SYSTEM / 你是 / STATUS /ACTIVE
+[24-25] 脑洞部长 Bil bii / 我不是，我只是英语差
+[26-26] 脑洞部长 Bil bii
+[27-27] ENGLISHLEARNING SYSTEM / 那这是什么意思？ / come go yes / no / STATUS /ACTIVE
+[28-28] 脑洞部长 babili / 来是come 去是go 点头yes 摇头no
+[29-29] 脑洞部长 baibili / 来是come 去是go 点头yes 摇头no
+[30-30] 脑洞部长 bilbii / 来是come 去是go 点头yes 摇头no
+[31-31] 脑銅部長 / IENGLISH LEARNING SYSTEM / 这句话怎么往下接 / How are you？ / STATUS / ACTIVE
+[33-33] 脑洞部长 Bil Bi / I'm fine,thank you
+[34-34] and you？ / 脑洞部长 bil bii
+[35-35] ENGLISH LEARNING SYSTEM / 搞错了 / STATUS / ACTIVE
+[36-36] 脑湖醫长 / ENGLISH LEARNING SYSTEM / 你还真不是零基础 / STATUS / ACTIVE
+[37-37] ENGLISH LEARNING SYSTEM / 你还真不是零基础 / STATUS / ACTIVE
+[38-38] 脑洞部长 Bilf bii
+[39-39] ENGLISHLEARNING SYSTEM / 现在开始第1关 / STATUS / ACTIVE
+[40-40] 请观看本关小短片 / 脑部张
+[41-41] 脑部张 / 请观看本关小短片 / www
+[42-42] 脑酮农 / ENGL / 会用英语说出短片中所有台词就能通过本关
+[43-44] ENGL / 会用英语说出短片中所有台词就能通过本关
+[45-46] ENGL / 脑洞部长 / 会用英语说出短片中所有台词就能通过本关
+[47-47] 脑洞來
+[48-48] 脑洞部來
+[50-50] 脑桐部長 / ENGL / 嗨你叫什么名字 / STATUS
+[51-51] ENGL / STATUS / 嗨你叫什么名字
+[52-52] 脳部長 / ENGL / 我的名字叫丹尼
+[53-53] 脳部长 / ENGL / 你呢
+[54-54] ENGL / 我叫奥利
+[55-55] 脑報部來 / ENGL / 很高兴认识你 / STATUS
+[56-56] ENGL / STATUS / 滷桐部來 / 我也很高兴认识你
+[57-57] ENGL / STATUS / 脳部長 / 我也很高兴认识你
+[58-58] 脑關部來 / ENGL / 我们能加个微信吗
+[59-59] 脑朝部 / ENGL / 我们能加个微信吗
+[60-60] 脑桐部 / 我没有微信 / STATUS
+[61-61] NG
+[62-62] ENGL / 滷桐部來 / 哦那算了 / www
+[63-63] 口 STATUS
+[64-64] 脑銅部 / ENGL / 啊我现在就下载
+[65-65] STATUS
+[66-66] 脑銅部長 / ENGL / 太好了我扫你吧 / STATUS
+[67-67] 脑桐部來 / ENGL / 这是你的头像吗真可爱
+[68-68] 脑關部來 / ENGL / 这是你的头像吗真可爱 / STATUS
+[69-69] 脑桐部张 / ENGL / 这是你的头像吗真可爱 / STATUS
+[70-70] 脑銅部 / ENG / 谢谢你的头像也很帅
+[71-71] 脑銅部长 / ENGI / 谢谢你的头像也很帅 / STATUS
+[73-73] 脑銅部長 / ENGL / 现在我们是朋友了
+[74-74] 脑關部 / ENGL / 也是室友
+[75-75] 口 STATU
+[76-76] 口 STATUS
+[77-79] ENGI / 请逐可说出短片中英文台词 / STATUS
+[80-80] 脑銅部長 / ENGL / 嗨你叫什么名字
+[81-81] ENGL / STATUS / 嗨你叫什么名字
+[82-83] ENGL / ！提示单词 / namelname］n.字 / 嗨你叫什么名字
+[85-85] 这我会啊
+[86-86] ENGLISH LEARNING SYSTEM / 我提示我 / STATUS / RUNNING / 滷銅部長 / 你说你时 / 少管我
+[87-88] ENGLISH LEARNING SYSTEM / 我提示我 / STATUS /RUNNING / 脳洞部长 / 你说你邮 / 少管我
+[89-89] 脑洞部长 bil bii
+[90-92] O ENGL / STATUS / ！提示单词 / n.字 name iname］ / 嗨你叫什么名字 / www
+[93-94] 脑洞部长 bif bii / What's your name？
+[95-95] 脳部长 / ENGL / Hi！
+[96-96] 脳部长 / ENGL / What's your name？
+[97-97] ENGL / 脳有部！ / 我的名字叫丹尼，你呢 / www
+[98-98] ENGL / 我的名字叫丹尼，你呢
+[99-99] ENGL / ！提示单词 / 丹尼 Dannyideenil / 我的名字叫丹尼，你呢 / STATUS
 [100-100] ENGL / ！提示单词 / 丹尼 Danny『daenil / 我的名字叫丹尼，你呢 / STATUS
-[102-103] My name is Danny
-[104-104] And you？
+[101-101] 脑洞部长 bil bil
+[102-102] 脑洞部长 bilflbif / My name is Danny
+[103-103] 脑洞部长 bil bil / My name is Danny
+[104-104] And you？ / 脑洞部长 Bilf bili
 [105-105] 脳洞部长 / ， ENGLISH LEARNING SYSTEM / ［nerm］［Iz］ / My name is Danny. And you？ / STATUS / RUNNING / wwr
 [106-107] 脳部长 / ENGLISH LEARNING SYSTEM / ［neim］［Iz］ / My name is Danny. And you？ / P STATUS / RUNNING
 [108-109] ENGLISH LEARNING SYSTEM / ［neim］［Iz］ / My name is Danny.（Andyou？ / P STATUS / RUNNING
-[110-111] My name is Danny
+[110-110] 脑洞部长 bil bali / My name is Danny
+[111-111] 脑洞部长 Bil br / My name is Danny
 [112-112] STATUS / 脳洞部长
 [113-113] ENGL / STATUS / 滷洞啟限 / My name is Danny，
 [114-114] STATUY
 [115-115] 滷桐部長 / 我叫奥利，很高兴认识你
 [116-116] 胸洞部來 / 我叫奥利，很高兴认识你 / STATUS
 [117-118] ENGI / STATUS / 脑朝部.名F / ！提示单词 / 奥利 Ollie ［oll / 我叫奥利，很高兴认识你
-[119-119] I'm Ollie
-[120-121] Nice to meet you
+[119-119] I'm Ollie / 脑洞部长 Bil bii
+[120-120] 脑洞部长 bif bili / Nice to meet you
+[121-121] 脑洞部长 bifbir / Nice to meet you
 [122-122] 脑銅部長 / ENGLISH LEARNING SYSTEM / Nice to meet you. / V真棒！ / STATUS / RUNNING
 [123-124] 脑桐部苌 / ENGLISH LEARNING SYSTEM / Nice （to） meet you. / STATUS / RUNNING
 [125-125] 脑硐部长 / ENGLISH LEARNING SYSTEM / Nice （to meet you. / STATUS / RUNNING
-[127-127] 为什么要这么说？
-[128-130] 一会儿连起来读一会儿又轻一点的
+[126-126] 脑洞部长 Bif bii
+[127-127] 脑洞部长 bif bii / 为什么要这么说？
+[128-128] 脑洞部长 bifbi / 一会儿连起来读一会儿又轻一点的
+[129-129] 脑洞部长 ilbii / 一会儿连起来读一会儿又轻一点的
+[130-130] 脑洞部长 bifbi / 一会儿连起来读一会儿又轻一点的
 [131-132] ENGLISH LEARNING SYSTEM / 这么说比较省力气 / STATUS /RUNNING
-[133-133] 哦那不用
-[134-135] 我这人从小不爱偷懒
+[133-133] 脑洞部长 Baifbal / 哦那不用
+[134-134] 脑洞部长 Lalfbili / 我这人从小不爱偷懒
+[135-135] 脑洞部长 Bilfbif / 我这人从小不爱偷懒
 [136-136] ENGLISH LEARNING SYSTEM / STATUS / RUNNING / 脑銅部长
 [137-137] ENGLISH LEARNING SYSTEM / STATUS / RUNNING / 脳洞部长 / 可显着你了
 [138-139] ENGLISH LEARNING SYSTEM / STATUS / RUNNING / 滷洞部长 / 你真勤快
+[140-140] 脑洞部长 Bilf bir
 [141-141] ENGLISH LEARNING SYSTEM / STATUS / RUNNING / 岗铜吗了长
-[142-143] ENGLISH LEARNING SYSTEM / 如果你不学着省力气 / STATUS / RUNNING
-[144-145] ENGLISH LEARNING SYSTEM / 以后就很难听懂别人说话 / STATUS / RUNNING
+[142-143] 脑洞部长 / ENGLISH LEARNING SYSTEM / 如果你不学着省力气 / STATUS / RUNNING
+[144-145] 脑洞部长 / ENGLISH LEARNING SYSTEM / 以后就很难听懂别人说话 / STATUS / RUNNING
 [146-148] ENGLISH LEARNING SYSTEM / 因为英语就不是一个词一个词往外蹦 / STATUS / RUNNING
-[149-150] 哦好吧
-[151-151] I'm Ollie
-[152-152] Nice to meet you
+[149-149] 脑洞部长 bil bii / 哦好吧
+[150-150] 脑洞部长 Bil bii / 哦好吧
+[151-151] I'm Ollie / 脑洞部长 Bil bil
+[152-152] 脑洞部长 Bilf bif / Nice to meet you
 [153-153] ENGL / STATUS / Fm Ollie.
 [154-154] 脑洞部 / ENGL / Nice to meet you， / STATUS
 [155-155] 脳羽部長 / ENGL / 我也很高兴认识你
 [156-156] ENGL / STATUS / 滷洞部來 / 我也很高兴认识你
 [157-158] ENGL / STATUS / 脳洞部 / ！提示单词 / adv.也tooltu］ / 我也很高兴认识你
-[159-160] Nice to meet you too
+[159-159] 脑洞部长 bifbii / Nice to meet you too
+[160-160] 脑洞部长 billbali / Nice to meet you too
 [161-161] 洞部长 / ENGL / Nice to meet you too. / STATUS
 [162-162] 汗提感四 / 可 STATUS
 [163-163] 脑相部長 / ENGL / 我们能加个微信吗
 [164-164] ENGL / ！提示单词 / v.加 add ［aed］ / n.微信 Wechat rwi:tjeet］ / 我们能加个微信吗 / STATUS
 [165-165] ENGL / ！提示单词 / v.加 add ［ad］ / n.微信 Wechat rwi:tjeet］ / 我们能加个微信吗 / STATUS
 [166-168] ENGL / ！提示单词 / v.加 add fed］ / n.微信 Wechat rwi:tjeet］ / 我们能加个微信吗 / T STATUS
-[169-170] 额，Can we..
+[169-169] 额，Can we.. / 脑洞部长 Bafbii
+[170-170] 额，Can we.. / 脑洞部长 Bil bii
 [172-174] ◎ ENGLISH LEARNING SYSTEM / 提示：在社交网站上活动可以用做某事 on 某个app来表达 / 我能关注 / 你微博吗？ / STATUS / RUNNING
 [175-175] 滷铜照 ！ / ◎ ENGLISH LEARNING SYSTEM / 提示：在社交网站上活动可以用做某事 on 某个app来表达 / 我能关注 / 你微博吗？ / STATUS / RUNNING
 [176-179] OENGLISH LEARNING SYSTEM / 提示：在社交网站上活动可以用做某事 on 某个app来表达 / 我能关注 / 你微博吗？ / STATUS / RUNNING
 [180-180] 脑桐部長 / OENGLISH LEARNING SYSTEM / 提示：在社交网站上活动可以用做某事 on 某个app来表达 / 我能关注 / v.关注 / follow ［'folao］ / 你微博吗？ / n.微博 / Weibo 「'weibau］ / STATUS / RUNNING
 [181-183] 脑洞部長 / O ENGLISH LEARNING SYSTEM / 提示：在社交网站上活动可以用做某事 on 某个app来表达 / 我能关注 / v.关注 / follow ［'folao］ / 你微博吗？ / n.微博 / Weibo 「 werbau］ / STATUS / RUNNING
-[186-186] Can Ifollow you on Weibo？
-[187-187] CanIfollow you on Weibo？
-[188-188] Can Ifollow you on Weibo？
+[184-184] 脑洞部长 Bil bili
+[185-185] 脑洞部长 Bil bii
+[186-186] Can Ifollow you on Weibo？ / 脑洞部长 bifbii
+[187-187] CanIfollow you on Weibo？ / 脑洞部长 bifbii
+[188-188] Can Ifollow you on Weibo？ / 脑洞部长 bil bii
 [189-189] 脑洞部很 / ENGLISH LEARNING SYSTEM / Can I follow you on Weibo？ / V真棒！ / STATUS / RUNNING
 [190-190] ENGLISH LEARNING SYSTEM / ［kan］ Laz」 / Can I follow you on Weibo？ / STATUS / RUNNING
 [191-192] ENGLISH LEARNING SYSTEM / ［kan］［ar］ / Can I follow you on Weibo？ / STATUS / RUNNING
-[193-194] 奥，Can Ifollow you on Weibo？
+[193-193] 脑洞部长 bifbili / 奥，Can Ifollow you on Weibo？
+[194-194] 脑洞部长 bibii / 奥，Can Ifollow you on Weibo？
 [196-196] 脳有部 / O ENGLISH LEARNING SYSTEM / 提示：在社交网站上活动可以用做某事 on 某个app来表达 / 我能给你发 / 抖音私信吗？ / STATUS /RUNNING / www
 [197-198] 脳有部 / O ENGLISH LEARNING SYSTEM / 提示：在社交网站上活动可以用做某事 on 某个app来表达 / 我能给你友 / 抖音私信吗？ / STATUS /RUNNING / www
 [199-199] O ENGLISH LEARNING SYSTEM / 提示：在社交网站上活动可以用做某事 on 某个app来表达 / 我能给你友 / 抖音私信吗？ / v.私信 DM / n.抖音 Douyin ［daujin］ / STATUS /RUNNING
 [200-200] O ENGLISH LEARNING SYSTEM / 提示：在社交网站上活动可以用做某事 on 某个app来表达 / 我能给你友 / 抖音私信吗？ / v.私信 DM / n.抖音 Douyin ［daujin］ / STATUS / RUNNING
 [201-202] O ENGLISH LEARNING SYSTEM / 提示：在社交网站上活动可以用做某事 on 某个app来表达 / 我能给你发 / 抖音私信吗？ / v.私信 DM / n.抖音 / Douyin ［daujin］ / STATUS /RUNNING
-[203-204] Can IDM you on Douyin？
+[203-204] 脑洞部长 bifbii / Can IDM you on Douyin？
 [205-205] 脑桐部 / O ENGLISH LEARNING SYSTEM / 提示：在社交网站上活动可以用做某事 on 某个app来表达 / 我能给你发 / 抖音私信吗？ / v.私信 DM / n.抖音 / Douyin ［daujrn］ / Can IDM you on Douyin？ / STATUS /RUNNING
-[206-207] DM是私信的意思吗？
-[208-208] 就直接这么说？
+[206-206] 脑洞部长 bifbili / DM是私信的意思吗？
+[207-207] 脑洞部长 bil bii / DM是私信的意思吗？
+[208-208] 脑洞部长 Bil bii / 就直接这么说？
 [209-209] 脑洞部來 / O ENGLISH LEARNING SYSTEM / 提示：在社交网站上活动可以用做某事 on 某个app来表达 / 我能给你发 / 抖音私信吗？ / v.私信 DM / n.抖音 Douyin ［daujin］ / STATUS /RUNNING
 [210-210] O ENGLISH LEARNING SYSTEM / 提示：在社交网站上活动可以用做某事 on 某个app来表达 / 我能给你发 / 抖音私信吗？ / v.私信 DM / n.抖音 Douyin ［daujin］ / DM是 Direct MessageB缩与 / ［da'rekt 'mesid3］ / STATUS /RUNNING
 [211-215] O ENGLISH LEARNING SYSTEM / 提示：在社交网站上活动可以用做某事 on 某个app来表达 / 我能给你发 / 抖音私信吗？ / v.私信 / DM / n.抖音 / Douyin ［daujin］ / DM是 Direct MessageB缩与 / ［da'rekt 'mesid3］ / STATUS / RUNNING / www
 [216-216] O ENGLISH LEARNING SYSTEM / 提示：在社交网站上活动可以用做某事 on 某个app来表达 / （我能加你QQ吗？ / STATUS / RUNNING
 [217-218] 滷桐部來 / O ENGLISH LEARNING SYSTEM / 提示：在社交网站上活动可以用做某事 on 某个app来表达 / 我能加你QQ吗？ / v.加 ada laed］ / STATUS / RUNNING
-[220-221] Canladd you on QQ？
+[219-219] 脑洞部长 Bilf bii
+[220-220] 脑洞部长 il bir / Canladd you on QQ？
+[221-221] 脑洞部长 bilfbif / Canladd you on QQ？
 [223-224] ENGLISH LEARNING SYSTEM / Can l addyou on Oo？ / 间 STATUS/ RUNNING
-[226-227] Canladd you on QQ？
+[226-226] 脑洞部长 Bif bii / Canladd you on QQ？
+[227-227] 脑洞部长 Bilf bii / Canladd you on QQ？
 [228-228] 脳洞部良 / ◎ ENGLISH LEARNING SYSTEM / 提示：在社交网站上活动可以用做某事 on 某个app来表达 / （我能加你QQ吗？ / v.J aad ［ad］ / Can l add you on QQ？ / STATUS / RUNNING / KTTITL
-[229-230] 那我能不能说
-[231-232] Can we add each other on QQ？
-[233-234] 把彼此加上
+[229-229] 那我能不能说 / 脑洞部长 Bilf bilr
+[230-230] 那我能不能说 / 脑洞部长 bilf bilr
+[231-231] Can we add each other on QQ？ / 脑洞部长 bifbii
+[232-232] 脑洞部长 bilbii / Can we add each other on QQ？
+[233-233] 把彼此加上 / 脑洞部长 bafbili
+[234-234] 把彼此加上 / 脑洞部长 Bil bii
 [235-235] 脑有部 / ENGLISH LEARNING SYSTEM / 可以听懂 / 但你上一种说法更常见 / STATUS /RUNNING
 [236-237] ENGLISH LEARNING SYSTEM / 可以听懂 / STATUS / RUNNING / 滷桐部來 / 但你上一种说法更常见
 [238-238] 脑硐部長 / ENGL / 我们能加个微信吗
 [239-239] 脑銅部 / ENGI / 我们能加个微信吗 / STATUS
-[240-240] Can ladd you on Wechat？
-[241-241] Can l add you on WeChat？
+[240-240] 脑洞部长 bifpii / Can ladd you on Wechat？
+[241-241] 脑洞部长 baibali / Can l add you on WeChat？
 [242-242] 脳洞部长 / ENGL / Can ladd you on Wechat！
 [243-243] 脳洞部长 / ENGI / Can ladd you on Wechat？
 [244-244] 脑相部快 / ENGL / 我没有微信
-[246-247] Idon't have WeChat
+[246-246] 脑洞部长 Bilf bif / Idon't have WeChat
+[247-247] 脑洞部长 bifbi / Idon't have WeChat
 [248-248] 脑銅部长 / ENGLISH LEARNING SYSTEM / I don't have WeChat. / V真棒！ / P STATUS / RUNNING
 [249-250] ENGLISH LEARNING SYSTEM / I don'tthave Wechat. / STATUS / RUNNING
-[252-253] Idon't have WeChat
+[252-252] 脑洞部长 bifbi / Idon't have WeChat
+[253-253] 脑洞部长 bifbil / Idon't have WeChat
 [254-254] 滷桐部 / ENGL / I don't have Wechat
-[255-255] ENGL / I don't have Wechat.
+[255-255] 脑洞部长 / ENGL / I don't have Wechat.
 [256-256] 脑洞醫 / ENGL / 哦那算了 / STATUS
 [257-257] 脑桐部來 / ENGL / 哦那算了 / STATUS
 [258-258] 脑相部快， / ENGL / ！提示单词 / 那么 then iten］ / 尊了 never mind inevo marndl / 哦那算了 / STATUS
 [259-260] 脑相部快， / ENGL / ！提示单词 / 那么 then iten］ / 尊了 never mindinevo marndl / 哦那算了 / STATUS
 [261-261] 脑桐部快 ， / ENGL / ！提示单词 / 那么 then lten］ / 尊了 never mind inevo marnd］ / 哦那算了 / STATUS
-[262-264] 奥，then never mind
+[262-262] 脑洞部长 Bilfbif / 奥，then never mind
+[263-263] 脑洞部长 Bil bf / 奥，then never mind
+[264-264] 脑洞部长 bil bali / 奥，then never mind
 [265-265] 这铜部 / ENGLISH LEARNING SYSTEM / 先说never mind 英语喜欢先说重点 / STATUS /RUNNING
 [266-267] ENGLISH LEARNING SYSTEM / 先说never mind 英语喜欢先说重点 / STATUS / RUNNING
-[269-270] Never mind then
+[269-269] 脑洞部长 Bil bil / Never mind then
+[270-270] 脑洞部长 Bil Df / Never mind then
 [271-272] ENGLISH LEARNING SYSTEM / Never mind then. / P STATUS / RUNNING
 [273-273] ENGLISH LEARNING SYSTEM / Never mind then. / STATUS / RUNNING
 [274-274] Oh
-[275-275] Never mind then
+[275-275] 脑洞部长 bilf bii / Never mind then
 [276-276] ENG
 [277-277] 厨洞腎陉 / ENGL / STATUS / Oh, never mind then，
 [279-279] 胸銅部起 / ENG / 啊我现在就下載
 [280-280] 脑銅部 / ENGI / ！提示单词 / V.下载 downloadi daon laod］ / 啊我现在就下载 / STATUS
 [281-281] 脑朝部R ，编 / ENGL / ！提示单词 / v.下载 downloadi daonlaod］ / 啊我现在就下载 / STATUS
 [282-282] 脑朝部R ，编 / ENGL / ！提示单词 / v.下载 downloadidaon laod］ / 啊我现在就下载 / STATUS
-[286-287] Idownload now
+[283-283] 脑洞部长 Bil bii
+[286-286] 脑洞部长 Bif bir / Idownload now
+[287-287] 脑洞部长 Bil bii / Idownload now
 [289-289] 脳洞部长 / ENGLISH LEARNING SYSTEM / download 什么？ / STATUS / RUNNING
-[290-291] download Wechat
+[290-290] 脑洞部长 bilf br / download Wechat
+[291-291] 脑洞部长 bilf bii / download Wechat
 [292-295] ENGLISH LEARNING SYSTEM / 前面已经提过Wechat 这里可以用it代指Wechat / STATUS / RUNNING / www
 [296-296] ENGLISH LEARNING SYSTEM / 前面已经提过Wechat 这里可以用it代指Wechat / STATUS / RUNNING
-[297-299] 奥，I download it now
+[297-297] 脑洞部长 bif bili / 奥，I download it now
+[298-298] 脑洞部长 bilf bir / 奥，I download it now
+[299-299] 脑洞部长 bifb / 奥，I download it now
 [300-300] ENGLISH LEARNING SYSTEM / 提示：这句话里现在指是立刻马上就做这件事 / 可以用will［Wil1（将要）做某事 right nowlrart naz］（立刻） / 我现在就给他发消息。 / STATUS / RUNNING
 [301-305] 脑銅部長 / O ENGLISH LEARNING SYSTEM / 提示：这句话里现在指是立刻马上就做这件事 / 可以用will［WIl1（将要）做某事 right nowlrart naz］（立刻） / 我现在就给他发消息。 / STATUS / RUNNING
 [306-309] 脳部长 / O ENGLISH LEARNING SYSTEM / 提示：这句话里现在指是立刻马上就做这件事 / 可以用will［WIl1（将要）做某事 right nowlrart naz］（立刻） / 我现在就给他发消息 / STATUS / RUNNING
@@ -199,89 +238,102 @@
 [311-313] 脳部长 / O ENGLISH LEARNING SYSTEM / 提示：这句话里现在指是立刻马上就做这件事 / 可以用will［WIl1（将要）做某事 right nowlrart naz］（立刻） / 我现在就给他发消息 / STATUS / RUNNING
 [314-315] 脳桐部 / O ENGLISH LEARNING SYSTEM / 提示：这句话里现在指是立刻马上就做这件事 / 可以用will「wIll（將要）做某事 right now［rait nac］（立刻） / 我现在就给他发消息。 / 给他发消息text him / ［tekst him］ / STATUS / RUNNING
 [316-316] 滷桐部來 / O ENGLISH LEARNING SYSTEM / 提示：这句话里现在指是立刻马上就做这件事 / 可以用will「wIll（將要）做某事 right now［rait nau］（立刻） / 我现在就给他发消息。 / 给他发消息text him / ［tekst him］ / STATUS /RUNNING
-[318-319] I will text him right now
-[320-320] I will text him rightnow
+[317-317] 脑洞部长 bafbili
+[318-318] 脑洞部长 bilf bil / I will text him right now
+[319-319] 脑洞部长 bif Sili / I will text him right now
+[320-320] 脑洞部长 bil bil / I will text him rightnow
 [321-321] 脑詷部苌 / ENGLISH LEARNING SYSTEM / I will text him right now. / V真棒！ / STATUS / RUNNING
 [322-322] 闷洞照长 / ENGLISH LEARNING SYSTEM / l wilDtext him right now. / STATUS / RUNNING
 [323-323] ENGLISH LEARNING SYSTEM / l wilDtext him right now. / STATUS / RUNNING
-[324-324] 奥，Illtext him rightnow
-[325-325] 奥，Mll text him rightnow
+[324-324] 脑洞部长 bafbil / 奥，Illtext him rightnow
+[325-325] 脑洞部长 bifba / 奥，Mll text him rightnow
 [326-326] 脑涧部苌 / ENGLISH LEARNING SYSTEM / 提示：这句话里现在指是立刻马上就做这件事 / 可以用will［Wil1（将要）做某事 right nowlrart naz］（立刻） / 我現在就给他发消息， / Iu text him right now. / V棒卫！ / STATUS /RUNNING
 [327-329] 脳洞部长 / ENGLISH LEARNING SYSTEM / 提示：这句话里现在指是立刻马上就做这件事 / 可以用will［WIl］（将要）做某事 right nowlrart naz］（立刻） / 我现在就做。 / STATUS /RUNNING
 [330-330] 滷桐部長 / ENGLISH LEARNING SYSTEM / 提示：这句话里现在指是立刻马上就做这件事 / 可以用will［WIl］（将要）做某事 right nowlrart naz］（立刻） / 我现在就做。 / STATUS /RUNNING
 [331-331] 脳湖部 / O ENGLISH LEARNING SYSTEM / 提示：这句话里现在指是立刻马上就做这件事 / 可以用will［WIl］（将要）做某事 right nowlrart naz］（立刻） / 我现在就做。 / STATUS / RUNNING
 [332-334] 脑桐部衣 / O ENGLISH LEARNING SYSTEM / 提示：这句话里现在指是立刻马上就做这件事 / 可以用will［WIl］（将要）做某事 right nowlrart naz］（立刻） / 做作业 do it ［du:rt］ / 我现在就做。 / （用代t代指作业，因为妈妈已经提过作业了） / STATUS / RUNNING
-[336-337] Plldo it right now
+[335-335] 脑洞部长 bilfbili
+[336-336] 脑洞部长 Bilf bii / Plldo it right now
+[337-337] 脑洞部长 Bil bif / Plldo it right now
 [338-338] 脑銅部长 / ENGLISH LEARNING SYSTEM / I'll do it right now. / V真棒！ / STATUS / RUNNING
 [339-340] 脑铜部长 / ENGLISH LEARNING SYSTEM / I'l do it right now. / STATUS / RUNNING
 [341-341] ENGLISH LEARNING SYSTEM / I'll do it right now. / STATUS / RUNNING
 [342-342] ENGLISH LEARNING SYSTEM / I'Lldo it rightnow. / STATUS / RUNNING
-[343-344] Ill do it right now
+[343-344] 脑洞部长 Bif bii / Ill do it right now
 [345-345] 脑涧部热 / O ENGLISH LEARNING SYSTEM / 提示：这句话里现在指是立刻马上就做这件事 / 可以用will［Wil］（将要）做某事 right nowlrart nav］（立刻） / 我现在就做。 / I'll do it right now. / V棒で！ / STATUS / RUNNING
 [346-350] 脳部长 / O ENGLISH LEARNING SYSTEM / 提示：这句话里现在指是立刻马上就做这件事 / 可以用will［WIl］（将要）做某事 right now［rart nao］（立刻） / 我現在就发你。 / STATUS / RUNNING
 [351-352] 脳部长 / O ENGLISH LEARNING SYSTEM / 提示：这句话里现在指是立刻马上就做这件事 / 可以用will［Wil］（将要）做某事 right now［rart nao］（立刻） / 我现在就发你。 / STATUS /RUNNING
 [353-354] O ENGLISH LEARNING SYSTEM / 提示：这句话里现在指是立刻马上就做这件事 / 可以用will［Wil］（将要）做某事 right now［rart nao］（立刻） / 我现在就发你。 / 把照片发你 send them to you / 「send / dam tu： / JU：」 / （用them代指多张照片） / STATUS /RUNNING
 [355-355] 脑桐部长 / O ENGLISH LEARNING SYSTEM / 提示：这句话里现在指是立刻马上就做这件事 / 可以用will［Wil］（将要）做某事 right now［rart nao］（立刻） / 我现在就发你。 / 把照片发你 send them to you / 「send / dam tu： / JU：」 / （用them代指多张照片） / STATUS /RUNNING
-[357-357] Pllsend them to you right now
-[358-358] Ill send them to you right now
-[359-359] Pllsend them to you right now
+[356-356] 脑洞部长 balfbali
+[357-357] 脑洞部长 bilbii / Pllsend them to you right now
+[358-358] 脑洞部长 bifbi / Ill send them to you right now
+[359-359] 脑洞部长 bilbii / Pllsend them to you right now
 [360-360] 脑洞部 / ENGLISH LEARNING SYSTEM / I'll send them to you right now. / V真棒！ / P STATUS / RUNNING
 [361-362] ENGLISH LEARNING SYSTEM / I'll send them to you right now. / P STATUS / RUNNING
-[363-363] 就像刚才那个
-[364-366] never mind then里的d一样是吧？
-[368-369] Pll send them to you right now
+[363-363] 就像刚才那个 / 脑洞部长 bilf bir
+[364-364] 脑洞部长 babii / never mind then里的d一样是吧？
+[365-365] 脑洞部长 bifbii / never mind then里的d一样是吧？
+[366-366] 脑洞部长 bilbii / never mind then里的d一样是吧？
+[368-368] 脑洞部长 baibali / Pll send them to you right now
+[369-369] 脑洞部长 bilbii / Pll send them to you right now
 [370-370] 脑銅部长 / O ENGLISH LEARNING SYSTEM / 提示：这句话里邮现在指是立刻马上就做这件事 / 可以用will［wIl］（将要）做某事 right now［rart nao］（立刻） / 我現在就发你。 / I'ul send them to you right now. / V太棒で！ / STATUS / RUNNING
 [371-375] 脳湖部 / O ENGLISH LEARNING SYSTEM / 提示：这句话里现在指是立刻马上就做这件事 / 可以用will「wil］（將要）做某事 right now［rart nao］（立刻） / 我现在就付。 / 、新鲜・天然・健康 / STATUS / RUNNING
 [376-376] 脑桐部來 / O ENGLISH LEARNING SYSTEM / 提示：这句话里现在指是立刻马上就做这件事 / 可以用will「wil］（將要）做某事 right now［rart nao］（立刻） / 我现在就付。 / 何钱给你 pay you ［per ju:J / 、新鲜・天然・健康 / STATUS / RUNNING
 [377-378] 脑桐部华 / O ENGLISH LEARNING SYSTEM / 提示：这句话里现在指是立刻马上就做这件事 / 可以用will「wil］（將要）做某事 right now［rart nao］（立刻） / 我现在就付。 / 何钱给你 pay you ［per ju:J / 、新鲜・天然・健康 / STATUS / RUNNING
-[380-380] Ill pay you right now
+[380-380] 脑洞部长 biflbif / Ill pay you right now
 [381-381] 脑銅部卫/ / O ENGLISH LEARNING SYSTEM / 提示：这句话里现在指是立刻马上就做这件事 / 可以用will「wil］（将要）做某事 right nowlrart naoj（立刻） / 我双在就付。 / 新鲜・天然・健康 / STATUS / RUNNING / T pay you right now. / ／太棒で！
 [382-382] 脑銅部玉 / ENGI / 啊我现在就下载
 [383-383] 脑銅部代 / ENGI / 啊我现在就下载 / STATUS
-[384-385] Pll download it right now
+[384-384] 脑洞部长 babili / Pll download it right now
+[385-385] 脑洞部长 bafbii / Pll download it right now
 [386-386] 脑銅部长 / ENGLISH LEARNING SYSTEM / I'Ll download it right now. / V真棒！ / STATUS / RUNNING
 [387-388] 脳洞部长 / ENGLISH LEARNING SYSTEM / L,dasn'laod］ ［rt］ / I'Ll download it right now. / STATUS / RUNNING
 [389-390] 脳洞部长 / ENGLISH LEARNING SYSTEM / L,daon'lavd］［rt］ / I'Ll download it right now. / STATUS / RUNNING
 [391-394] 脳部长 / ENGLISH LEARNING SYSTEM / L,daon'laud］［tt］ / T'Il download it right now. / STATUS / RUNNING
-[395-395] 奥，Ill download it rightnow
-[396-397] 奥，Mll download it rightnow
+[395-395] 奥，Ill download it rightnow / 脑洞部长 bifbii
+[396-396] 脑洞部长 bifbi / 奥，Mll download it rightnow
+[397-397] 脑洞部长 bilbii / 奥，Mll download it rightnow
 [398-398] ENGL / Ful download it right now.
 [399-399] 这桐部 / ENGL / Pul download it right now.
 [400-400] ENGU / ！提示单词 / 太棒了 awesomlo:som］ / 太好了 / STATUS
 [401-402] ENGL / STATUS / 脑铜部长 ， / ！提示单词 / 太棒了 awesomlo:som］ / 太好了
 [403-403] 脑铜部长 ， / ENG / ！提示单词 / 太棒了 awesomlo:som］ / 太好了 / STATUS
-[404-404] Awesome！
+[404-404] Awesome！ / 脑洞部长 bilf pii
 [405-405] 脳洞部长 / ENGL / AWesome！ / STATUS
 [406-406] 脑洞部 / ENGL / 我扫你吧
 [407-409] ENGL / ！提示单词 / V.扫描 scan ［skaen］ / 我扫你吧 / STATUS
-[410-410] 嗯 / ......| scan you
-[411-411] 嗯......| scan you
-[412-412] 嗯......Iscan you
-[413-413] 嗯 / ......|scan you
+[410-410] 脑洞部长 bifbii / 嗯 / ......| scan you
+[411-411] 脑洞部长 bafbi / 嗯......| scan you
+[412-412] 嗯......Iscan you / 脑洞部长 Lafbil
+[413-413] 脑洞部长 bafbili / 嗯 / ......|scan you
 [414-415] ◎ ENGLISH LEARNING SYSTEM / 提示：如果你想主动提出［让我来做某事］可以用 Let me 加动词原形 / 我来帮你吧。 / STATUS / RUNNING
 [416-424] 脑相部來 / O ENGLISH LEARNING SYSTEM / 提示：如果你想主动提出［让我来做某事］可以用 Let me 加动词原形 / 我来帮你吧。 / STATUS / RUNNING / www
 [425-425] 脑相部！ / O ENGLISH LEARNING SYSTEM / 提示：如果你想主动提出［让我来做某事］可以用 Let me 加动词原形 / 我来帮你吧。 / V.帮助 help ［help］ / STATUS / RUNNING / www
 [426-426] 脑相部！ / O ENGLISH LEARNING SYSTEM / 提示：如果你想主动提出［让我来做某事］可以用 Let me 加动词原形 / 我来帮你吧。 / V.帮助 help ［help］ / STATUS / RUNNING
-[428-428] Let me help you
+[428-428] Let me help you / 脑洞部长 Lafbai
 [429-429] O ENGLISH LEARNING SYSTEM / 提示：如果你想主动提出［让我来做某事］可以用 Let me 加动词原形 / 我来帮你吧。 / Let me help you. / STATUS / RUNNING
 [430-430] © ENGLISH LEARNING SYSTEM / 提示：如果你想主动提出［让我来做某事］可以用 Let me 加动词原形 / 我来开门吧。 / STATUS / RUNNING
 [431-432] 脑桐部衣 ， / O ENGLISH LEARNING SYSTEM / 提示：如果你想主动提出［让我来做某事］可以用 Let me 加动词原形 / 我来开门吧。 / STATUS / RUNNING
 [433-435] O ENGLISH LEARNING SYSTEM / 提示：如果你想主动提出［让我来做某事］可以用 Let me 加动词原形 / 我来开门吧。 / V.打升 open l'aspan］ / n.il door ［do：］ / STATUS / RUNNING / www
 [436-436] O ENGLISH LEARNING SYSTEM / 提示：如果你想主动提出［让我来做某事］可以用 Let me 加动词原形 / 我来开门吧。 / V.打升 open ［'aspan］ / n.i door ［do：］ / STATUS / RUNNING / www
-[437-438] Let me open the door
+[437-438] 脑洞部长 bifbii / Let me open the door
 [439-439] 脑銅部玉 / ◎ ENGLISH LEARNING SYSTEM / 提示：如果你想主动提出「让我来做某事］可以用 Let me 加动词原形 / 我来开门吧。 / Let me open the door. / STATUS / RUNNING / www
 [440-440] 脑酮盛衤 / O ENGLISH LEARNING SYSTEM / 提示：如果你想主动提出［让我来做某事］可以用 Let me 加动词原形 / 我来搬吧。 / STATUS / RUNNING
 [441-445] ◎ ENGLISH LEARNING SYSTEM / 提示：如果你想主动提出［让我来做某事］可以用 Let me 加动词原形 / 我来搬吧。 / STATUS / RUNNING
 [446-447] 脑桐部 / ◎ ENGLISH LEARNING SYSTEM / 提示：如果你想主动提出［让我来做某事］可以用 Let me 加动词原形 / 我来搬吧。 / V.拿/搬 carry 「'karil / STATUS / RUNNING
-[449-449] Let me carry it
+[449-449] Let me carry it / 脑洞部长 Bafbii
+[450-450] 脑洞部长 bil bili
 [451-453] 胸銅部 / O ENGLISH LEARNING SYSTEM / 提示：如果你想主动提出「让我来做某事］可以用 Let me 加动词原形 / 我来搬吧。 / Let me Carry it. / •棒理！ / STATUS / RUNNING
 [454-454] 脑湖部 / ENGL / 我扫你吧
-[455-456] Let me scan you
-[458-458] 怎么又不对
+[455-455] 脑洞部长 bafbii / Let me scan you
+[456-456] 脑洞部长 Lifbii / Let me scan you
+[458-458] 怎么又不对 / 脑洞部长 bilbii
 [459-461] ENGLISH LEARNING SYSTEM / 扫不是对方这个人 而是ta二维码 / STATUS / RUNNING
 [462-463] 洞部士 / ENGLISH LEARNING SYSTEM / 二维码 QR code L,kiu：'a: kaud］ / STATUS / RUNNING
-[464-465] 哦，Let me scan your OR code
-[466-466] 哦，Let me scan your QR code
+[464-464] 脑洞部长 bifbili / 哦，Let me scan your OR code
+[465-465] 哦，Let me scan your OR code / 脑洞部长 bifbii
+[466-466] 哦，Let me scan your QR code / 脑洞部长 bilbii
 [467-467] 脑铜部？ / ENGLISH LEARNING SYSTEM / Let me scan your QR code. / ♥真棒！ / T STATUS / RUNNING
 [468-470] 滷報部長 / ENGLISH LEARNING SYSTEM / 但如果彼此都知道说的就是二维码 / STATUS /RUNNING / .ww
 [471-473] ENGLISH LEARNING SYSTEM / 也可以把your QR code省略成yoursljs：z］ / STATUS / RUNNING
@@ -291,32 +343,41 @@
 [482-482] 脳桐部 / O ENGLISH LEARNING SYSTEM / 提示：yours可以单独表示［你那个东西］ / 我能用你的吗？ / n.笔 pen Ipen］ / V.使用 use lju:z］ / STATUS /RUNNING
 [483-485] 脳桐部 / O ENGLISH LEARNING SYSTEM / 提示：yours可以单独表示［你那个东西］ / 我能用你的吗？ / n.笔 pen ［pen］ / V.使用 use lju:z］ / STATUS /RUNNING
 [486-486] 図桐醫來 / O ENGLISH LEARNING SYSTEM / 提示：yours可以单独表示［你那个东西］ / 我能用你的吗？ / n.笔 pen Ipen］ / v.使用 use lju:z］ / STATUS / RUNNING
-[488-490] Canluse yours？
-[491-493] 哦这里的yours就是指的your pen
+[488-488] 脑洞部长 balfbili / Canluse yours？
+[489-489] 脑洞部长 bifbii / Canluse yours？
+[490-490] 脑洞部长 bifbili / Canluse yours？
+[491-491] 脑洞部长 baibi / 哦这里的yours就是指的your pen
+[492-493] 脑洞部长 bifbi / 哦这里的yours就是指的your pen
 [494-495] 洞部长 / O ENGLISH LEARNING SYSTEM / 提示：yours可以单独表示［你那个东西］ / 这是你的吗？ / STATUS /RUNNING
 [496-500] O ENGLISH LEARNING SYSTEM / 提示：yours可以单独表示［你那个东西］ / 这是你的吗？ / STATUS / RUNNING
 [501-501] 滷桐部 / O ENGLISH LEARNING SYSTEM / 提示：yours可以单独表示［你那个东西］ / 这是你的吗？ / STATUS /RUNNING
-[502-502] Is this yours？
+[502-502] Is this yours？ / 脑洞部长 Bil bii
 [503-503] 脑洞部長 / O ENGLISH LEARNING SYSTEM / 提示：yours可以单独表示［你那个东西］ / 这是你的吗？ / Is this yours？ / V太棒了！ / STATUS /RUNNING
 [504-505] 滷洞部长 / ENGLISH LEARNING SYSTEM / 提示：yours可以单独表示［你那个东西］ / 你的在哪里？ / STATUS /RUNNING
 [506-510] 脳部长 / O ENGLISH LEARNING SYSTEM / 提示：yours可以单独表示［你那个东西］ / 你的在哪里？ / STATUS /RUNNING
-[511-512] Where is yours？
+[511-511] Where is yours？ / 脑洞部长 billbii
+[512-512] Where is yours？ / 脑洞部长 Lifbii
 [513-513] O ENGLISH LEARNING SYSTEM / 提示：yours可以单独表示［你那个东西］ / 你的在哪里？ / Where is yours？ / ♥棒工！ / STATUS /RUNNING
 [514-515] O ENGLISH LEARNING SYSTEM / 提示：yours可以单独表示［你那个东西］ / 你的是白色的。 / STATUS /RUNNING
 [516-519] 脳部长 / O ENGLISH LEARNING SYSTEM / 提示：yours可以单独表示［你那个东西］ / 你的是白色的。 / STATUS / RUNNING
 [520-520] 脳有部 / O ENGLISH LEARNING SYSTEM / 提示：yours可以单独表示［你那个东西］ / 你的是白色的。 / adj.日巴时 white ［wart］ / STATUS / RUNNING
 [521-522] 脳羽部 / O ENGLISH LEARNING SYSTEM / 提示：yours可以单独表示［你那个东西］ / 你的是白色的。 / adj.日巴时 white ［wart］ / STATUS /RUNNING
-[524-524] Yours is white
+[524-524] Yours is white / 脑洞部长 bifbi
 [525-525] 脑銅部长 / ENGLISH LEARNING SYSTEM / 提示：yours可以单独表示［你那个东西］ / 你的是白色的。 / Yours is white. / STATUS /RUNNING
 [526-526] 脑銅部長 / ENGL / 我扫你吧
-[527-528] Let me scan yours
+[527-527] 脑洞部长 bifbii / Let me scan yours
+[528-528] 脑洞部长 bil bif / Let me scan yours
 [529-529] 脑關部长 / ENGL / Let me scan yours.
 [530-530] 脑洞部玉 / ENGL / 这是你的头像吗真可爱
 [531-532] 脑桐部來 / ENGL / 这是你的头像吗真可爱
 [533-535] ENGI / ！提示单词 / n.头像 profile picturel pracfail, piktje. / 可以省略成profile pic / adj.可爱明／cuteikissti / 这是你的头像吗真可爱 / STATUS
 [536-540] ENG / ！提示单词 / n.头像 profile picturel praufarl.piktjo / 可以省略成profile pic / adj.可爱白/cutelkjcti / 这是你的头像吗真可爱 / STATUS
-[543-545] Is this your profile picture？
-[546-546] It's so cute
+[541-541] 脑洞部长 balfbal
+[542-542] 脑洞部长 balfbii
+[543-543] 脑洞部长 bifbii / Is this your profile picture？
+[544-544] 脑洞部长 bifpii / Is this your profile picture？
+[545-545] 脑洞部长 bilbii / Is this your profile picture？
+[546-546] It's so cute / 脑洞部长 Bilf bili
 [547-547] 脳洞啓长 / ENGI / Is this your profile picture？
 [548-548] 脳洞啓长 / ENGL / Is this your profile picture？
 [549-549] 脑相質 / ENGL / It's so cute.
@@ -324,16 +385,17 @@
 [551-551] 脑銅部長 / ENGL / 谢谢你的头像也很帅
 [552-555] ENGL / ！提示单词 / 真很酷 really cooll rrali ku:l］ / 谢谢你的头像也很帅 / STATUS
 [556-556] ENGL / STATUS / 脑相部来 / ！提示单词 / 真很酷 really coolT rrali ku:l］ / 谢谢你的头像也很帅
-[557-557] Thanks
-[558-559] Your profile picture is really cool too
-[560-560] Your profile picture is really cooltoo
-[561-561] Your profile picture is really cool too
+[557-557] 脑洞部长 bif bili / Thanks
+[558-559] 脑洞部长 bifbii / Your profile picture is really cool too
+[560-560] 脑洞部长 bifbi / Your profile picture is really cooltoo
+[561-561] 脑洞部长 bilbr / Your profile picture is really cool too
 [562-562] ENGLISH LEARNING SYSTEM / 上一句话已经提过了profile picture / STATUS / RUNNING
 [563-564] OENGLISH LEARNING SYSTEM / 上一句话已经提过了profile picture / STATUS / RUNNING
 [565-565] ENGLISH LEARNING SYSTEM / 这里Your profile picture可以省略说 / P STATUS / RUNNING
 [566-568] 脑部长 / ENGLISH LEARNING SYSTEM / 这里Your profile picture可以省略说 / STATUS / RUNNING
-[570-570] 奥，Thanks
-[571-572] Yours is really cooltoo
+[570-570] 奥，Thanks / 脑洞部长 Bil bii
+[571-571] 脑洞部长 bilf bif / Yours is really cooltoo
+[572-572] 脑洞部长 bilf bii / Yours is really cooltoo
 [573-573] ENG / Thanks.
 [574-574] 脑有部长 / ENGI / Yours is really cooltoo.
 [575-575] 脑洞部张 / ENGL / Yours is really cool too.
@@ -341,16 +403,19 @@
 [577-580] ENGL / ！提示单词 / n.朋友 friendifrend］ / 夏数 friends ［frendz］ / adv.现在 now ［naaj / 现在我们是朋友了 / STATUS
 [581-581] ENGL / ！提示单词 / n.朋友 friendifrend］ / 夏数 friends ［frendz］ / adv.现在 now ［naal / 现在我们是朋友了 / STATUS
 [582-584] ENGL / ！提示单词 / n.朋友 friendifrend］ / 夏数 friends ［frendz］ / adv.现在 now inaal / 现在我们是朋友了 / STATUS
-[585-586] We're friends now！
+[585-585] 脑洞部长 bil bir / We're friends now！
+[586-586] 脑洞部长 Bilf bi / We're friends now！
 [587-587] 脳洞部长 / ENGL / We're friends now！ / STATUS
 [588-588] ENGL / STATUS / 也是室友
 [589-590] ENGI / ！提示单词 / n.室友 roommate［ ru:mmert］ / 夏数 roommates ［ru:mmerts / 也是室友
 [591-594] 脑朝部R ，编 / ！提示单词 / n.室友 roommatel'ru:mmert］ / 夏数 roommates ［'ru:mmerts / 也是室友
-[595-596] And roommates too！
+[595-595] 脑洞部长 bil bii / And roommates too！
+[596-596] 脑洞部长 bilbii / And roommates too！
 [597-597] ENGLISH LEARNING SYSTEM / And roommates too！ / V真棒！ / P STATUS / RUNNING
 [598-600] ENGLISH LEARNING SYSTEM / Androommates too！ / P STATUS / RUNNING
-[601-602] And roommates too！
-[603-603] ENGL / And roommates too！
+[601-601] 脑洞部长 bilbii / And roommates too！
+[602-602] 脑洞部长 Bifbii / And roommates too！
+[603-603] 脑洞部长 / ENGL / And roommates too！
 [604-604] ENG / 很好 / 脑桐部
 [605-605] ENGI / 现在请再看一遍英文短片 / 脑铜部长
 [606-607] 现在请再看一遍英文短片 / 脑酮部长
@@ -379,7 +444,7 @@
 [643-643] ◎ENGl*屏幕外时你可以在弹幕上说出你答案或者口头说出你答案 / 嗨你叫什么名字 / STATUS
 [644-644] ◎ENGI*屏幕外时你可以在弹幕上说出你答案或者口头说出你答案 / 嗨你叫什么名字 / STATUS
 [645-645] 脑鋼部长^，25V / ◎ENGI*屏幕外时你可以在弹幕上说出你答案或者口头说出你答案 / 320 / 嗨你叫什么名字 / STATUS
-[647-647] What's your name？
+[647-647] 脑洞部长 Bil bif / What's your name？
 [648-648] 滷洞部长 / ENGI / Hi！
 [649-649] ENGL / What's your name？
 [650-650] 胸洞部長 / ENGL / 我的名字叫丹尼
@@ -387,7 +452,8 @@
 [652-652] ENG / STATUS / 脳銅部长 / 18 / 我的名字叫丹尼，你呢
 [653-653] 脑洞部來／ / ENG / 我的名字叫丹尼，你呢 / STATUS
 [654-654] FNG / 我的名字叫丹尼，你呢 / STATUS
-[655-656] My name is Danny
+[655-655] 脑洞部长 bil bali / My name is Danny
+[656-656] 脑洞部长 Bil bif / My name is Danny
 [657-657] 脳洞部长 / ENGL / My name is Danny，
 [658-658] ENGL / 脳洞部长 / My name is Danny， / ww
 [659-659] ENGL / 我叫奥利，很高兴认识你
@@ -395,38 +461,40 @@
 [661-661] 口 STATUS / 恼洞部
 [662-662] 脑銅部長 / ENG / 我叫奥利，很高兴认识你 / STATUS
 [663-663] ENG / 我叫奥利，很高兴认识你 / STATUS
-[665-665] I'm Ollie
-[666-666] Nice to meetyou
+[665-665] 脑洞部长 Bil bii / I'm Ollie
+[666-666] 脑洞部长 bif bir / Nice to meetyou
 [667-667] 脳洞部长 / ENGL / STATUS / Im Olie.
 [668-668] 恼洞部长 / ENGL / Nice to meet you. / STATUS
 [669-669] 脳洞部长 / ENGL / 我也很高兴认识你
 [670-670] 國洞部长 / ENGL / 我也很高兴认识你
 [671-671] 脑銅部 / ENG / 我也很高兴认识你 / STATUS
 [672-672] 胸銅部仁 / ENG / 我也很高兴认识你 / TR STATUS
-[674-674] Nice to meet you too
+[674-674] 脑洞部长 bifbil / Nice to meet you too
 [675-675] 滷洞部长 / ENGL / Nice to meet you too. / STATUS
 [676-676] STATUS / 脳部长
 [677-677] 脑銅部長 / ENGL / 我们能加个微信吗
 [678-678] 脑銅部 / ENGI / 我们能加个微信吗
 [679-679] 脑朝部 / ENG / 我们能加个微信吗 / STATUS
 [680-680] ENGL / STATUS / 脑網部
-[682-682] Can l add you on WeChat？
+[681-681] 脑洞部长 bil bii
+[682-682] 脑洞部长 bifbii / Can l add you on WeChat？
 [684-684] 脑桐部长 / ENGL / Can ladd you on Wechat：
 [685-685] 脑銅部长日 / ENG / 我没有微信
 [686-686] 脑關部 / ENGI / 我没有微信 / STATUS
 [687-687] ENGL / STATUS / 我没有微信
 [688-688] ENGI / E STATUS / 我没有微信
 [689-689] 脑鋼部长 / ENGL / 我没有微信 / 间 STATUS
-[690-690] I don't have Wechat
-[691-691] Idon't have WeChat
-[692-692] ENGL / I don't have Wechat.
+[690-690] 脑洞部长 bif bii / I don't have Wechat
+[691-691] 脑洞部长 bif bili / Idon't have WeChat
+[692-692] 脑洞部长 / ENGL / I don't have Wechat.
 [693-693] ENG / 図洞學
 [694-694] 恼銅部张 / ENGL / 哦那算了 / STATUS
 [695-695] 这有部！ / ENGL / 哦那算了
 [696-696] ENG / STATUS / 3 / 哦那算了
 [697-697] ENG / STATUS / 哦那算了
 [698-698] 脑湖醫 / ENG / 哦那算了 / STATUS
-[699-700] Oh, never mind then
+[699-699] 脑洞部长 Bil bali / Oh, never mind then
+[700-700] 脑洞部长 bil bali / Oh, never mind then
 [701-701] 脑部长 / ENGL / STATUS / Oh, never mind then，
 [702-702] 脳部长 / ENGL / STATUS / Oh, never mind then，
 [703-703] ENGI / 啊我现在就下载
@@ -434,20 +502,20 @@
 [705-705] ENG / STATUS / 脑銅部 / 3 / 啊我现在就下载
 [706-706] 脑銅部 / ENG / 啊我现在就下载 / E STATUS
 [707-707] 脑銅部 / ENG / 啊我现在就下载 / STATUS
-[708-708] Pll download it right now
+[708-708] 脑洞部长 bifbii / Pll download it right now
 [709-709] 滷洞部长 / ENGL / STATUS / Oh, never mind then，
-[710-710] ENGL / Pll download it right now
+[710-710] 脑洞部长 / ENGL / Pll download it right now
 [711-711] 口 STATUS
 [712-712] ENG / STATUS / 脑朝部限 / 3 / 太好了
 [713-713] 胸洞部！ / ENG / STATUS / 太好了
 [714-714] ENGL / STATUS / 太好了
-[715-715] Awesome！
+[715-715] Awesome！ / 脑洞部长 bil bii
 [716-716] ENGL / STATUS / AWesome！ / www
 [717-717] 脳洞部 / ENGL / 我扫你吧
 [718-718] ENGI / STATUS / 3 / 我扫你吧 / www
 [719-719] ENGL / STATUS / 我扫你吧
 [720-720] 滷銅部來 / ENG / 我扫你吧 / STATUS
-[721-721] Let me scan yours
+[721-721] 脑洞部长 bil bif / Let me scan yours
 [722-722] 滷桐部 / ENGL / Let me scan yours.
 [723-723] 脳洞部长
 [724-724] 脑洞部長 / ENGL / 这是你的头像吗真可爱
@@ -455,9 +523,10 @@
 [726-726] ENGI / 这是你的头像吗真可爱 / STATUS
 [727-727] ENGI / $92 / 这是你的头像吗真可爱 / STATUS
 [728-728] 脑有部 / ENGL / 这是你的头像吗真可爱
-[729-729] Is this your profile picture？
-[730-730] IS this your profile picture？
-[731-732] It's so cute
+[729-729] 脑洞部长 bil bii / Is this your profile picture？
+[730-730] 脑洞部长 bil bii / IS this your profile picture？
+[731-731] It's so cute / 脑洞部长 Bil br
+[732-732] It's so cute / 脑洞部长 Bilfbif
 [733-733] 脳洞部长 / ENGL / Is this your profile picture？ / STATUS
 [734-734] 脳洞部长 / ENGL / It's so cute.
 [735-735] 脳洞部长 / ENGL / It's so cute，
@@ -465,24 +534,25 @@
 [738-738] 脑朝部 / ENGL / 谢谢你的头像也很帅 / STATUS / •www
 [739-739] ENGI / 2. / 谢谢你的头像也很帅
 [740-740] ENGL / 谢谢你的头像也很帅 / STATUS
-[741-741] Thanks
-[742-743] Yours is really cooltoo
+[741-741] 脑洞部长 Bil bii / Thanks
+[742-742] 脑洞部长 Bil bii / Yours is really cooltoo
+[743-743] 脑洞部长 bif bii / Yours is really cooltoo
 [744-744] ENGL / 脑桐部 / Thanks. / .www
 [745-745] ENGL / Yours is really cooltoo. / ww
 [747-747] 脑銅部長 / ENGL / 现在我们是朋友了
 [748-748] 脑朝部 / ENG！ / 现在我们是朋友了 / STATUS
 [749-749] ENG / STATUS / 现在我们是朋友了
-[751-751] We're friends now！
-[752-752] ENGI / We're friends now！
+[751-751] 脑洞部长 Bif bil / We're friends now！
+[752-752] 脑洞部长 / ENGI / We're friends now！
 [753-753] 脳湖部长 / ENGI / 也是室友
 [754-754] 滷銅部長 / ENG / 也是室友
 [755-755] ENGI / STATUS / 也是室友
 [756-756] 脑洞部 / ENGI / 也是室友 / STATUS
-[757-758] And roommates too！
+[757-758] 脑洞部长 bifbii / And roommates too！
 [759-759] ENGL / And roommates too！ / .www
 [760-760] ENGLISH LEARNING SYSTEM / 恭喜你通过第1关 / STATUS / COMPLETE
 [761-761] ENGLISH LEARNING SYSTEM / 恭喜你通过第1关 / PSTATUS / COMPLETE
-[762-762] OENGLISH LEARNING SYSTEM / 本关英文 / 大家可以自己去和AI说一下这些话，如果你语音转文字转出来是 / 演职员表 / 对的，你说就是标准 / 奥利： / Hi, what's your name？ / 丹尼 / My name is Danny.And you？ / 奥利： / 英文小短片/片头转场 AI（seedance2.5） / I'm Ollie.Nice to meet you. / 丹尼 / Nice to meet you too. / 片尾曲 AI（seedmusic 1.0 preview） / 奥利 / 丹 / 尼 / Can l add you on WeChot？ / I don't have WeChat. / Oh, never mind then. / T'll download it right_now. / Awesome！ / Let me scan yours / Is this your profile picture? It's so cute. / 利 / Thanks. Yours is really cool too. / 尼 / We re friends now！ / 奥利 / And roommates too！ / STATUS / COMPLETE
-[763-765] OENGLISH LEARNING SYSTEM / 本关英文 / 大家可以自己去和AI说一下这些话，如果你语音转文字转出来是 / 演职员表 / 对的，你说就是标准 / 奥利： / Hi, what's your name？ / 丹尼 / My name is Danny.And you？ / 奥利： / 英文小短片/片头转场 AI（seedance2.5） / I'm Ollie.Nice to meet you. / 丹尼 / Nice to meet you too. / 片尾曲 AI（seedmusic 1.0 preview） / 奥利 / 丹 / 尼 / Can l add you on WeChot？ / I don't have WeChat. / Oh, never mind then. / T'll download it right now. / Awesome！ / Let me scan yours / Is this your profile picture? It's so cute. / 利 / Thanks. Yours is really cool too. / 尼 / We re friends now！ / 與利 / And roommates too！ / STATUS / COMPLETE
-[766-766] O ENGLISH LEARNING SYSTEM / 本关英文 / 大家可以自己去和AI说一下这些话，如果你语音转文字转出来是 / 演职员表 / 对，你说就是标准 / 奥利： / Hi, what's your name？ / 丹尼 / My name is Danny. And you？ / 奥利： / 英文小短片/片头转场 Al（seedance2.5） / I'm Ollie,Nice to meet you. / 丹尼 / Nice to meet you too. / 片尾曲 AI（seedmusic 1.0 preview） / 奥利 / 丹尼 / Can l add you on WeChat？ / I don't have WeChat. / Oh, never mind then. / I'Il download it right now. / Awesome！ / Let me scan yours. / Is this your profile picture? It's so cute. / 利 / Thanks. Yours is really cool too. / 尼 / We re friends now！ / 與利 / And roommates too!l / STATUS / COMPLETE
-[767-773] O ENGLISH LEARNING SYSTEM / 本关英文 / 大家可以自己去和AI说一下这些话，如果你语音转文字转出来是 / 演职员表 / 对，你说就是标准 / 奥利： / Hi, what's your name？ / 丹尼 / My name is Danny. And you？ / 奥利： / 英文小短片/片头转场 Al（seedance2.5） / I'm Ollie,Nice to meet you. / 丹尼 / Nice to meet you too. / 片尾曲 AI（seedmusic 1.0 preview） / 奥利 / 丹尼 / Can l add you on WeChat？ / I don't have WeChat. / Oh, never mind then. / I'Il download it right now. / Awesome！ / Let me scan yours. / Is this your profile picture? It's so cute / 利 / Thanks. Yours is really cool too. / 尼 / We re friends now！ / 與利 / And roommates too!l / STATUS / COMPLETE
+[762-762] OENGLISH LEARNING SYSTEM / 本关英文 / 大家可以自己去和AI说一下这些话，如果你语音转文字转出来是 / 演职员表 / 对的，你说就是标准 / 脚本／拍摄／出镜／剪辑／后期 脑洞部长 / 奥利： / Hi, what's your name？ / 丹尼 / My name is Danny.And you？ / 英文小短片/片头转场 AI（seedance2.5） / I'm Ollie.Nice to meet you. / Nice to meet you too. / 片尾曲 AI（seedmusic 1.0 preview） / 奥利 / 丹 / 尼 / Can l add you on WeChot？ / I don't have WeChat. / Oh, never mind then. / T'll download it right_now. / Awesome！ / Let me scan yours / Is this your profile picture? It's so cute. / 利 / Thanks. Yours is really cool too. / We re friends now！ / And roommates too！ / STATUS / COMPLETE
+[763-765] OENGLISH LEARNING SYSTEM / 本关英文 / 大家可以自己去和AI说一下这些话，如果你语音转文字转出来是 / 演职员表 / 对的，你说就是标准 / 脚本／拍摄／出镜／剪辑／后期 脑洞部长 / 奥利： / Hi, what's your name？ / 丹尼 / My name is Danny.And you？ / 英文小短片/片头转场 AI（seedance2.5） / I'm Ollie.Nice to meet you. / Nice to meet you too. / 片尾曲 AI（seedmusic 1.0 preview） / 奥利 / 丹 / 尼 / Can l add you on WeChot？ / I don't have WeChat. / Oh, never mind then. / T'll download it right now. / Awesome！ / Let me scan yours / Is this your profile picture? It's so cute. / 利 / Thanks. Yours is really cool too. / We re friends now！ / 與利 / And roommates too！ / STATUS / COMPLETE
+[766-766] O ENGLISH LEARNING SYSTEM / 本关英文 / 大家可以自己去和AI说一下这些话，如果你语音转文字转出来是 / 演职员表 / 对，你说就是标准 / 脚本／拍摄/出镜／剪辑/后期 脑洞部长 / 奥利： / Hi, what's your name？ / 丹尼 / My name is Danny. And you？ / 英文小短片/片头转场 Al（seedance2.5） / I'm Ollie,Nice to meet you. / Nice to meet you too. / 片尾曲 AI（seedmusic 1.0 preview） / 奥利 / Can l add you on WeChat？ / I don't have WeChat. / Oh, never mind then. / I'Il download it right now. / Awesome！ / Let me scan yours. / Is this your profile picture? It's so cute. / 利 / Thanks. Yours is really cool too. / 尼 / We re friends now！ / 與利 / And roommates too!l / STATUS / COMPLETE
+[767-773] O ENGLISH LEARNING SYSTEM / 本关英文 / 大家可以自己去和AI说一下这些话，如果你语音转文字转出来是 / 演职员表 / 对，你说就是标准 / 脚本／拍摄/出镜／剪辑/后期 脑洞部长 / 奥利： / Hi, what's your name？ / 丹尼 / My name is Danny. And you？ / 英文小短片/片头转场 Al（seedance2.5） / I'm Ollie,Nice to meet you. / Nice to meet you too. / 片尾曲 AI（seedmusic 1.0 preview） / 奥利 / Can l add you on WeChat？ / I don't have WeChat. / Oh, never mind then. / I'Il download it right now. / Awesome！ / Let me scan yours. / Is this your profile picture? It's so cute / 利 / Thanks. Yours is really cool too. / 尼 / We re friends now！ / 與利 / And roommates too!l / STATUS / COMPLETE

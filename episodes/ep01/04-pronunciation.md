@@ -1,43 +1,34 @@
 # 连读与弱读
 
-## 素材原话
+## 视频证据
 
-视频用一段剧情专门讲这件事：
+123–125 秒画面圈出 `Nice to meet you` 中的 `to`。旧稿用 `Nice (to) meet you` 描述强调位置；括号不是原卡文字，也不表示可省略 `to`。这是画面强调，不足以独立证明实际读音。
 
-- 「这么说比较省力气」
-- 「如果你不学着省力气，以后就很难听懂别人说话」
-- 「因为英语就不是一个词一个词往外蹦」
+131–148 秒剧情说明说话可以省力、英语并非逐词往外蹦，见 `timeline.txt`；逐字原话仍需结合原帧校对。已回看 123 秒原帧；未逐句听音确认本集的全部连读和弱读。
 
-## 素材明确标注
+## 整理者补充（不是视频逐项标注）
 
-只有一处：`Nice (to) meet you`，画面用括号标出 `to` 弱读。
-
-| 表达 | 标注 | 说明 |
+| 现象 | 例子 | 边界 |
 | --- | --- | --- |
-| Nice to meet you | `to` 弱读 | 素材原卡写作 `Nice (to) meet you`；`meet you` 连读接近 /ˈmiːtʃuː/ |
+| 弱读 | `to` 可读 /tə/；`can` 可读 /kən/ | 非重读位置的可能形式；不要求每次都弱读 |
+| 同化 | `meet you` 中 /t/ + /j/ 可能接近 /tʃ/ | 与单纯连读不同，未听音确认本集是否采用 |
+| 连读 | `yours is` 的词间衔接 | 需要音频确认，不以拼写判断实际发生 |
+| 缩写 | `I'll`、`We're` | 是缩写形式，不能自动等同于连读 |
+| 辅音衔接 | `right now`、`don't have` | 不能只因词相邻就称作已发生连读 |
 
-## 按规则推导（素材未标注）
+## 功能词的可能弱读
 
-下面几条是按同一原则整理，**不是**视频明确教的，引用时要注明。
+以下为整理者补充；口音、重音、语速会影响读法，不是本集听音结论。
 
-| 表达 | 可连读/弱读的位置 |
-| --- | --- |
-| What's your name? | `What's your` |
-| Can I add you on WeChat? | `Can I`、`add you` |
-| I'll download it right now. | `I'll` 缩略、`right now` |
-| Yours is really cool too. | `Yours is` |
-| We're friends now! | `We're` |
-| I don't have WeChat. | `don't have` |
+| 词 | 可能弱读 | 适用边界 |
+| --- | --- | --- |
+| to | /tə/ | 非重读时 |
+| you | /jə/ | 非重读时 |
+| your | /jə/（非卷舌口音） | 卷舌口音会保留 /r/；不作为唯一正确形式 |
+| and | /ən/ | 非重读时 |
+| can | /kən/ | 非重读时 |
+| have | /həv/、/əv/、/v/ | 助动词用法可弱读；本集 `I don't have WeChat` 是实义动词，不能套用此行 |
 
-## 功能词弱读
+参考：[Cambridge：have 的实义动词与助动词用法](https://dictionary.cambridge.org/grammar/british-grammar/have)、[Peter Roach：have 的强弱读适用条件](https://www.personal.rdg.ac.uk/~llsroach/weakforms/l27.pdf)。
 
-| 词 | 常见弱读 |
-| --- | --- |
-| to | /tə/ |
-| you | /jə/ |
-| your | /jə/ |
-| and | /ən/ |
-| can | /kən/ |
-| have | /əv/ |
-
-弱读表是通用规则，素材没有逐条标注。
+语音转写正确只能说明识别出了文字，不能证明重音、节奏和具体音素准确。需要判断实际发音时应听原音；以上推导不作为硬性发音结论。

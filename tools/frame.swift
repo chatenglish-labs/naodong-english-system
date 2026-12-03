@@ -4,7 +4,7 @@ import AppKit
 
 // 抽单帧，用于回看 OCR 结果、校对台词和音标。
 // 用法：frame <video> <seconds> <out.jpg>
-// 编译：swiftc -O scripts/bilibili-material/frame.swift -o /tmp/ce-frame
+// 编译：swiftc -O tools/frame.swift -o /tmp/ce-frame
 
 let args = CommandLine.arguments
 guard args.count >= 4 else {
@@ -13,7 +13,10 @@ guard args.count >= 4 else {
 }
 
 let url = URL(fileURLWithPath: args[1])
-let seconds = Double(args[2]) ?? 0
+guard let seconds = Double(args[2]), seconds.isFinite, seconds >= 0 else {
+    FileHandle.standardError.write("invalid seconds\n".data(using: .utf8)!)
+    exit(2)
+}
 let out = URL(fileURLWithPath: args[3])
 
 let asset = AVURLAsset(url: url)
