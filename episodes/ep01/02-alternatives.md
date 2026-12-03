@@ -1,6 +1,6 @@
 # 列举与替换语料
 
-素材里成组给出的替换例句，逐组收全。
+素材里成组给出的替换例句。英文保留，中文和提示为整理说明；是否完整以 07-coverage.md 的证据核实状态为准。
 
 ## 社交平台
 
@@ -11,7 +11,7 @@
 | Can I follow you on Weibo? | 我能关注你微博吗？ |
 | Can I DM you on Douyin? | 我能给你发抖音私信吗？ |
 | Can I add you on QQ? | 我能加你 QQ 吗？ |
-| Can we add each other on QQ? | 我们能互相加 QQ 吗？（能听懂，但上一种更常见） |
+| Can we add each other on QQ? | 我们能互相加 QQ 吗？（视频偏好上一种；不作为通用频率结论） |
 
 ## 立刻马上
 
@@ -50,4 +50,4 @@
 
 ## 连读弱读
 
-视频只明确标注了一处，见 [04-pronunciation.md](04-pronunciation.md)。
+目前确认画面强调 `to` 一处；不是全部实际语音现象的清单，见 [04-pronunciation.md](04-pronunciation.md)。

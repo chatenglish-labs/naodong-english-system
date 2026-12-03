@@ -3,20 +3,22 @@
   "cid": 41666281553,
   "title": "《穿越进英语强制学习系统里》第1集",
   "duration": 774,
+  "part": "《穿越进英语强制学习系统里》第1集",
+  "published_at": "2026-09-07T11:30:00.000Z",
+  "source_url": "https://www.bilibili.com/video/BV1W3bK6cEYW?p=1",
+  "fetched_at": "2026-12-03T16:11:45.373Z",
   "page": 1,
   "audio": {
     "id": 30280,
     "bandwidth": 179176,
     "codecs": "mp4a.40.2",
-    "path": "/tmp/ce-fetch-test/audio.m4a",
-    "url": "https://upos-sz-mirrorcosov.bilivideo.com/upgcxcode/53/15/41666281553/41666281553-1-30280.m4s?e=ig8euxZM2rNcNbdlhoNvNC8BqJIzNbfqXBvEqxTEto8BTrNvN0GvT90W5JZMkX_YN0MvXg8gNEV4NC8xNEV4N03eN0B5tZlqNxTEto8BTrNvNeZVuJ10Kj_g2UB02J0mN0B5tZlqNCNEto8BTrNvNC7MTX502C8f2jmMQJ6mqF2fka1mqx6gqj0eN0B599M=&platform=pc&gen=playurlv3&os=cosovbv&og=hw&mid=0&oi=2595387286&deadline=1796295241&nbs=1&uipk=5&trid=42fa1b9885c34ce3b34ac3c7c052e93u&upsig=c7b5ac5f1c1f1b71e872ddae93714c02&uparams=e,platform,gen,os,og,mid,oi,deadline,nbs,uipk,trid&bvc=vod&nettype=0&bw=179392&lrs=0&V=v3.1.4.0&dl=0&f=u_0_0&qn_dyeid=a907b22b13dbae660035c5ec6b112e29&agrr=1&buvid=BC07C02F-82CC-B8B5-88B1-D3BAE8D81E2F40085infoc&build=0&orderid=1,2"
+    "path": "audio.m4a"
   },
   "video": {
     "id": 32,
     "codecid": 7,
     "width": 852,
     "height": 480,
-    "path": "/tmp/ce-fetch-test/video.mp4",
-    "url": "https://upos-sz-mirrorcosov.bilivideo.com/upgcxcode/53/15/41666281553/41666281553-1-30032.m4s?e=ig8euxZM2rNcNbdlhoNvNC8BqJIzNbfqXBvEqxTEto8BTrNvN0GvT90W5JZMkX_YN0MvXg8gNEV4NC8xNEV4N03eN0B5tZlqNxTEto8BTrNvNeZVuJ10Kj_g2UB02J0mN0B5tZlqNCNEto8BTrNvNC7MTX502C8f2jmMQJ6mqF2fka1mqx6gqj0eN0B599M=&mid=0&deadline=1796295241&nbs=1&uipk=5&gen=playurlv3&og=hw&trid=42fa1b9885c34ce3b34ac3c7c052e93u&platform=pc&oi=2595387286&os=cosovbv&upsig=7faa3f7c551fa1d94c31b3f4c3952f6a&uparams=e,mid,deadline,nbs,uipk,gen,og,trid,platform,oi,os&bvc=vod&nettype=0&bw=173581&lrs=0&V=v3.1.4.0&buvid=BC07C02F-82CC-B8B5-88B1-D3BAE8D81E2F40085infoc&build=0&dl=0&f=u_0_0&qn_dyeid=a907b22b13dbae660035c5ec6b112e29&agrr=1&orderid=1,2"
+    "path": "video.mp4"
   }
 }

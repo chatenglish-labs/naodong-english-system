@@ -8,7 +8,7 @@
 
 - macOS（用到 AVFoundation、Vision、AppKit）
 - `swiftc`：随 Xcode Command Line Tools 提供
-- `node` ≥ 18（用内置 `fetch`）
+- `node` ≥ 24（内置 `fetch`、`Headers.getSetCookie`、超时信号；与本机验证环境一致）
 - `afconvert`：系统自带
 
 不需要 `yt-dlp`、`ffmpeg`、Python。
@@ -17,7 +17,10 @@
 
 ```bash
 # 1. 下载音轨和 480P 视频
-node tools/fetch.mjs BV1W3bK6cEYW episodes/ep01
+node tools/fetch.mjs BV1W3bK6cEYW /tmp/ep01-fetch
+# 多 P 时显式传第几个 P：node tools/fetch.mjs <BV号> <空目录> <分P号>
+# 核对 meta 的 bvid / page / cid / duration 后，将媒体放到本地 episodes/ep01/。
+# meta.json 经核对后入库，CDN 临时签名 URL 不入库。
 
 # 2. 音轨转 16 kHz 单声道 WAV（后续接 ASR 或听音校对）
 afconvert -f WAVE -d LEI16@16000 -c 1 episodes/ep01/audio.m4a episodes/ep01/audio.wav
@@ -26,13 +29,13 @@ afconvert -f WAVE -d LEI16@16000 -c 1 episodes/ep01/audio.m4a episodes/ep01/audi
 swiftc -O tools/ocr.swift -o /tmp/ce-ocr
 swiftc -O tools/frame.swift -o /tmp/ce-frame
 
-# 4. 逐秒 OCR。长视频可以按时间段拆成多个进程并行。
-/tmp/ce-ocr episodes/ep01/video.mp4 episodes/ep01/ocr-a.jsonl 1.0 0 200 &
-/tmp/ce-ocr episodes/ep01/video.mp4 episodes/ep01/ocr-b.jsonl 1.0 195 400 &
-wait
+# 4. 完整覆盖本集；新集把 774 换成 meta.json 的 duration。
+# 分片时每段均须成功，不要只用 wait 的最后一个退出码判断全部成功。
+/tmp/ce-ocr episodes/ep01/video.mp4 episodes/ep01/ocr-full.jsonl 1 0 774
 
-# 5. 合并成时间线
-node tools/timeline.mjs episodes/ep01/ocr-*.jsonl > episodes/ep01/timeline.txt
+# 5. 按完整时长与采样间隔验证，成功后才替换时间线
+node tools/timeline.mjs 774 1 episodes/ep01/ocr-full.jsonl > /tmp/ep01-timeline.txt &&
+  cp /tmp/ep01-timeline.txt episodes/ep01/timeline.txt
 
 # 6. 回看某一帧，校对 OCR 误识别
 /tmp/ce-frame episodes/ep01/video.mp4 762 /tmp/frame-762.jpg
@@ -47,7 +50,7 @@ node tools/timeline.mjs episodes/ep01/ocr-*.jsonl > episodes/ep01/timeline.txt
   audio.wav      # 16 kHz 单声道
   video.mp4      # 480P avc
   meta.json      # bvid、cid、标题、时长、选中流的信息
-  ocr-a.jsonl    # 每行 {"t": 秒, "text": ["识别到的行"]}
+  ocr-full.jsonl # 每行 {"t": 秒, "text": ["过滤后的行"], "rawText": ["原始识别行"]}
   timeline.txt   # 合并后的时间线
 ```
 
@@ -61,6 +64,10 @@ node tools/timeline.mjs episodes/ep01/ocr-*.jsonl > episodes/ep01/timeline.txt
 - **403**：下载必须带 `Range: bytes=0-` 和 `Referer`；失败依次尝试 `backupUrl`。
 - **OCR**：`accurate` 级别，语言 `zh-Hans` + `en-US`，开启语言纠正，画面宽度限制 1280。
 - **过滤**：包含 `脑洞部长`、`bilibili`、`STATUS`、`RUNNING`、`ACTIVE`、`COMPLETE` 的行整行丢弃；整行等于 `www`、`ENGI`、`ENGL`、`ENGLISH LEARNING SYSTEM` 等界面框架文字时也丢弃。
-- **合并**：同一秒取一条；连续相同文本且间隔 ≤ 2 秒合并成一段。
+- **保全**：原始识别留在 `rawText`，时间线优先使用原文；过滤不再丢失唯一证据。
+- **合并**：保留小数时间，重叠时间点取并集；连续相同文本按采样间隔合并。完整采样缺失、错误记录和坏 JSON 会以非零退出，输出不会冒充完整时间线。
+- **失败**：OCR 单帧失败记录时间和错误，整次返回非零；输出写失败也报错。下载有超时、备用地址、长度核对和临时文件，不覆盖已有结果目录。
+
+自检：`node --test tools/*.test.mjs`；Swift 编译后用短区间验证输出，参数非法或不可读视频应返回非零。
 
 这些参数是第 1 集验证过的。换系列或换字幕样式时，先看时间线再调。
