@@ -4,9 +4,10 @@
  * Usage: node tools/build-site.mjs
  */
 import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
-import { join, resolve } from 'node:path'
+import { dirname, join, resolve } from 'node:path'
+import { fileURLToPath } from 'node:url'
 
-const ROOT = resolve(import.meta.dirname, '..')
+const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const EPISODES_DIR = join(ROOT, 'episodes')
 const SITE_DIR = join(ROOT, 'site')
 const DIST_DIR = join(SITE_DIR, 'dist')
