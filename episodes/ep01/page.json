@@ -1,0 +1,220 @@
+{
+  "episode": 1,
+  "slug": "ep01",
+  "title": "初次见面：加微信、扫码与夸头像",
+  "summary": "奥利和丹尼初次见面，从交换名字、问好，到加微信、对方没装微信立刻下载、扫码、互相夸头像，最后笑着确认彼此既是朋友也是室友。",
+  "published_at": "2026-09-07",
+  "duration": "12:54",
+  "bvid": "BV1W3bK6cEYW",
+  "source_url": "https://www.bilibili.com/video/BV1W3bK6cEYW?p=1",
+  "status_note": "14 句主线台词原帧已核；音标与完整听音待复核",
+  "speakers": {
+    "ollie": { "name": "奥利", "tone": "accent" },
+    "danny": { "name": "丹尼", "tone": "express" }
+  },
+  "dialogue": [
+    { "speaker": "ollie", "en": "Hi, what's your name?", "zh": "你好，你叫什么名字？" },
+    { "speaker": "danny", "en": "My name is Danny. And you?", "zh": "我叫丹尼，你呢？" },
+    { "speaker": "ollie", "en": "I'm Ollie. Nice to meet you.", "zh": "我叫奥利，很高兴认识你。" },
+    { "speaker": "danny", "en": "Nice to meet you too.", "zh": "我也很高兴认识你。" },
+    { "speaker": "ollie", "en": "{{Can I add you on WeChat?|#pat-1}}", "zh": "我能加你微信吗？" },
+    { "speaker": "danny", "en": "I don't have WeChat.", "zh": "我没有微信。" },
+    { "speaker": "ollie", "en": "Oh, {{never mind then|#tips-box}}.", "zh": "哦，那就算了。" },
+    { "speaker": "danny", "en": "{{I'll download it right now.|#pat-2}}", "zh": "我现在就下载。" },
+    { "speaker": "ollie", "en": "Awesome!", "zh": "太棒了！" },
+    { "speaker": "ollie", "en": "{{Let me scan yours.|#pat-3}}", "zh": "我来扫你的吧。" },
+    { "speaker": "ollie", "en": "Is this your {{profile picture|#cmp-profile}}? It's so cute.", "zh": "这是你的头像吗？好可爱。" },
+    { "speaker": "danny", "en": "Thanks. {{Yours|#pat-4}} is really cool too.", "zh": "谢谢，你的也很酷。" },
+    { "speaker": "danny", "en": "We're friends now!", "zh": "我们现在是朋友啦！" },
+    { "speaker": "ollie", "en": "And roommates too!", "zh": "而且还是室友呢！" }
+  ],
+  "patterns": [
+    {
+      "id": "pat-1",
+      "tab": "on + App",
+      "formula": [
+        { "kind": "pill", "text": "Can I" },
+        { "kind": "slot", "text": "动作" },
+        { "kind": "pill", "text": "you on" },
+        { "kind": "slot", "text": "社交平台" }
+      ],
+      "note": "在社交平台上加好友、关注、发私信",
+      "rows": [
+        { "zh": "我能加你微信吗？", "en": "**Can I** [add] **you on** [WeChat]?" },
+        { "zh": "我能关注你微博吗？", "en": "**Can I** [follow] **you on** [Weibo]?" },
+        { "zh": "我能给你发抖音私信吗？", "en": "**Can I** [DM] **you on** [Douyin]?" },
+        { "zh": "我能加你 QQ 吗？", "en": "**Can I** [add] **you on** [QQ]?", "alt": "Can we add each other on QQ?" }
+      ]
+    },
+    {
+      "id": "pat-2",
+      "tab": "will + right now",
+      "formula": [
+        { "kind": "pill", "text": "I'll" },
+        { "kind": "slot", "text": "动词短语" },
+        { "kind": "pill", "text": "right now" }
+      ],
+      "note": "当下决定立刻马上就去做",
+      "rows": [
+        { "zh": "我现在就下载。", "en": "**I'll** [download it] **right now**." },
+        { "zh": "我现在就给他发消息。", "en": "**I'll** [text him] **right now**." },
+        { "zh": "我现在就做（作业）。", "en": "**I'll** [do it] **right now**." },
+        { "zh": "我现在就发你（照片）。", "en": "**I'll** [send them to you] **right now**." },
+        { "zh": "我现在就付你钱。", "en": "**I'll** [pay you] **right now**." }
+      ]
+    },
+    {
+      "id": "pat-3",
+      "tab": "Let me",
+      "formula": [
+        { "kind": "pill", "text": "Let me" },
+        { "kind": "slot", "text": "动词原形" }
+      ],
+      "note": "主动提出「我来帮你做某事」",
+      "rows": [
+        { "zh": "我来帮你吧。", "en": "**Let me** [help you]." },
+        { "zh": "我来开门吧。", "en": "**Let me** [open the door]." },
+        { "zh": "我来搬吧。", "en": "**Let me** [carry it]." },
+        { "zh": "我来扫你的码。", "en": "**Let me** [scan your QR code].", "alt": "Let me scan yours." }
+      ]
+    },
+    {
+      "id": "pat-4",
+      "tab": "yours 指代",
+      "formula": [
+        { "kind": "pill", "text": "yours" },
+        { "kind": "slot", "text": "= 你的那个东西" }
+      ],
+      "note": "双方都知道指什么时，省去重复名词",
+      "rows": [
+        { "zh": "我能用你的（笔）吗？", "en": "Can I use **yours**?" },
+        { "zh": "这是你的吗？", "en": "Is this **yours**?" },
+        { "zh": "你的在哪里？", "en": "Where is **yours**?" },
+        { "zh": "你的是白色的。", "en": "**Yours** is [white]." }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "cmp-scan",
+      "left": {
+        "label": "scan your QR code / yours",
+        "def": "加好友时「扫你的二维码」，宾语是码",
+        "examples": [
+          { "en": "Let me **scan your QR code**.", "zh": "我来扫你的二维码。" },
+          { "en": "My camera is open—let me **scan yours**.", "zh": "我相机开着呢，我来扫你的吧。" }
+        ]
+      },
+      "right": {
+        "label": "scan you",
+        "def": "字面是「扫描你这个人」（如安检、体检）",
+        "examples": [
+          { "en": "Security needs to **scan you** at the gate.", "zh": "安检口需要对你进行安检扫描。" },
+          { "en": "The nurse will **scan you** in a minute.", "zh": "护士一会儿会给你做扫描检查。" }
+        ]
+      }
+    },
+    {
+      "id": "cmp-pronoun",
+      "left": {
+        "label": "it（单数/不可数）",
+        "def": "指代前文提到的单个 App、物品或作业",
+        "examples": [
+          { "en": "I don't have WeChat, so I'll download **it** right now.", "zh": "我没装微信，我现在就下载。" },
+          { "en": "About my homework—I'll do **it** right now.", "zh": "作业的话，我现在就写。" }
+        ]
+      },
+      "right": {
+        "label": "them（复数）",
+        "def": "指代前文提到的多张照片、多个物品",
+        "examples": [
+          { "en": "I found those photos—I'll send **them** to you right now.", "zh": "找到那些照片了，我现在就发你。" },
+          { "en": "Your books are on the desk. Let me carry **them**.", "zh": "你的书在桌上，我来帮你拿吧。" }
+        ]
+      }
+    },
+    {
+      "id": "cmp-add",
+      "left": {
+        "label": "Can I add you on ...?",
+        "def": "最轻快直接地问「我能加你吗」",
+        "examples": [
+          { "en": "**Can I add you on** WeChat?", "zh": "我能加你微信吗？" },
+          { "en": "**Can I follow you on** Weibo?", "zh": "我能关注你微博吗？" }
+        ]
+      },
+      "right": {
+        "label": "Can we add each other?",
+        "def": "强调「咱们互加一下」，同样自然可懂",
+        "examples": [
+          { "en": "**Can we add each other** on QQ?", "zh": "我们能互加一下 QQ 吗？" },
+          { "en": "Let's **add each other** so we can stay in touch.", "zh": "咱们互加一下，方便联系。" }
+        ]
+      }
+    },
+    {
+      "id": "cmp-profile",
+      "left": {
+        "label": "profile picture / profile pic",
+        "def": "首次提到社交账号头像时说出全称或简称",
+        "examples": [
+          { "en": "Is this your **profile picture**? It's so cute.", "zh": "这是你的头像吗？好可爱。" },
+          { "en": "I love your new **profile pic**!", "zh": "好喜欢你的新头像！" }
+        ]
+      },
+      "right": {
+        "label": "Yours is ... too.",
+        "def": "对方刚夸完，直接用 Yours 省力回赞",
+        "examples": [
+          { "en": "Thanks! **Yours** is really cool too.", "zh": "谢谢！你的也很酷。" },
+          { "en": "Aw, thanks—I really like **yours** too.", "zh": "谢谢，我也很喜欢你的。" }
+        ]
+      }
+    }
+  ],
+  "tips": [
+    {
+      "key": "Oh, never mind then.",
+      "desc": "对方说没有某账号或条件不满足时，轻松收回请求（也可以说 Then never mind）。",
+      "example": "— I don't have WeChat. — Oh, never mind then."
+    },
+    {
+      "key": "DM",
+      "desc": "Direct Message 的缩写，作动词直接表示「发私信」。",
+      "example": "Can I DM you on Douyin?"
+    },
+    {
+      "key": "Awesome!",
+      "desc": "口语高频正面回应，表示「太棒了 / 太好了」。",
+      "example": "— I'll download it right now. — Awesome!"
+    }
+  ],
+  "vocab": [
+    {
+      "group": "社交与联系",
+      "items": [
+        { "en": "add / follow / DM", "zh": "添加 / 关注 / 发私信" },
+        { "en": "WeChat / Weibo / Douyin", "zh": "微信 / 微博 / 抖音" },
+        { "en": "download", "zh": "下载" },
+        { "en": "QR code", "zh": "二维码" },
+        { "en": "scan", "zh": "扫描" },
+        { "en": "profile picture / pic", "zh": "头像" },
+        { "en": "text him", "zh": "给他发消息" },
+        { "en": "roommate", "zh": "室友" }
+      ]
+    },
+    {
+      "group": "日常动作与回应",
+      "items": [
+        { "en": "never mind", "zh": "算了，没关系" },
+        { "en": "right now", "zh": "立刻，马上" },
+        { "en": "awesome", "zh": "太棒了" },
+        { "en": "help / open / carry", "zh": "帮忙 / 打开 / 搬运" },
+        { "en": "pay you", "zh": "付你钱" },
+        { "en": "cute / really cool", "zh": "可爱的 / 真的很酷" },
+        { "en": "pen / white", "zh": "笔 / 白色的" },
+        { "en": "yours", "zh": "你的（那个东西）" }
+      ]
+    }
+  ]
+}

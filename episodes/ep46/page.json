@@ -1,0 +1,273 @@
+{
+  "episode": 46,
+  "slug": "ep46",
+  "title": "哪个是油门哪个是刹车？",
+  "summary": "欧文开车路遇去花店的尼克，招呼他上车顺路送一程。两人聊起学开车，欧文靠边停车让尼克坐上驾驶位体验方向盘、油门和刹车，结果尼克够不到踏板。",
+  "published_at": "2026-12-29",
+  "duration": "22:37",
+  "bvid": "BV1w12wzVEDp",
+  "source_url": "https://www.bilibili.com/video/BV1w12wzVEDp?p=1",
+  "status_note": "文字已整理；原帧逐字、音标与音频听辨待复核",
+  "speakers": {
+    "owen": { "name": "欧文", "tone": "accent" },
+    "nick": { "name": "尼克", "tone": "express" }
+  },
+  "dialogue": [
+    { "speaker": "owen", "en": "Nick, {{where are you headed|#pat-1}}?", "zh": "尼克，你去哪里呀？" },
+    { "speaker": "nick", "en": "I'm going to the flower shop.", "zh": "我去花店。" },
+    { "speaker": "owen", "en": "{{Hop in!|#cmp-hop}} I'll drive you there.", "zh": "上车，我带你去。" },
+    { "speaker": "nick", "en": "Okay! Thanks!", "zh": "好！谢谢！" },
+    { "speaker": "nick", "en": "When did you learn to drive?", "zh": "你什么时候学会开车的呀？" },
+    { "speaker": "owen", "en": "Two years ago.", "zh": "两年前。" },
+    { "speaker": "nick", "en": "{{Is it hard to learn to drive?|#pat-2}}", "zh": "学开车难吗？" },
+    { "speaker": "owen", "en": "{{Not really.|#tips-box}} Why?", "zh": "不怎么难，怎么了？" },
+    { "speaker": "nick", "en": "{{I'm really interested in driving|#pat-3}} these days.", "zh": "我最近对开车很感兴趣。" },
+    { "speaker": "owen", "en": "Really?", "zh": "真的吗？" },
+    { "speaker": "nick", "en": "Yeah! Can I {{sit in the driver's seat|#cmp-seat}} for a bit?", "zh": "嗯！我能坐一下驾驶位吗？" },
+    { "speaker": "owen", "en": "{{Sure.|#cmp-sure}} Let me {{pull over|#cmp-pullover}} first.", "zh": "当然，我先靠边停一下车。" },
+    { "speaker": "owen", "en": "{{Go ahead!|#cmp-goahead}}", "zh": "坐吧！" },
+    { "speaker": "nick", "en": "Is this {{an electric car|#tips-box}} or a gas car?", "zh": "这是电车还是油车呀？" },
+    { "speaker": "owen", "en": "An electric car.", "zh": "电车。" },
+    { "speaker": "nick", "en": "This is the steering wheel, right?", "zh": "这是方向盘，对吧？" },
+    { "speaker": "owen", "en": "Yep!", "zh": "对！" },
+    { "speaker": "owen", "en": "You can put your hands on the steering wheel and {{try turning it|#cmp-try}}.", "zh": "你可以把手放在方向盘上，试着转一转。" },
+    { "speaker": "nick", "en": "Which one is the gas pedal, and which one is the brake?", "zh": "哪个是油门，哪个是刹车呀？" },
+    { "speaker": "owen", "en": "{{The left one|#tips-box}} is the brake. The right one is the gas pedal.", "zh": "左边这个是刹车，右边的是油门。" },
+    { "speaker": "owen", "en": "You can put your foot on the brake and {{try pressing it|#cmp-try}}.", "zh": "你可以把脚放刹车上，踩踩试试。" },
+    { "speaker": "nick", "en": "Okay! I can't reach it!", "zh": "好！我够不到耶！", "note": "（欧文：Haha!）" }
+  ],
+  "patterns": [
+    {
+      "id": "pat-1",
+      "tab": "head",
+      "formula": [
+        { "kind": "pill", "text": "head / heading / headed" },
+        { "kind": "slot", "text": "目的地" }
+      ],
+      "note": "与 go 互换，日常更地道",
+      "rows": [
+        { "zh": "咱们去电影院吧。", "en": "Let's **head** to [the movie theater].", "alt": "Let's go to the movie theater." },
+        { "zh": "咱们回家吧。", "en": "Let's **head** [home].", "alt": "Let's go home." },
+        { "zh": "我正去超市呢。", "en": "I'm **heading** / **headed** to [the supermarket]." },
+        { "zh": "你也去公司吗？", "en": "Are you **heading** / **headed** to [the office] too?" },
+        { "zh": "她去图书馆。", "en": "She's **heading** / **headed** to [the library]." },
+        { "zh": "他们现在去哪儿 / 你们去哪儿呀？", "en": "Where are they **heading** now?", "alt": "Where are you **headed**?" }
+      ]
+    },
+    {
+      "id": "pat-2",
+      "tab": "Is it ... to",
+      "formula": [
+        { "kind": "pill", "text": "Is it" },
+        { "kind": "slot", "text": "形容词" },
+        { "kind": "pill", "text": "to" },
+        { "kind": "slot", "text": "动词原形 ..." }
+      ],
+      "note": "先问感受，再说具体做什么",
+      "rows": [
+        { "zh": "学骑滑板车难吗？", "en": "**Is it** [hard] **to** [learn to ride a scooter]?" },
+        { "zh": "学做饭容易吗？", "en": "**Is it** [easy] **to** [learn to cook]?" },
+        { "zh": "学滑雪贵吗？", "en": "**Is it** [expensive] **to** [learn to ski]?" },
+        { "zh": "在海里游泳好玩吗？", "en": "**Is it** [fun] **to** [swim in the sea]?" },
+        { "zh": "在那儿停车容易吗？", "en": "**Is it** [easy] **to** [park there]?" },
+        { "zh": "用手机做游戏难吗？", "en": "**Is it** [hard] **to** [make a game with a phone]?" }
+      ]
+    },
+    {
+      "id": "pat-3",
+      "tab": "interested in",
+      "formula": [
+        { "kind": "pill", "text": "be interested in" },
+        { "kind": "slot", "text": "名词 / 动词-ing" }
+      ],
+      "note": "介词 in 后接动作要变 -ing",
+      "rows": [
+        { "zh": "我对数学很感兴趣。", "en": "I'm really **interested in** [math]." },
+        { "zh": "她最近对太空很感兴趣。", "en": "She's really **interested in** [space] these days." },
+        { "zh": "他对音乐不感兴趣。", "en": "He isn't **interested in** [music]." },
+        { "zh": "他对弹吉他不感兴趣。", "en": "He isn't **interested in** [playing the guitar]." },
+        { "zh": "我对做游戏更感兴趣。", "en": "I'm more **interested in** [making games]." },
+        { "zh": "她对学开车感兴趣吗？", "en": "Is she **interested in** [learning to drive]?" }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "cmp-pullover",
+      "left": {
+        "label": "pull over",
+        "def": "开着车临时靠边停一下",
+        "examples": [
+          { "en": "Sure. Let me **pull over** first.", "zh": "当然，我先靠边停一下车。" },
+          { "en": "Can you **pull over** right here? I'll get out.", "zh": "能在这儿靠边停一下吗？我在这儿下。" }
+        ]
+      },
+      "right": {
+        "label": "park",
+        "def": "找个车位把车停好",
+        "examples": [
+          { "en": "Is it easy to **park** there?", "zh": "在那儿停车容易吗？" },
+          { "en": "I'll **park** in front of the flower shop.", "zh": "我把车停在花店门口。" }
+        ]
+      }
+    },
+    {
+      "id": "cmp-try",
+      "left": {
+        "label": "try doing",
+        "def": "试着做一下这个动作、体验看看",
+        "examples": [
+          { "en": "Put your hands on the wheel and **try turning** it.", "zh": "把手放方向盘上，试着转一转。" },
+          { "en": "Put your foot on the brake and **try pressing** it.", "zh": "把脚放刹车上，踩踩试试。" }
+        ]
+      },
+      "right": {
+        "label": "try to do",
+        "def": "用力、设法去做成某件事",
+        "examples": [
+          { "en": "The wheel is stuck—**try to turn** it harder.", "zh": "方向盘卡住了，使劲把它转一下。" },
+          { "en": "I'm **trying to reach** the pedal, but I can't.", "zh": "我在努力够踏板，但够不到。" }
+        ]
+      }
+    },
+    {
+      "id": "cmp-seat",
+      "left": {
+        "label": "in the seat",
+        "def": "人「坐在」某个座位里",
+        "examples": [
+          { "en": "Can I sit **in the driver's seat** for a bit?", "zh": "我能坐一下驾驶位吗？" },
+          { "en": "Excuse me, you're sitting **in my seat**.", "zh": "不好意思，你坐到我的座位上了。" }
+        ]
+      },
+      "right": {
+        "label": "on the seat",
+        "def": "物品放在座位表面上",
+        "examples": [
+          { "en": "You can put your bag **on the back seat**.", "zh": "你可以把包放后排座位上。" },
+          { "en": "I left my phone **on the passenger seat**.", "zh": "我把手机忘在副驾驶座上了。" }
+        ]
+      }
+    },
+    {
+      "id": "cmp-goahead",
+      "left": {
+        "label": "Go ahead!",
+        "def": "回应对方请求：可以，你做吧",
+        "examples": [
+          { "en": "— Can I sit here? — **Go ahead!**", "zh": "— 我能坐这儿吗？— 坐吧！" },
+          { "en": "— Can I ask you a question? — **Go ahead.**", "zh": "— 能问你个问题吗？— 你问吧。" }
+        ]
+      },
+      "right": {
+        "label": "Please",
+        "def": "主动客气地请对方做某事",
+        "examples": [
+          { "en": "**Please** buckle up before we go.", "zh": "出发前请系好安全带。" },
+          { "en": "Could you pass me that map, **please**?", "zh": "麻烦把那张地图递给我好吗？" }
+        ]
+      }
+    },
+    {
+      "id": "cmp-hop",
+      "left": {
+        "label": "Hop in!",
+        "def": "熟人之间更轻快口语地招呼上车",
+        "examples": [
+          { "en": "**Hop in!** I'll drive you there.", "zh": "上车，我带你去。" },
+          { "en": "**Hop in**, I'll give you a ride home.", "zh": "快上车，我顺路捎你回家。" }
+        ]
+      },
+      "right": {
+        "label": "Get in!",
+        "def": "中性通用的「上（小）车」",
+        "examples": [
+          { "en": "**Get in**, it's starting to rain.", "zh": "快上车吧，开始下雨了。" },
+          { "en": "Small car: **get in** · Bus / train: **get on**.", "zh": "小轿车用 get in，公交/火车用 get on。" }
+        ]
+      }
+    },
+    {
+      "id": "cmp-sure",
+      "left": {
+        "label": "Sure",
+        "def": "轻松随和的「行啊 / 没问题」",
+        "examples": [
+          { "en": "**Sure.** Let me pull over first.", "zh": "行啊，我先靠边停一下。" },
+          { "en": "— Mind if I open the window? — **Sure!**", "zh": "— 我开下窗行吗？— 没问题！" }
+        ]
+      },
+      "right": {
+        "label": "Of course",
+        "def": "语气更肯定：「当然可以啦」",
+        "examples": [
+          { "en": "**Of course!** Take your time.", "zh": "当然可以啦！慢慢来。" },
+          { "en": "— Can you teach me sometime? — **Of course!**", "zh": "— 改天能教教我吗？— 当然没问题！" }
+        ]
+      }
+    }
+  ],
+  "tips": [
+    {
+      "key": "Not really.",
+      "desc": "委婉简短地回应「不怎么、不太」，直接承接前文形容词。",
+      "example": "— Are you hungry? — Not really. （— 你饿吗？— 不太饿。）"
+    },
+    {
+      "key": "for a bit",
+      "desc": "表示「一会儿」，放句尾非常自然。",
+      "example": "Let's go to the park for a bit. （咱们去公园玩一会儿吧。）"
+    },
+    {
+      "key": "an electric car",
+      "desc": "可数单数不能裸奔；electric 元音开头用 **an**，特指这辆车的方向盘用 **the** steering wheel。",
+      "example": "Is this an electric car or a gas car?"
+    },
+    {
+      "key": "the left / right one",
+      "desc": "承接前文提到的两个东西，用 one 避免重复名词。",
+      "example": "The left one is the brake. The right one is the gas pedal."
+    },
+    {
+      "key": "I can't reach it!",
+      "desc": "够不到前文刚提到的物件时，补上代词 it 更完整自然。",
+      "example": "The pedal is too far—I can't reach it!"
+    }
+  ],
+  "vocab": [
+    {
+      "group": "车内与驾驶",
+      "items": [
+        { "en": "driver's seat", "zh": "驾驶位" },
+        { "en": "front passenger seat", "zh": "副驾驶位" },
+        { "en": "back seat", "zh": "后排座位" },
+        { "en": "electric car", "zh": "电车，电动汽车" },
+        { "en": "gas car", "zh": "油车，汽油车" },
+        { "en": "steering wheel", "zh": "方向盘" },
+        { "en": "gas pedal", "zh": "油门踏板" },
+        { "en": "brake", "zh": "刹车" },
+        { "en": "pull over", "zh": "靠边停车" },
+        { "en": "hop in", "zh": "上车（口语）" },
+        { "en": "press / pressing", "zh": "踩下，按压" },
+        { "en": "reach", "zh": "够到" }
+      ]
+    },
+    {
+      "group": "日常高频与拓展",
+      "items": [
+        { "en": "head / heading / headed", "zh": "朝某处去，前往" },
+        { "en": "flower shop", "zh": "花店" },
+        { "en": "movie theater", "zh": "电影院" },
+        { "en": "office / library", "zh": "公司办公室 / 图书馆" },
+        { "en": "learn to drive", "zh": "学开车" },
+        { "en": "two years ago", "zh": "两年前" },
+        { "en": "not really", "zh": "不怎么，不太" },
+        { "en": "be interested in", "zh": "对……感兴趣" },
+        { "en": "these days", "zh": "最近，这些天" },
+        { "en": "for a bit", "zh": "一会儿" },
+        { "en": "go ahead", "zh": "可以啊，请吧" },
+        { "en": "ride a scooter / ski", "zh": "骑滑板车 / 滑雪" }
+      ]
+    }
+  ]
+}

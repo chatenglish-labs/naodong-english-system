@@ -1,0 +1,1385 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EP 46 · 哪个是油门哪个是刹车？ · 脑洞部长英语语料</title>
+  <style>
+    :root {
+      --bg: #fafafa;
+      --surface: #ffffff;
+      --surface-subtle: #f7f7f8;
+      --surface-2: #f0f0f2;
+      --line: #e6e6e9;
+      --line-subtle: rgba(17, 19, 24, 0.07);
+      --line-strong: #d4d4d8;
+
+      --ink: #111113;
+      --ink-body: #3f3f46;
+      --ink-2: #66666e;
+      --ink-3: #8b8b95;
+
+      --accent: #2f6bff;
+      --accent-soft: #eef3ff;
+      --accent-text: #2459e6;
+
+      --express: #0d9488;
+      --express-soft: #e6f7f5;
+      --express-text: #0f766e;
+
+      --mark: #fff1b8;
+      --mark-hover: #ffe58f;
+
+      --font-sans: 'Geist Variable', -apple-system, BlinkMacSystemFont, 'Segoe UI',
+        'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif;
+      --font-mono: 'Geist Mono Variable', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+      --r-sm: 6px;
+      --r-md: 8px;
+      --r-lg: 12px;
+      --r-full: 999px;
+      --ease: cubic-bezier(0.2, 0, 0, 1);
+    }
+
+    * { box-sizing: border-box; }
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+    }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      font-size: 14px;
+    }
+    a { color: inherit; text-decoration: none; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(250, 250, 250, 0.88);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--line-subtle);
+    }
+    .topbar-inner {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+    .brand-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      flex: none;
+    }
+    .brand-text {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .brand-sep { color: var(--line-strong); font-weight: 400; margin: 0 2px; }
+    .brand-sub { color: var(--ink-2); font-weight: 400; }
+    .topbar-actions { display: flex; align-items: center; gap: 8px; flex: none; }
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: var(--r-md);
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--ink-body);
+      font-size: 12.5px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: border-color 140ms var(--ease), color 140ms var(--ease), background 140ms var(--ease);
+    }
+    .btn-ghost:hover {
+      border-color: var(--line-strong);
+      color: var(--ink);
+      background: var(--surface-subtle);
+    }
+
+    .shell {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 36px 24px 80px;
+      display: grid;
+      grid-template-columns: 168px minmax(0, 1fr);
+      gap: 48px;
+      align-items: start;
+    }
+
+    .toc {
+      position: sticky;
+      top: 76px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .toc-label {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ink-3);
+      padding: 0 10px 8px;
+    }
+    .toc a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 7px 10px;
+      border-radius: var(--r-md);
+      font-size: 13px;
+      color: var(--ink-2);
+      transition: background 140ms var(--ease), color 140ms var(--ease);
+    }
+    .toc a:hover { background: var(--surface-2); color: var(--ink); }
+    .toc a.is-active {
+      background: var(--accent-soft);
+      color: var(--accent-text);
+      font-weight: 500;
+    }
+    .toc-count { font-family: var(--font-mono); font-size: 11px; color: var(--ink-3); }
+    .toc a.is-active .toc-count { color: var(--accent-text); opacity: 0.75; }
+
+    .main {
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 48px;
+    }
+
+    .hero {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--line);
+    }
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-3);
+    }
+    .ep-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 8px;
+      border-radius: var(--r-full);
+      background: var(--accent-soft);
+      color: var(--accent-text);
+      font-weight: 600;
+      font-size: 11.5px;
+    }
+    .hero h1 {
+      margin: 0;
+      font-size: 28px;
+      line-height: 1.25;
+      font-weight: 600;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+    }
+    .hero-desc {
+      margin: 0;
+      font-size: 14.5px;
+      line-height: 1.7;
+      color: var(--ink-2);
+      max-width: 640px;
+    }
+
+    .section {
+      scroll-margin-top: 76px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .section-title-group { display: flex; flex-direction: column; gap: 4px; }
+    .section-kicker {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ink-3);
+    }
+    .section h2 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+    }
+
+    .segmented {
+      display: inline-flex;
+      padding: 3px;
+      border-radius: var(--r-md);
+      background: var(--surface-2);
+      border: 1px solid var(--line-subtle);
+      gap: 2px;
+      flex-wrap: wrap;
+    }
+    .segmented button {
+      border: 0;
+      background: transparent;
+      color: var(--ink-2);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 500;
+      padding: 5px 10px;
+      border-radius: var(--r-sm);
+      cursor: pointer;
+      transition: background 140ms var(--ease), color 140ms var(--ease);
+    }
+    .segmented button:hover { color: var(--ink); }
+    .segmented button.is-active {
+      background: var(--surface);
+      color: var(--ink);
+      box-shadow: 0 1px 2px rgba(17, 17, 19, 0.05);
+    }
+
+    .script-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--r-lg);
+      overflow: hidden;
+    }
+    .script-line {
+      display: grid;
+      grid-template-columns: 82px minmax(0, 1fr);
+      gap: 16px;
+      padding: 14px 20px;
+      border-bottom: 1px solid var(--line-subtle);
+      transition: background 120ms var(--ease);
+    }
+    .script-line:last-child { border-bottom: 0; }
+    .script-line:hover { background: var(--surface-subtle); }
+    .speaker {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      padding-top: 3px;
+      align-self: start;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--ink-2);
+      white-space: nowrap;
+    }
+    .speaker-dot { width: 6px; height: 6px; border-radius: 50%; flex: none; }
+    .tone-accent .speaker-dot { background: var(--accent); }
+    .tone-express .speaker-dot { background: var(--express); }
+    .line-idx { font-family: var(--font-mono); font-size: 11px; color: var(--ink-3); margin-left: auto; }
+    .line-body { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+    .line-en {
+      font-size: 15.5px;
+      line-height: 1.6;
+      color: var(--ink);
+      font-weight: 450;
+      transition: filter 160ms var(--ease), opacity 160ms var(--ease);
+    }
+    .line-note { color: var(--ink-3); font-size: 13px; margin-left: 4px; }
+    .line-zh {
+      font-size: 13px;
+      line-height: 1.55;
+      color: var(--ink-2);
+      transition: filter 160ms var(--ease), opacity 160ms var(--ease);
+    }
+    .script-card[data-mask='zh'] .line-zh,
+    .script-card[data-mask='en'] .line-en {
+      filter: blur(5px);
+      opacity: 0.35;
+      user-select: none;
+      cursor: pointer;
+    }
+    .script-card[data-mask='zh'] .script-line:hover .line-zh,
+    .script-card[data-mask='zh'] .script-line.is-revealed .line-zh,
+    .script-card[data-mask='en'] .script-line:hover .line-en,
+    .script-card[data-mask='en'] .script-line.is-revealed .line-en {
+      filter: none;
+      opacity: 1;
+      user-select: auto;
+    }
+    .hl {
+      background: var(--mark);
+      color: var(--ink);
+      padding: 1px 4px;
+      border-radius: 4px;
+      cursor: pointer;
+      transition: background 120ms var(--ease);
+    }
+    .hl:hover { background: var(--mark-hover); }
+    .script-hint { font-size: 12px; color: var(--ink-3); margin-top: -6px; }
+
+    .pattern-stack { display: flex; flex-direction: column; gap: 16px; }
+    .pattern-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--r-lg);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      scroll-margin-top: 84px;
+      transition: border-color 180ms var(--ease);
+    }
+    .pattern-card.is-hidden { display: none; }
+    .pattern-card.is-flash { border-color: var(--accent); }
+    .pattern-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--line-subtle);
+    }
+    .pattern-formula {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .formula-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 8px;
+      border-radius: var(--r-sm);
+      background: var(--accent-soft);
+      color: var(--accent-text);
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+    .formula-slot {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 8px;
+      border-radius: var(--r-sm);
+      background: var(--surface-2);
+      color: var(--ink-body);
+      font-size: 12.5px;
+      font-weight: 500;
+    }
+    .pattern-note { font-size: 12.5px; color: var(--ink-2); }
+    .pattern-list { display: flex; flex-direction: column; }
+    .pattern-row {
+      display: grid;
+      grid-template-columns: 168px minmax(0, 1fr);
+      gap: 16px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--line-subtle);
+      align-items: baseline;
+    }
+    .pattern-row:first-child { padding-top: 0; }
+    .pattern-row:last-child { border-bottom: 0; padding-bottom: 0; }
+    .pattern-zh { font-size: 13px; color: var(--ink-2); }
+    .pattern-en { font-size: 14.5px; color: var(--ink); line-height: 1.65; }
+    .pattern-en strong { color: var(--accent-text); font-weight: 600; }
+    .slot {
+      background: var(--surface-subtle);
+      border: 1px solid var(--line-subtle);
+      padding: 0 5px;
+      border-radius: 4px;
+      color: var(--ink);
+    }
+    .variants { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; }
+    .variant-sep { color: var(--line-strong); font-size: 12px; }
+    .variant-alt { color: var(--ink-2); }
+
+    .compare-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .compare-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--r-lg);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      scroll-margin-top: 84px;
+      transition: border-color 180ms var(--ease);
+    }
+    .compare-card.is-flash { border-color: var(--accent); }
+    .compare-head {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 13px 16px;
+      background: var(--surface-subtle);
+      border-bottom: 1px solid var(--line-subtle);
+    }
+    .tag-a {
+      padding: 3px 9px;
+      border-radius: var(--r-sm);
+      background: var(--accent-soft);
+      color: var(--accent-text);
+      font-weight: 600;
+      font-size: 13px;
+    }
+    .tag-vs { font-family: var(--font-mono); font-size: 11px; color: var(--ink-3); text-transform: uppercase; }
+    .tag-b {
+      padding: 3px 9px;
+      border-radius: var(--r-sm);
+      background: var(--express-soft);
+      color: var(--express-text);
+      font-weight: 600;
+      font-size: 13px;
+    }
+    .compare-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); flex: 1; }
+    .compare-col { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 10px; }
+    .compare-col:first-child { border-right: 1px solid var(--line-subtle); }
+    .compare-def {
+      font-size: 12.5px;
+      font-weight: 500;
+      color: var(--ink);
+      line-height: 1.5;
+      padding-bottom: 8px;
+      border-bottom: 1px dashed var(--line);
+    }
+    .compare-examples { display: flex; flex-direction: column; gap: 10px; }
+    .ex-item { display: flex; flex-direction: column; gap: 2px; }
+    .ex-en { font-size: 13.5px; line-height: 1.55; color: var(--ink); }
+    .compare-col:first-child .ex-en strong { color: var(--accent-text); font-weight: 600; }
+    .compare-col:last-child .ex-en strong { color: var(--express-text); font-weight: 600; }
+    .ex-zh { font-size: 12px; line-height: 1.45; color: var(--ink-2); }
+
+    .tips-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--r-lg);
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      scroll-margin-top: 84px;
+      transition: border-color 180ms var(--ease);
+    }
+    .tips-card.is-flash { border-color: var(--accent); }
+    .tips-title { font-size: 13px; font-weight: 600; color: var(--ink); }
+    .tips-list { display: flex; flex-direction: column; }
+    .tip-row {
+      display: grid;
+      grid-template-columns: 164px minmax(0, 1fr);
+      gap: 16px;
+      padding: 9px 0;
+      border-bottom: 1px solid var(--line-subtle);
+      align-items: baseline;
+    }
+    .tip-row:last-child { border-bottom: 0; padding-bottom: 0; }
+    .tip-key { font-weight: 600; font-size: 13.5px; color: var(--ink); }
+    .tip-val { font-size: 13px; color: var(--ink-body); line-height: 1.6; }
+    .tip-val strong { color: var(--ink); font-weight: 600; }
+    .tip-val .ex-inline { color: var(--ink-2); display: block; margin-top: 2px; font-size: 12.5px; }
+
+    .vocab-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .vocab-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--r-lg);
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .vocab-head {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--line-subtle);
+    }
+    .vocab-items { display: flex; flex-direction: column; }
+    .vocab-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 6px 0;
+      border-bottom: 1px solid var(--line-subtle);
+    }
+    .vocab-row:last-child { border-bottom: 0; padding-bottom: 0; }
+    .vocab-en { font-size: 13.5px; font-weight: 500; color: var(--ink); }
+    .vocab-zh { font-size: 12.5px; color: var(--ink-2); text-align: right; }
+
+    .ep-nav {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+    }
+    .ep-nav-link {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      padding: 14px 16px;
+      border-radius: var(--r-lg);
+      border: 1px solid var(--line);
+      background: var(--surface);
+      transition: border-color 140ms var(--ease), background 140ms var(--ease);
+    }
+    .ep-nav-link:hover { border-color: var(--line-strong); background: var(--surface-subtle); }
+    .ep-nav-link.is-next { text-align: right; }
+    .ep-nav-dir { font-family: var(--font-mono); font-size: 11px; color: var(--ink-3); }
+    .ep-nav-title { font-size: 13.5px; font-weight: 500; color: var(--ink); }
+
+    .meta-footer { display: flex; flex-direction: column; gap: 16px; }
+    details {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--r-lg);
+      padding: 12px 16px;
+    }
+    summary {
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink-2);
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: '展开'; font-size: 12px; color: var(--ink-3); }
+    details[open] summary::after { content: '收起'; }
+    .meta-grid {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--line-subtle);
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px 20px;
+      font-size: 12.5px;
+      color: var(--ink-2);
+    }
+    .meta-grid span { color: var(--ink-3); margin-right: 6px; }
+
+    @media (max-width: 860px) {
+      .shell { grid-template-columns: 1fr; gap: 24px; padding: 20px 16px 64px; }
+      .toc {
+        position: sticky;
+        top: 49px;
+        z-index: 20;
+        flex-direction: row;
+        overflow-x: auto;
+        background: rgba(250, 250, 250, 0.94);
+        backdrop-filter: blur(12px);
+        padding: 8px 0;
+        margin: -8px 0 0;
+        border-bottom: 1px solid var(--line-subtle);
+      }
+      .toc-label { display: none; }
+      .toc a {
+        white-space: nowrap;
+        padding: 6px 12px;
+        border-radius: var(--r-full);
+        border: 1px solid var(--line);
+        background: var(--surface);
+        gap: 6px;
+      }
+      .toc a.is-active { border-color: transparent; }
+      .compare-grid, .vocab-grid, .meta-grid, .ep-nav { grid-template-columns: 1fr; }
+      .pattern-row, .tip-row { grid-template-columns: 1fr; gap: 4px; }
+      .script-line { grid-template-columns: 1fr; gap: 4px; padding: 12px 16px; }
+      .line-idx { margin-left: 6px; }
+    }
+    @media (max-width: 540px) {
+      .compare-cols { grid-template-columns: 1fr; }
+      .compare-col:first-child { border-right: 0; border-bottom: 1px solid var(--line-subtle); }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./index.html">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text">
+          脑洞部长 · 穿越进英语强制学习系统
+          <span class="brand-sep">/</span>
+          <span class="brand-sub">EP 46</span>
+        </span>
+      </a>
+      <div class="topbar-actions">
+        <a class="btn-ghost" href="./index.html">全部剧集</a>
+        <a class="btn-ghost" href="https://www.bilibili.com/video/BV1w12wzVEDp?p=1" target="_blank" rel="noopener">B 站原片 ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="shell">
+    <nav class="toc" aria-label="本集目录">
+      <div class="toc-label">本集内容</div>
+      <a href="#dialogue" class="is-active">主线台词 <span class="toc-count">22</span></a>
+      <a href="#patterns">替换句型 <span class="toc-count">3 组</span></a>
+      <a href="#nuances">表达辨析 <span class="toc-count">6 对</span></a>
+      <a href="#vocab">核心词块 <span class="toc-count">24</span></a>
+    </nav>
+
+    <main class="main">
+      <section class="hero">
+        <div class="hero-meta">
+          <span class="ep-badge">EP 46</span>
+          <span>2026-12-29</span>
+          <span>·</span>
+          <span>22:37</span>
+          <span>·</span>
+          <span>BV1w12wzVEDp</span>
+        </div>
+        <h1>哪个是油门哪个是刹车？</h1>
+        <p class="hero-desc">欧文开车路遇去花店的尼克，招呼他上车顺路送一程。两人聊起学开车，欧文靠边停车让尼克坐上驾驶位体验方向盘、油门和刹车，结果尼克够不到踏板。</p>
+      </section>
+
+      <section id="dialogue" class="section">
+        <div class="section-head">
+          <div class="section-title-group">
+            <span class="section-kicker">01 · Dialogue</span>
+            <h2>主线完整台词</h2>
+          </div>
+          <div class="segmented" role="group" aria-label="显示模式">
+            <button type="button" class="is-active" data-mask-btn="none">双语</button>
+            <button type="button" data-mask-btn="zh">藏中文</button>
+            <button type="button" data-mask-btn="en">藏英文</button>
+          </div>
+        </div>
+        <div class="script-hint">点击浅黄高亮表达可直接跳至下方辨析；隐藏模式下悬停或点击单句即可偷看。</div>
+        <div class="script-card" id="scriptCard" data-mask="none">
+          
+          <div class="script-line">
+            <div class="speaker tone-accent"><span class="speaker-dot"></span>欧文<span class="line-idx">01</span></div>
+            <div class="line-body">
+              <div class="line-en">Nick, <span class="hl" data-jump="#pat-1">where are you headed</span>?</div>
+              <div class="line-zh">尼克，你去哪里呀？</div>
+            </div>
+          </div>
+
+          <div class="script-line">
+            <div class="speaker tone-express"><span class="speaker-dot"></span>尼克<span class="line-idx">02</span></div>
+            <div class="line-body">
+              <div class="line-en">I'm going to the flower shop.</div>
+              <div class="line-zh">我去花店。</div>
+            </div>
+          </div>
+
+          <div class="script-line">
+            <div class="speaker tone-accent"><span class="speaker-dot"></span>欧文<span class="line-idx">03</span></div>
+            <div class="line-body">
+              <div class="line-en"><span class="hl" data-jump="#cmp-hop">Hop in!</span> I'll drive you there.</div>
+              <div class="line-zh">上车，我带你去。</div>
+            </div>
+          </div>
+
+          <div class="script-line">
+            <div class="speaker tone-express"><span class="speaker-dot"></span>尼克<span class="line-idx">04</span></div>
+            <div class="line-body">
+              <div class="line-en">Okay! Thanks!</div>
+              <div class="line-zh">好！谢谢！</div>
+            </div>
+          </div>
+
+          <div class="script-line">
+            <div class="speaker tone-express"><span class="speaker-dot"></span>尼克<span class="line-idx">05</span></div>
+            <div class="line-body">
+              <div class="line-en">When did you learn to drive?</div>
+              <div class="line-zh">你什么时候学会开车的呀？</div>
+            </div>
+          </div>
+
+          <div class="script-line">
+            <div class="speaker tone-accent"><span class="speaker-dot"></span>欧文<span class="line-idx">06</span></div>
+            <div class="line-body">
+              <div class="line-en">Two years ago.</div>
+              <div class="line-zh">两年前。</div>
+            </div>
+          </div>
+
+          <div class="script-line">
+            <div class="speaker tone-express"><span class="speaker-dot"></span>尼克<span class="line-idx">07</span></div>
+            <div class="line-body">
+              <div class="line-en"><span class="hl" data-jump="#pat-2">Is it hard to learn to drive?</span></div>
+              <div class="line-zh">学开车难吗？</div>
+            </div>
+          </div>
+
+          <div class="script-line">
+            <div class="speaker tone-accent"><span class="speaker-dot"></span>欧文<span class="line-idx">08</span></div>
+            <div class="line-body">
+              <div class="line-en"><span class="hl" data-jump="#tips-box">Not really.</span> Why?</div>
+              <div class="line-zh">不怎么难，怎么了？</div>
+            </div>
+          </div>
+
+          <div class="script-line">
+            <div class="speaker tone-express"><span class="speaker-dot"></span>尼克<span class="line-idx">09</span></div>
+            <div class="line-body">
+              <div class="line-en"><span class="hl" data-jump="#pat-3">I'm really interested in driving</span> these days.</div>
+              <div class="line-zh">我最近对开车很感兴趣。</div>
+            </div>
+          </div>
+
+          <div class="script-line">
+            <div class="speaker tone-accent"><span class="speaker-dot"></span>欧文<span class="line-idx">10</span></div>
+            <div class="line-body">
+              <div class="line-en">Really?</div>
+              <div class="line-zh">真的吗？</div>
+            </div>
+          </div>
+
+          <div class="script-line">
+            <div class="speaker tone-express"><span class="speaker-dot"></span>尼克<span class="line-idx">11</span></div>
+            <div class="line-body">
+              <div class="line-en">Yeah! Can I <span class="hl" data-jump="#cmp-seat">sit in the driver's seat</span> for a bit?</div>
+              <div class="line-zh">嗯！我能坐一下驾驶位吗？</div>
+            </div>
+          </div>
+
+          <div class="script-line">
+            <div class="speaker tone-accent"><span class="speaker-dot"></span>欧文<span class="line-idx">12</span></div>
+            <div class="line-body">
+              <div class="line-en"><span class="hl" data-jump="#cmp-sure">Sure.</span> Let me <span class="hl" data-jump="#cmp-pullover">pull over</span> first.</div>
+              <div class="line-zh">当然，我先靠边停一下车。</div>
+            </div>
+          </div>
+
+          <div class="script-line">
+            <div class="speaker tone-accent"><span class="speaker-dot"></span>欧文<span class="line-idx">13</span></div>
+            <div class="line-body">
+              <div class="line-en"><span class="hl" data-jump="#cmp-goahead">Go ahead!</span></div>
+              <div class="line-zh">坐吧！</div>
+            </div>
+          </div>
+
+          <div class="script-line">
+            <div class="speaker tone-express"><span class="speaker-dot"></span>尼克<span class="line-idx">14</span></div>
+            <div class="line-body">
+              <div class="line-en">Is this <span class="hl" data-jump="#tips-box">an electric car</span> or a gas car?</div>
+              <div class="line-zh">这是电车还是油车呀？</div>
+            </div>
+          </div>
+
+          <div class="script-line">
+            <div class="speaker tone-accent"><span class="speaker-dot"></span>欧文<span class="line-idx">15</span></div>
+            <div class="line-body">
+              <div class="line-en">An electric car.</div>
+              <div class="line-zh">电车。</div>
+            </div>
+          </div>
+
+          <div class="script-line">
+            <div class="speaker tone-express"><span class="speaker-dot"></span>尼克<span class="line-idx">16</span></div>
+            <div class="line-body">
+              <div class="line-en">This is the steering wheel, right?</div>
+              <div class="line-zh">这是方向盘，对吧？</div>
+            </div>
+          </div>
+
+          <div class="script-line">
+            <div class="speaker tone-accent"><span class="speaker-dot"></span>欧文<span class="line-idx">17</span></div>
+            <div class="line-body">
+              <div class="line-en">Yep!</div>
+              <div class="line-zh">对！</div>
+            </div>
+          </div>
+
+          <div class="script-line">
+            <div class="speaker tone-accent"><span class="speaker-dot"></span>欧文<span class="line-idx">18</span></div>
+            <div class="line-body">
+              <div class="line-en">You can put your hands on the steering wheel and <span class="hl" data-jump="#cmp-try">try turning it</span>.</div>
+              <div class="line-zh">你可以把手放在方向盘上，试着转一转。</div>
+            </div>
+          </div>
+
+          <div class="script-line">
+            <div class="speaker tone-express"><span class="speaker-dot"></span>尼克<span class="line-idx">19</span></div>
+            <div class="line-body">
+              <div class="line-en">Which one is the gas pedal, and which one is the brake?</div>
+              <div class="line-zh">哪个是油门，哪个是刹车呀？</div>
+            </div>
+          </div>
+
+          <div class="script-line">
+            <div class="speaker tone-accent"><span class="speaker-dot"></span>欧文<span class="line-idx">20</span></div>
+            <div class="line-body">
+              <div class="line-en"><span class="hl" data-jump="#tips-box">The left one</span> is the brake. The right one is the gas pedal.</div>
+              <div class="line-zh">左边这个是刹车，右边的是油门。</div>
+            </div>
+          </div>
+
+          <div class="script-line">
+            <div class="speaker tone-accent"><span class="speaker-dot"></span>欧文<span class="line-idx">21</span></div>
+            <div class="line-body">
+              <div class="line-en">You can put your foot on the brake and <span class="hl" data-jump="#cmp-try">try pressing it</span>.</div>
+              <div class="line-zh">你可以把脚放刹车上，踩踩试试。</div>
+            </div>
+          </div>
+
+          <div class="script-line">
+            <div class="speaker tone-express"><span class="speaker-dot"></span>尼克<span class="line-idx">22</span></div>
+            <div class="line-body">
+              <div class="line-en">Okay! I can't reach it!<span class="line-note">（欧文：Haha!）</span></div>
+              <div class="line-zh">好！我够不到耶！</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="patterns" class="section">
+        <div class="section-head">
+          <div class="section-title-group">
+            <span class="section-kicker">02 · Patterns</span>
+            <h2>举一反三 · 替换例句组</h2>
+          </div>
+          <div class="segmented" role="group" aria-label="筛选句型组">
+            <button type="button" class="is-active" data-pat-btn="all">全部 3 组</button>
+            <button type="button" data-pat-btn="1">head</button>
+            <button type="button" data-pat-btn="2">Is it ... to</button>
+            <button type="button" data-pat-btn="3">interested in</button>
+          </div>
+        </div>
+        <div class="pattern-stack">
+          
+          <article class="pattern-card" id="pat-1" data-pat-group="1">
+            <div class="pattern-top">
+              <div class="pattern-formula">
+                <span class="formula-pill">head / heading / headed</span>
+                <span class="formula-slot">目的地</span>
+              </div>
+              <span class="pattern-note">与 go 互换，日常更地道</span>
+            </div>
+            <div class="pattern-list">
+              <div class="pattern-row">
+                <div class="pattern-zh">咱们去电影院吧。</div>
+                <div class="pattern-en"><div class="variants"><span>Let's <strong>head</strong> to <span class="slot">the movie theater</span>.</span><span class="variant-sep">/</span><span class="variant-alt">Let's go to the movie theater.</span></div></div>
+              </div>
+              <div class="pattern-row">
+                <div class="pattern-zh">咱们回家吧。</div>
+                <div class="pattern-en"><div class="variants"><span>Let's <strong>head</strong> <span class="slot">home</span>.</span><span class="variant-sep">/</span><span class="variant-alt">Let's go home.</span></div></div>
+              </div>
+              <div class="pattern-row">
+                <div class="pattern-zh">我正去超市呢。</div>
+                <div class="pattern-en"><div class="variants"><span>I'm <strong>heading</strong> / <strong>headed</strong> to <span class="slot">the supermarket</span>.</span></div></div>
+              </div>
+              <div class="pattern-row">
+                <div class="pattern-zh">你也去公司吗？</div>
+                <div class="pattern-en"><div class="variants"><span>Are you <strong>heading</strong> / <strong>headed</strong> to <span class="slot">the office</span> too?</span></div></div>
+              </div>
+              <div class="pattern-row">
+                <div class="pattern-zh">她去图书馆。</div>
+                <div class="pattern-en"><div class="variants"><span>She's <strong>heading</strong> / <strong>headed</strong> to <span class="slot">the library</span>.</span></div></div>
+              </div>
+              <div class="pattern-row">
+                <div class="pattern-zh">他们现在去哪儿 / 你们去哪儿呀？</div>
+                <div class="pattern-en"><div class="variants"><span>Where are they <strong>heading</strong> now?</span><span class="variant-sep">/</span><span class="variant-alt">Where are you <strong>headed</strong>?</span></div></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="pattern-card" id="pat-2" data-pat-group="2">
+            <div class="pattern-top">
+              <div class="pattern-formula">
+                <span class="formula-pill">Is it</span>
+                <span class="formula-slot">形容词</span>
+                <span class="formula-pill">to</span>
+                <span class="formula-slot">动词原形 ...</span>
+              </div>
+              <span class="pattern-note">先问感受，再说具体做什么</span>
+            </div>
+            <div class="pattern-list">
+              <div class="pattern-row">
+                <div class="pattern-zh">学骑滑板车难吗？</div>
+                <div class="pattern-en"><div class="variants"><span><strong>Is it</strong> <span class="slot">hard</span> <strong>to</strong> <span class="slot">learn to ride a scooter</span>?</span></div></div>
+              </div>
+              <div class="pattern-row">
+                <div class="pattern-zh">学做饭容易吗？</div>
+                <div class="pattern-en"><div class="variants"><span><strong>Is it</strong> <span class="slot">easy</span> <strong>to</strong> <span class="slot">learn to cook</span>?</span></div></div>
+              </div>
+              <div class="pattern-row">
+                <div class="pattern-zh">学滑雪贵吗？</div>
+                <div class="pattern-en"><div class="variants"><span><strong>Is it</strong> <span class="slot">expensive</span> <strong>to</strong> <span class="slot">learn to ski</span>?</span></div></div>
+              </div>
+              <div class="pattern-row">
+                <div class="pattern-zh">在海里游泳好玩吗？</div>
+                <div class="pattern-en"><div class="variants"><span><strong>Is it</strong> <span class="slot">fun</span> <strong>to</strong> <span class="slot">swim in the sea</span>?</span></div></div>
+              </div>
+              <div class="pattern-row">
+                <div class="pattern-zh">在那儿停车容易吗？</div>
+                <div class="pattern-en"><div class="variants"><span><strong>Is it</strong> <span class="slot">easy</span> <strong>to</strong> <span class="slot">park there</span>?</span></div></div>
+              </div>
+              <div class="pattern-row">
+                <div class="pattern-zh">用手机做游戏难吗？</div>
+                <div class="pattern-en"><div class="variants"><span><strong>Is it</strong> <span class="slot">hard</span> <strong>to</strong> <span class="slot">make a game with a phone</span>?</span></div></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="pattern-card" id="pat-3" data-pat-group="3">
+            <div class="pattern-top">
+              <div class="pattern-formula">
+                <span class="formula-pill">be interested in</span>
+                <span class="formula-slot">名词 / 动词-ing</span>
+              </div>
+              <span class="pattern-note">介词 in 后接动作要变 -ing</span>
+            </div>
+            <div class="pattern-list">
+              <div class="pattern-row">
+                <div class="pattern-zh">我对数学很感兴趣。</div>
+                <div class="pattern-en"><div class="variants"><span>I'm really <strong>interested in</strong> <span class="slot">math</span>.</span></div></div>
+              </div>
+              <div class="pattern-row">
+                <div class="pattern-zh">她最近对太空很感兴趣。</div>
+                <div class="pattern-en"><div class="variants"><span>She's really <strong>interested in</strong> <span class="slot">space</span> these days.</span></div></div>
+              </div>
+              <div class="pattern-row">
+                <div class="pattern-zh">他对音乐不感兴趣。</div>
+                <div class="pattern-en"><div class="variants"><span>He isn't <strong>interested in</strong> <span class="slot">music</span>.</span></div></div>
+              </div>
+              <div class="pattern-row">
+                <div class="pattern-zh">他对弹吉他不感兴趣。</div>
+                <div class="pattern-en"><div class="variants"><span>He isn't <strong>interested in</strong> <span class="slot">playing the guitar</span>.</span></div></div>
+              </div>
+              <div class="pattern-row">
+                <div class="pattern-zh">我对做游戏更感兴趣。</div>
+                <div class="pattern-en"><div class="variants"><span>I'm more <strong>interested in</strong> <span class="slot">making games</span>.</span></div></div>
+              </div>
+              <div class="pattern-row">
+                <div class="pattern-zh">她对学开车感兴趣吗？</div>
+                <div class="pattern-en"><div class="variants"><span>Is she <strong>interested in</strong> <span class="slot">learning to drive</span>?</span></div></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="nuances" class="section">
+        <div class="section-head">
+          <div class="section-title-group">
+            <span class="section-kicker">03 · Nuances</span>
+            <h2>高频表达与易混辨析</h2>
+          </div>
+        </div>
+        <div class="compare-grid">
+          
+          <article class="compare-card" id="cmp-pullover">
+            <div class="compare-head">
+              <span class="tag-a">pull over</span>
+              <span class="tag-vs">vs</span>
+              <span class="tag-b">park</span>
+            </div>
+            <div class="compare-cols">
+              <div class="compare-col">
+                <div class="compare-def">开着车临时靠边停一下</div>
+                <div class="compare-examples">
+                  <div class="ex-item">
+                    <div class="ex-en">Sure. Let me <strong>pull over</strong> first.</div>
+                    <div class="ex-zh">当然，我先靠边停一下车。</div>
+                  </div>
+                  <div class="ex-item">
+                    <div class="ex-en">Can you <strong>pull over</strong> right here? I'll get out.</div>
+                    <div class="ex-zh">能在这儿靠边停一下吗？我在这儿下。</div>
+                  </div>
+                </div>
+              </div>
+              <div class="compare-col">
+                <div class="compare-def">找个车位把车停好</div>
+                <div class="compare-examples">
+                  <div class="ex-item">
+                    <div class="ex-en">Is it easy to <strong>park</strong> there?</div>
+                    <div class="ex-zh">在那儿停车容易吗？</div>
+                  </div>
+                  <div class="ex-item">
+                    <div class="ex-en">I'll <strong>park</strong> in front of the flower shop.</div>
+                    <div class="ex-zh">我把车停在花店门口。</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="compare-card" id="cmp-try">
+            <div class="compare-head">
+              <span class="tag-a">try doing</span>
+              <span class="tag-vs">vs</span>
+              <span class="tag-b">try to do</span>
+            </div>
+            <div class="compare-cols">
+              <div class="compare-col">
+                <div class="compare-def">试着做一下这个动作、体验看看</div>
+                <div class="compare-examples">
+                  <div class="ex-item">
+                    <div class="ex-en">Put your hands on the wheel and <strong>try turning</strong> it.</div>
+                    <div class="ex-zh">把手放方向盘上，试着转一转。</div>
+                  </div>
+                  <div class="ex-item">
+                    <div class="ex-en">Put your foot on the brake and <strong>try pressing</strong> it.</div>
+                    <div class="ex-zh">把脚放刹车上，踩踩试试。</div>
+                  </div>
+                </div>
+              </div>
+              <div class="compare-col">
+                <div class="compare-def">用力、设法去做成某件事</div>
+                <div class="compare-examples">
+                  <div class="ex-item">
+                    <div class="ex-en">The wheel is stuck—<strong>try to turn</strong> it harder.</div>
+                    <div class="ex-zh">方向盘卡住了，使劲把它转一下。</div>
+                  </div>
+                  <div class="ex-item">
+                    <div class="ex-en">I'm <strong>trying to reach</strong> the pedal, but I can't.</div>
+                    <div class="ex-zh">我在努力够踏板，但够不到。</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="compare-card" id="cmp-seat">
+            <div class="compare-head">
+              <span class="tag-a">in the seat</span>
+              <span class="tag-vs">vs</span>
+              <span class="tag-b">on the seat</span>
+            </div>
+            <div class="compare-cols">
+              <div class="compare-col">
+                <div class="compare-def">人「坐在」某个座位里</div>
+                <div class="compare-examples">
+                  <div class="ex-item">
+                    <div class="ex-en">Can I sit <strong>in the driver's seat</strong> for a bit?</div>
+                    <div class="ex-zh">我能坐一下驾驶位吗？</div>
+                  </div>
+                  <div class="ex-item">
+                    <div class="ex-en">Excuse me, you're sitting <strong>in my seat</strong>.</div>
+                    <div class="ex-zh">不好意思，你坐到我的座位上了。</div>
+                  </div>
+                </div>
+              </div>
+              <div class="compare-col">
+                <div class="compare-def">物品放在座位表面上</div>
+                <div class="compare-examples">
+                  <div class="ex-item">
+                    <div class="ex-en">You can put your bag <strong>on the back seat</strong>.</div>
+                    <div class="ex-zh">你可以把包放后排座位上。</div>
+                  </div>
+                  <div class="ex-item">
+                    <div class="ex-en">I left my phone <strong>on the passenger seat</strong>.</div>
+                    <div class="ex-zh">我把手机忘在副驾驶座上了。</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="compare-card" id="cmp-goahead">
+            <div class="compare-head">
+              <span class="tag-a">Go ahead!</span>
+              <span class="tag-vs">vs</span>
+              <span class="tag-b">Please</span>
+            </div>
+            <div class="compare-cols">
+              <div class="compare-col">
+                <div class="compare-def">回应对方请求：可以，你做吧</div>
+                <div class="compare-examples">
+                  <div class="ex-item">
+                    <div class="ex-en">— Can I sit here? — <strong>Go ahead!</strong></div>
+                    <div class="ex-zh">— 我能坐这儿吗？— 坐吧！</div>
+                  </div>
+                  <div class="ex-item">
+                    <div class="ex-en">— Can I ask you a question? — <strong>Go ahead.</strong></div>
+                    <div class="ex-zh">— 能问你个问题吗？— 你问吧。</div>
+                  </div>
+                </div>
+              </div>
+              <div class="compare-col">
+                <div class="compare-def">主动客气地请对方做某事</div>
+                <div class="compare-examples">
+                  <div class="ex-item">
+                    <div class="ex-en"><strong>Please</strong> buckle up before we go.</div>
+                    <div class="ex-zh">出发前请系好安全带。</div>
+                  </div>
+                  <div class="ex-item">
+                    <div class="ex-en">Could you pass me that map, <strong>please</strong>?</div>
+                    <div class="ex-zh">麻烦把那张地图递给我好吗？</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="compare-card" id="cmp-hop">
+            <div class="compare-head">
+              <span class="tag-a">Hop in!</span>
+              <span class="tag-vs">vs</span>
+              <span class="tag-b">Get in!</span>
+            </div>
+            <div class="compare-cols">
+              <div class="compare-col">
+                <div class="compare-def">熟人之间更轻快口语地招呼上车</div>
+                <div class="compare-examples">
+                  <div class="ex-item">
+                    <div class="ex-en"><strong>Hop in!</strong> I'll drive you there.</div>
+                    <div class="ex-zh">上车，我带你去。</div>
+                  </div>
+                  <div class="ex-item">
+                    <div class="ex-en"><strong>Hop in</strong>, I'll give you a ride home.</div>
+                    <div class="ex-zh">快上车，我顺路捎你回家。</div>
+                  </div>
+                </div>
+              </div>
+              <div class="compare-col">
+                <div class="compare-def">中性通用的「上（小）车」</div>
+                <div class="compare-examples">
+                  <div class="ex-item">
+                    <div class="ex-en"><strong>Get in</strong>, it's starting to rain.</div>
+                    <div class="ex-zh">快上车吧，开始下雨了。</div>
+                  </div>
+                  <div class="ex-item">
+                    <div class="ex-en">Small car: <strong>get in</strong> · Bus / train: <strong>get on</strong>.</div>
+                    <div class="ex-zh">小轿车用 get in，公交/火车用 get on。</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="compare-card" id="cmp-sure">
+            <div class="compare-head">
+              <span class="tag-a">Sure</span>
+              <span class="tag-vs">vs</span>
+              <span class="tag-b">Of course</span>
+            </div>
+            <div class="compare-cols">
+              <div class="compare-col">
+                <div class="compare-def">轻松随和的「行啊 / 没问题」</div>
+                <div class="compare-examples">
+                  <div class="ex-item">
+                    <div class="ex-en"><strong>Sure.</strong> Let me pull over first.</div>
+                    <div class="ex-zh">行啊，我先靠边停一下。</div>
+                  </div>
+                  <div class="ex-item">
+                    <div class="ex-en">— Mind if I open the window? — <strong>Sure!</strong></div>
+                    <div class="ex-zh">— 我开下窗行吗？— 没问题！</div>
+                  </div>
+                </div>
+              </div>
+              <div class="compare-col">
+                <div class="compare-def">语气更肯定：「当然可以啦」</div>
+                <div class="compare-examples">
+                  <div class="ex-item">
+                    <div class="ex-en"><strong>Of course!</strong> Take your time.</div>
+                    <div class="ex-zh">当然可以啦！慢慢来。</div>
+                  </div>
+                  <div class="ex-item">
+                    <div class="ex-en">— Can you teach me sometime? — <strong>Of course!</strong></div>
+                    <div class="ex-zh">— 改天能教教我吗？— 当然没问题！</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+        
+        <div class="tips-card" id="tips-box">
+          <div class="tips-title">顺手记住 · 5 个高频单点</div>
+          <div class="tips-list">
+            <div class="tip-row">
+              <div class="tip-key">Not really.</div>
+              <div class="tip-val">
+                委婉简短地回应「不怎么、不太」，直接承接前文形容词。
+                <span class="ex-inline">— Are you hungry? — Not really. （— 你饿吗？— 不太饿。）</span>
+              </div>
+            </div>
+            <div class="tip-row">
+              <div class="tip-key">for a bit</div>
+              <div class="tip-val">
+                表示「一会儿」，放句尾非常自然。
+                <span class="ex-inline">Let's go to the park for a bit. （咱们去公园玩一会儿吧。）</span>
+              </div>
+            </div>
+            <div class="tip-row">
+              <div class="tip-key">an electric car</div>
+              <div class="tip-val">
+                可数单数不能裸奔；electric 元音开头用 <strong>an</strong>，特指这辆车的方向盘用 <strong>the</strong> steering wheel。
+                <span class="ex-inline">Is this an electric car or a gas car?</span>
+              </div>
+            </div>
+            <div class="tip-row">
+              <div class="tip-key">the left / right one</div>
+              <div class="tip-val">
+                承接前文提到的两个东西，用 one 避免重复名词。
+                <span class="ex-inline">The left one is the brake. The right one is the gas pedal.</span>
+              </div>
+            </div>
+            <div class="tip-row">
+              <div class="tip-key">I can't reach it!</div>
+              <div class="tip-val">
+                够不到前文刚提到的物件时，补上代词 it 更完整自然。
+                <span class="ex-inline">The pedal is too far—I can't reach it!</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="vocab" class="section">
+        <div class="section-head">
+          <div class="section-title-group">
+            <span class="section-kicker">04 · Vocabulary</span>
+            <h2>核心词块速览</h2>
+          </div>
+        </div>
+        <div class="vocab-grid">
+          
+          <div class="vocab-card">
+            <div class="vocab-head">车内与驾驶</div>
+            <div class="vocab-items">
+              <div class="vocab-row"><span class="vocab-en">driver's seat</span><span class="vocab-zh">驾驶位</span></div>
+              <div class="vocab-row"><span class="vocab-en">front passenger seat</span><span class="vocab-zh">副驾驶位</span></div>
+              <div class="vocab-row"><span class="vocab-en">back seat</span><span class="vocab-zh">后排座位</span></div>
+              <div class="vocab-row"><span class="vocab-en">electric car</span><span class="vocab-zh">电车，电动汽车</span></div>
+              <div class="vocab-row"><span class="vocab-en">gas car</span><span class="vocab-zh">油车，汽油车</span></div>
+              <div class="vocab-row"><span class="vocab-en">steering wheel</span><span class="vocab-zh">方向盘</span></div>
+              <div class="vocab-row"><span class="vocab-en">gas pedal</span><span class="vocab-zh">油门踏板</span></div>
+              <div class="vocab-row"><span class="vocab-en">brake</span><span class="vocab-zh">刹车</span></div>
+              <div class="vocab-row"><span class="vocab-en">pull over</span><span class="vocab-zh">靠边停车</span></div>
+              <div class="vocab-row"><span class="vocab-en">hop in</span><span class="vocab-zh">上车（口语）</span></div>
+              <div class="vocab-row"><span class="vocab-en">press / pressing</span><span class="vocab-zh">踩下，按压</span></div>
+              <div class="vocab-row"><span class="vocab-en">reach</span><span class="vocab-zh">够到</span></div>
+            </div>
+          </div>
+
+          <div class="vocab-card">
+            <div class="vocab-head">日常高频与拓展</div>
+            <div class="vocab-items">
+              <div class="vocab-row"><span class="vocab-en">head / heading / headed</span><span class="vocab-zh">朝某处去，前往</span></div>
+              <div class="vocab-row"><span class="vocab-en">flower shop</span><span class="vocab-zh">花店</span></div>
+              <div class="vocab-row"><span class="vocab-en">movie theater</span><span class="vocab-zh">电影院</span></div>
+              <div class="vocab-row"><span class="vocab-en">office / library</span><span class="vocab-zh">公司办公室 / 图书馆</span></div>
+              <div class="vocab-row"><span class="vocab-en">learn to drive</span><span class="vocab-zh">学开车</span></div>
+              <div class="vocab-row"><span class="vocab-en">two years ago</span><span class="vocab-zh">两年前</span></div>
+              <div class="vocab-row"><span class="vocab-en">not really</span><span class="vocab-zh">不怎么，不太</span></div>
+              <div class="vocab-row"><span class="vocab-en">be interested in</span><span class="vocab-zh">对……感兴趣</span></div>
+              <div class="vocab-row"><span class="vocab-en">these days</span><span class="vocab-zh">最近，这些天</span></div>
+              <div class="vocab-row"><span class="vocab-en">for a bit</span><span class="vocab-zh">一会儿</span></div>
+              <div class="vocab-row"><span class="vocab-en">go ahead</span><span class="vocab-zh">可以啊，请吧</span></div>
+              <div class="vocab-row"><span class="vocab-en">ride a scooter / ski</span><span class="vocab-zh">骑滑板车 / 滑雪</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="meta-footer">
+        <nav class="ep-nav" aria-label="上下集导航"><a class="ep-nav-link" href="./ep02.html"><span class="ep-nav-dir">← 上一集 · EP 02</span><span class="ep-nav-title">听说你什么都知道</span></a><div></div></nav>
+        <details>
+          <summary>来源与核对记录</summary>
+          <div class="meta-grid">
+            <div><span>原片</span>《穿越进英语强制学习系统里》第 46 集（BV1w12wzVEDp）</div>
+            <div><span>发布时间</span>2026-12-29</div>
+            <div><span>语料目录</span>episodes/ep46/</div>
+            <div><span>核实状态</span>文字已整理；原帧逐字、音标与音频听辨待复核</div>
+          </div>
+        </details>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    const scriptCard = document.getElementById('scriptCard');
+    document.querySelectorAll('[data-mask-btn]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('[data-mask-btn]').forEach((b) => b.classList.remove('is-active'));
+        btn.classList.add('is-active');
+        scriptCard.dataset.mask = btn.dataset.maskBtn;
+        scriptCard.querySelectorAll('.is-revealed').forEach((el) => el.classList.remove('is-revealed'));
+      });
+    });
+
+    scriptCard.querySelectorAll('.script-line').forEach((line) => {
+      line.addEventListener('click', (e) => {
+        if (e.target.closest('.hl')) return;
+        if (scriptCard.dataset.mask !== 'none') line.classList.toggle('is-revealed');
+      });
+    });
+
+    document.querySelectorAll('.hl[data-jump]').forEach((el) => {
+      el.addEventListener('click', () => {
+        const target = document.querySelector(el.dataset.jump);
+        if (!target) return;
+        if (target.classList.contains('is-hidden')) {
+          const allBtn = document.querySelector('[data-pat-btn="all"]');
+          if (allBtn) allBtn.click();
+        }
+        target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        target.classList.add('is-flash');
+        setTimeout(() => target.classList.remove('is-flash'), 1200);
+      });
+    });
+
+    document.querySelectorAll('[data-pat-btn]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('[data-pat-btn]').forEach((b) => b.classList.remove('is-active'));
+        btn.classList.add('is-active');
+        const val = btn.dataset.patBtn;
+        document.querySelectorAll('[data-pat-group]').forEach((card) => {
+          card.classList.toggle('is-hidden', val !== 'all' && card.dataset.patGroup !== val);
+        });
+      });
+    });
+
+    const tocLinks = [...document.querySelectorAll('.toc a')];
+    const sections = tocLinks.map((a) => document.querySelector(a.getAttribute('href')));
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          const id = '#' + entry.target.id;
+          tocLinks.forEach((a) => a.classList.toggle('is-active', a.getAttribute('href') === id));
+        });
+      },
+      { rootMargin: '-20% 0px -65% 0px', threshold: 0 }
+    );
+    sections.forEach((sec) => sec && observer.observe(sec));
+  </script>
+</body>
+</html>

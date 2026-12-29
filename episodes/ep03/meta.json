@@ -1,0 +1,26 @@
+{
+  "bvid": "BV1DCY26NE2r",
+  "cid": 41800895094,
+  "title": "《穿越进英语强制学习系统里》第3集",
+  "duration": 1012,
+  "part": "《穿越进英语强制学习系统里》第3集",
+  "published_at": "2026-09-11T15:40:20.000Z",
+  "source_url": "https://www.bilibili.com/video/BV1DCY26NE2r?p=1",
+  "fetched_at": "2026-12-29T08:47:11.086Z",
+  "page": 1,
+  "audio": {
+    "path": "preview.mp4",
+    "container": "mp4",
+    "duration": 180.010687
+  },
+  "video": {
+    "id": 32,
+    "codecid": 7,
+    "path": "preview.mp4",
+    "width": 852,
+    "height": 480,
+    "duration": 180.147
+  },
+  "partial": true,
+  "sample_duration": 180
+}

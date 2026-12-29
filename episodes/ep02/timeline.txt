@@ -1,0 +1,625 @@
+[0-0] 脑洞部长 ih Dii / 第2築
+[1-1] 脑洞部长 bilibii / 鲜学习系 / 霈2笑
+[2-2] 脑洞部长 bil bii / S已进 / 蛋制字习系饭 / 第2笑
+[3-3] 脑洞部长.bilbili / 区100个关卡 / 第2突
+[4-4] 脑洞部长 bifbif / 通过100个关卡 / 第2笑
+[5-5] 脑洞部* biba / 现从零到用英语无障碍交流_
+[6-6] 脑洞部* biibii / 实 / 现从零到用英语无障碍交流_
+[7-7] 脑洞鄂* biibii / O ENCLISH LEARNING SYSTEN / 实现从零到用英语无障碍交流 / STATUS
+[8-8] 脑洞部长、 / bilbili / C ENGLISH LEARNING SYSTEM / 并回到现实世界 / 可 STATUS / ACTIVE
+[9-9] 脑硐部长/ / ENGLISH LEARNING SYSTEM / 现在开始第2 关 / 面 STATUS / ACTE
+[10-10] 脑湖盛长 / IENGLISH LEARNING SYSTEM / 现在开始第2关 / STATUS / ACTIVE
+[11-11] 脑洞部长 bilf bili / 好
+[12-13] ENGI / 请观看本关小短片 / 滷洞部长
+[14-17] ENGL / 会用英语说出短片中所有台词就能通过本关
+[20-20] 脑桐部來 / ENG / 听说你特别聪明，什么都知道
+[21-22] 滷桐部來 / ENG / 听说你特别聪明，什么都知道
+[23-23] 脑洞學蛋 / ENGL / 对 / STATUS
+[24-24] 脳部长 / ENGI / 这是谁 / STATUS
+[25-25] 滷部长 / ENGL / 这是谁 / STATUS
+[26-26] 滷桐部來 / ENGL / 他是哥自尼 / STATUS
+[27-27] 滷洞部來 / ENGL / 他是哥自尼 / STATUS
+[28-28] 悩洞部 / ENG / 哦我以为是牛顿呢 / STATUS
+[29-29] 脳部長 / ENG / 哦我以为是牛顿呢 / STATUS
+[30-30] 脳有警 / ENGI / 这个雕像在哪里 / STATUS
+[32-32] 脳部长 / ENGL / 在波兰托伦 / STATUS
+[34-34] 脑銅部長 / ENG / 他们是谁一 / STATUS
+[35-35] STATUS
+[36-36] 脳部长 / ENGL / 他们是马克思和恩格斯 / STATUS
+[37-37] 脳部长 / ENGL / 他们是马克思和恩格斯
+[38-38] 脳洞部玉 / ENGL / 他们关系很好吗 / STATUS
+[39-39] 脳部长 / ENGL / 是的他们是很好朋友 / STATUS
+[40-40] 脑部长 / ENGL / 是的他们是很好朋友 / STATUS
+[41-41] 脑洞部玉 / ENGL / 是的他们是很好的朋友 / STATUS
+[42-42] 脳部长 / ENGL / 这个雕像在哪个国家？ / STATUS
+[44-44] 脳部長 / ENGL / 在德国柏林呢 / STATUS
+[45-45] 滷洞部來 / ENG / 哇哦你真前好聪明呀 / STATUS
+[46-46] 脑桐部 / ENGL / 哇哦你真前好聪明呀 / STATUS
+[48-49] ENGL / 请逐可说出短片中英文台词 / 恼洞部长
+[50-50] ENGI / 请逐说出短片中英文台词 / 脳部长
+[51-51] ENGL / 请逐说出短片中英文台词 / 脳部长
+[52-52] 脑部长 / ENGL / 听说你特别聪明，什么都知道 / STATUS
+[53-53] 國桐部來 / ENGL / 听说你特别聪明，什么都知道
+[54-54] ENGL / ！提示单词 / v.听见，听到 hear thia（rj / 特别聪明 super smart suipa sma:th / v.知道 know ［naaj / 听说你特别聪明，什么都知道 / S STATUS / ww
+[55-55] ENGL / ！提示单词 / V.听见，听到 hear thre（r］ / 特别聪明 super smart ［ suipa sma:tl / v.知道 know ［nacl / 听说你特别聪明，什么都知道 / → STATUS
+[56-59] ENGL / ！提示单词 / V.听见，听到 hear thre（rl / 特别聪明 super smart ［ suipa sma:tl / v.知道 know ［nacl / 听说你特别聪明，什么都知道 / → STATUS
+[60-61] ENG / ！提示单词 / V.听见，听到 hear thra（rl / 特别聪明 super smart i suipa sma:tl / v.知道 know ［nacl / 听说你特别聪明，什么都知道 / コ STATUS
+[62-62] 脑洞部长 Bafba / 嗯…我先说前半句奥
+[63-63] 脑洞部长 bilfbi / 嗯…我先说前半句奥
+[64-64] 脑洞部长 bilf bii / 嗯…我先说前半句奥
+[65-65] 脑洞部长 Bil bii
+[66-66] 脑洞部长 bifbi / hear you're super smart.
+[67-67] 脑洞部长 baifbii / hear you're super smart.
+[68-68] 奥不对不对 / 脑洞部长 bifbili
+[69-70] 脑洞部长 bilbii / I hearyou're super smart.得有主语嘛
+[71-71] 脑洞部长 bifbi / I hearyou're super smart.得有主语嘛
+[72-72] 脑洞部长 biibi / I hearyou're super smart.得有主语嘛
+[73-74] 脳洞部长 / ENGLISH LEARNING SYSTEM / 提示：想告诉别人你听说来消息，可以用｜ heard，后面接你听说的那件事。 / P STATUS / RUNNING
+[75-80] ENGLISH LEARNING SYSTEM / 提示：想告诉别人你听说来消息，可以用｜ heard，后面接你听说的那件事。 / 宜 STATUS / RUNNING
+[81-82] 滷桐部來 / ENGLISH LEARNING SYSTEM / 提示：想告诉别人你听说来消息，可以用1heard，后面接你听说的那件事。 / heard ［hsid］是hearthra（r）］白过去式 / 宣 STATUS/ RUNNING
+[83-84] 脳洞部 / ENGLISH LEARNING SYSTEM / 提示：想告诉别人你听说来消息，可以用1heard，后面接你听说的那件事。 / heard ［hsid］是hearthra（r）］白过去式 / 因为通常“听说”这个行为是之前从别人那里听到消息，所以用过去式heard / 宣 STATUS / RUNNING
+[85-89] ENGLISH LEARNING SYSTEM / 提示：想告诉别人你听说来消息，可以用1heard，后面接你听说的那件事。 / heard ［ha:d］是hearthra（r）］明过去式 / 因为通常“听说”这个行为是之前从别人那里听到消息，所以用过去式heard / P STATUS / RUNNING
+[90-90] 脳有部 / ENGLISH LEARNING SYSTEM / 提示：想告诉别人你听说来消息，可以用1heard，后面接你听说的那件事。 / heard ［h3:d］是hearlhra（r］明过去式 / 因为通常“听说”这个行为是之前从别人那里听到消息，所以用过去式heara / 宜 STATUS / RUNNING
+[91-91] 脑洞部长 billbil / 啊？
+[92-92] 脑洞部长 billbi / 那你刚才提示单词的时候
+[93-93] 脑洞部长 bafbil / 为什么不直接提示我
+[94-94] 脑洞部长 ballbili / 为什么不直接提示我
+[95-95] 脑洞部长 balbil / heard 是听说的意思呢
+[96-96] 脑洞部长 bafbil / heard是听说的意思呢
+[97-97] 脑洞部长 Balfbi / 我不就能说对了吗
+[98-98] 脑洞部长 ball bl / 我不就能说对了吗
+[99-99] 脑洞部子 / ENGLISH LEARNING SYSTEM / 我以为你能想到 / 可 STATUS/ RUNNING
+[100-100] 脑洞部长 bifbili / 我没想到
+[101-101] 脑洞部长 billbil / 我没想到
+[102-102] ENGLISH LEARNING SYSTEM / 宜 STATUS/ RUNNING / 脑洞部去 / 我也没想到
+[103-103] 恼洞部蛋 / ENGLISH LEARNING SYSTEM / 你居然没想到 / 真 STATUS/ RUNNING
+[104-104] ENGLISH LEARNING SYSTEM / 宜 STATUS/ RUNNING / 脳洞部长 / 来练练吧
+[105-105] ENGLISH LEARNING SYSTEM / 提示：想告诉别人你听说来消息，可以用【 heard，后面接你听说那件事。 / heard Ths:dl是hearihra（r）j白过去式 / 听说你是老师。 / STATUS / RUNNING
+[106-110] O ENGLISH LEARNING SYSTEM / 提示：想告诉别人你听说来消息，可以用｜heard，后面接你听说那件事。 / heard Tha:dl是hearihra（r）j白过去式 / heard / 听说你是老师。 / STATUS / RUNNING
+[111-111] O ENGLISH LEARNING SYSTEM / 提示：想告诉别人你听说来消息，可以用｜heard，后面接你听说那件事。 / heard Tha:dl是hearihra（r）j白过去式 / heara / 听说你是老师。 / STATUS / RUNNING
+[112-113] O ENGLISH LEARNING SYSTEM / 提示：想告诉别人你听说来消息，可以用｜ heard，后面接你听说那件事。 / heard ［h3:d］是hearthra（r）i的过去式 / 听说你是老师。 / n.老师 / ］ teacher / ［'ti:ta］ / STATUS / RUNNING
+[114-114] 脑洞部长 bifbii
+[115-115] 脑洞部* bifbii / I heard you are a teacher.
+[116-116] 脑洞部* bifbii / Iheard you are a teacher.
+[117-117] O ENGLISH LEARNING SYSTEM / I heard you are a teacher. / V真棒！ / 间 STATUS / RUNNING
+[118-118] O ENGLISH LEARNING SYSTEM / I heard you are a teacher. / 宣 STATUS / RUNNING
+[119-119] O ENGLISH LEARNING SYSTEM / I heard you area teacher. / 宣 STATUS / RUNNING
+[120-120] O ENGLISH LEARNING SYSTEM / I heard you area teacher. / 宜 STATUS / RUNNING
+[121-121] 脑洞部* bifbii / Iheard you are a teacher.
+[122-122] 脑洞部* baifbai / Iheard you are a teacher.
+[123-123] 脑銅部长 / O ENGLISH LEARNING SYSTEM / 提示：想告诉别人你听说来消息，可以用！ heard，后面接你听说那件事。 / heard ［h3:dl是hearthra（rjl过去式 / 听说你是老师。 / I heard you are a teacher. / 7 STATUS / RUNNING
+[124-124] 脑銅部長F / ◎ ENGLISH LEARNING SYSTEM / 提示：想吉诉别人你听说来消息，可以用！heard，后面接你听说时那件事。 / heard ［h3:dl是hearthra（rjl过去式 / 听说Tom有一只狗。 / P STATUS / RUNNING
+[125-125] 脳洞部 / O ENGLISH LEARNING SYSTEM / 提示：想吉诉别人你听说来消息，可以用！heard，后面接你听说时那件事。 / heard ［h3:dl是hearthra（rjl过去式 / 听说Tom有一只狗。 / P STATUS / RUNNING
+[126-129] ENGLISH LEARNING SYSTEM / 提示：想吉诉别人你听说来消息，可以用｜heard，后面接你听说的那件事。 / heard ［h3:d］是hearthra（r）i的过去式 / 听说Tom有一只狗。 / STATUS /RUNNING
+[130-130] ENGLISH LEARNING SYSTEM / 提示：想告诉别人你听说来消息，可以用｜ heard，后面接你听说的那件事。 / heard ［h3:d］是hearthra（r）i的过去式 / 听说Tom有一只狗。 / n.狗 dog / ［dpg］ / STATUS /RUNNING
+[131-131] 脑桐部長， / ENGLISH LEARNING SYSTEM / 提示：想告诉别人你听说来消息，可以用｜ heard，后面接你听说的那件事。 / heard ［h3:d］是hearthra（r）i的过去式 / 听说Tom有一只狗。 / n.狗 dog / ［dpg］ / STATUS /RUNNING
+[132-132] 脑洞部* bifbii / I heard Tom have a dog.
+[133-133] 脑洞部长 bifbii / I heard Tom have a dog.
+[134-134] ENGLISH LEARNING SYSTEM / I heard Tom have a dog. / X / 真 STATUS/ RUNNING
+[135-135] 卤洞學陞 / ENGLISH LEARNING SYSTEM / Tom是第三人称单数 / 真 STATUS / RUNNING
+[136-136] 脑部长 / ENGLISH LEARNING SYSTEM / Tom是第三人称单数 / STATUS / RUNNING
+[137-137] 脑洞部* bilbii / 奥奥，Iheard Tom has a dog.
+[138-138] 脑洞部长 bilbii / 奥奥，Iheard Tom has a dog.
+[139-139] 脑洞部长 bafbi / 奥奥，Iheard Tom has a dog.
+[140-140] ◎ ENGLISH LEARNING SYSTEM / 提示：想吉诉别人你听说来消息，可以用！heard，后面接你听说时那件事。 / heard ［hs:d］是hearthia（r）］过去式 / 听说你们是室友。 / STATUS /RUNNING
+[141-147] 脳羽部 / ENGLISH LEARNING SYSTEM / 提示：想吉诉别人你听说来消息，可以用｜heard，后面接你听说的那件事。 / heard ［h3:d］是hearthra（r）i的过去式 / 听说你们是室友。 / STATUS / RUNNING
+[148-148] 脑洞部长 レabai / I heard you're roommates.
+[149-149] 脑洞部长 biibal / I heard you're roommates.
+[150-150] 脑洞部长 / ENGLISH LEARNING SYSTEM / 提示：想吉诉别人你听说来消息，可以用！heard，后面接你听说时那件事。 / heard ［hs:d］是hearthra（rj］的过去式 / 听说你们是室友。 / I heard you're roommates. / STATUS / RUNNING
+[151-152] 脑涧部这 / ENGLISH LEARNING SYSTEM / 提示：想告诉别人你听说来消息，可以用｜heard，后面接你听说那件事。 / heard ［hs:d］是hearthra（r）j的过去式 / 听说你们是室友。 / I heard you're roommates. / STATUS /RUNNING
+[153-153] ENGI / STATUS / 脳部长 / 听说你特别聪明，什么都知道
+[154-154] ENGI / STATUS / 脑銅部長 / 听说你特别聪明，什么都知道
+[155-155] 脑銅部长 / ENGL / STATUS / 听说你特别聪明，什么都知道
+[156-156] 脑洞部长 bifbii / I heard you're super smart.
+[157-157] 脑洞部长 bifbai / Iheard you're super smart.
+[158-158] 脑洞部长 bibii / Iheard you're super smart.
+[159-159] 脑洞部长 bifbii / Iheard you're super smart.
+[160-160] 额...what... / 脑洞部长 Bilf bii
+[161-161] yOu know / 脑洞部长 bilf bii
+[162-162] 脑洞部长 Bil bl
+[163-164] 脳洞部长 / ENGLISH LEARNING SYSTEM / 提示：什么都就是所有东西都，可以用主语+动作+everything / 「'evriern］（所有事情/东西） / 你什么都想要。 / STATUS / RUNNING
+[165-165] 脳洞部长 / ENGLISH LEARNING SYSTEM / 提示：什么都就是所有东西都，可以用主语+动作+everything / 「'evriern］（所有事情/东西） / 你什么都想要。 / STATUS / RUNNING / www
+[166-174] 脳部长 / ENGLISH LEARNING SYSTEM / 提示：什么都就是所有东西都，可以用主语+动作+everything / 「'evrier］（所有事情/东西） / 你什么都想要。 / STATUS /RUNNING
+[175-175] ENGLISH LEARNING SYSTEM / 提示：什么都就是所有东西都，可以用主语+动作+everything / 「'evrier］（所有事情/东西） / 你什么都想要。 / V.想要 want / ［wont］ / STATUS /RUNNING
+[176-176] 脳部长 / ENGLISH LEARNING SYSTEM / 提示：什么都就是所有东西都，可以用主语+动作+everything / 「'evrier］（所有事情/东西） / 你什么都想要。 / V.想要 want / ［wont］ / STATUS / RUNNING / www
+[177-177] 脑洞部长 bilf bi / You want everything.
+[178-178] 脑洞部长 Bif bili
+[179-179] 脑洞部长 / ENGLISH LEARNING SYSTEM / You want everything. / V真棒！ / STATUS / RUNNING
+[180-180] ENGLISH LEARNING SYSTEM / You want everything. / STATUS /RUNNING
+[181-181] ENGLISH LEARNING SYSTEM / ［wontl「'evriOrnl / You want everything. / STATUS / RUNNING / www
+[182-183] ENGLISH LEARNING SYSTEM / 「wontl［'evriOrnl / You want everything. / STATUS / RUNNING / www
+[184-184] 脑洞部长 Bif bii / 为什么听起来像d一样？
+[185-185] 脑洞部长 Bilf bii / 为什么听起来像d一样？
+[186-186] ENGLISH LEARNING SYSTEM / 把嘴巴放松轻轻地读t / 听起来确实会像一个很轻d / 可 STATUS / RUNNING
+[187-190] O ENGLISH LEARNING SYSTEM / 把嘴巴放松轻轻地读t / 听起来确实会像一个很轻d / 可 STATUS / RUNNING
+[191-192] ENGLISH LEARNING SYSTEM / 这是自然现象 / STATUS / RUNNING
+[193-193] 脑洞部长 Bif bii
+[194-194] 脑洞部长 Bilf bil / 奥，want
+[195-195] 脑洞部长 Bif bi / Want
+[196-197] want everything / 脑洞部长 bilbili
+[198-198] 脑洞部长 bifbii / you want everything
+[199-199] 脑洞部长 Bil bii
+[200-200] 脳洞部长 / © ENGLISH LEARNING SYSTEM / 提示：什么都就是所有东西都，可以用主语+动作+everything / 「evriern］（所有事情/东西） / 他什么都吃。 / STATUS / RUNNING
+[201-204] 脳部长 / ◎ ENGLISH LEARNING SYSTEM / 提示：什么都就是所有东西都，可以用主语+动作teverything / 「'evriern］（所有事情/东西） / 他什么都吃。 / STATUS /RUNNING
+[205-205] 脳部长 / ◎ ENGLISH LEARNING SYSTEM / 提示：什么都就是所有东西都，可以用主语+动作teverything / 「'evrier］（所有事情/东西） / 他什么都吃。 / v.吃 eatli:t］ / STATUS /RUNNING
+[206-206] 脳部长 / ◎ ENGLISH LEARNING SYSTEM / 提示：什么都就是所有东西都，可以用主语+动作+everything / 「'evrier］（所有事情/东西） / 他什么都吃。 / V.uz eatlitl / STATUS / RUNNING
+[207-207] 脑洞部长 Bilf bir
+[208-208] 脑洞部长 bil bali / He eat everything.
+[209-209] 脑洞部长 bifbili / 奥
+[210-210] 脑洞部长 Bil bali / He eat everything.
+[211-211] 脑洞部长 Bilf bii / 连读
+[212-212] 脳洞部长 / ENGLISH LEARNING SYSTEM / 可 STATUS/ RUNNING / He eat everything. / X
+[213-214] 卤洞腎了 / ENGLISH LEARNING SYSTEM / he是第三人称单数 / STATUS / RUNNING
+[215-215] 脑洞部长 bil bi / He eats everything.
+[216-216] 脑洞部长 Bil bii / He eats everything.
+[217-217] 脑銅部长 / ◎ ENGLISH LEARNING SYSTEM / 提示：什么都就是所有东西都，可以用主语+动作+everything / 「'evriern］（所有事情/东西） / 他什么都吃。 / He eats everything. / STATUS / RUNNING
+[218-220] 悩洞部 / O ENGLISH LEARNING SYSTEM / 提示：什么都就是所有东西都，可以用主语+动作teverything / 「'evriern］（所有事情/东西） / 她什么都喜欢。 / P STATUS / RUNNING
+[221-222] 脳部长 / ◎ ENGLISH LEARNING SYSTEM / 提示：什么都就是所有东西都，可以用主语+动作+everything / T'evriern］（所有事情/东西） / 她什么都喜欢。 / P STATUS / RUNNING
+[223-223] 滷桐部來 / ◎ ENGLISH LEARNING SYSTEM / 提示：什么都就是所有东西都，可以用主语+动作+everything / T'evriern］（所有事情/东西） / 她什么都喜欢。 / V.喜欢 likellark］ / P STATUS / RUNNING
+[224-224] 滷桐部來 / ◎ ENGLISH LEARNING SYSTEM / 提示：什么都就是所有东西都，可以用主语+动作+everything / T'evriern］（所有事情/东西） / 她什么都喜欢。 / V.喜欢 likellazk］ / P STATUS / RUNNING
+[225-225] 脳桐部來 / ◎ ENGLISH LEARNING SYSTEM / 提示：什么都就是所有东西都，可以用主语+动作+everything / T'evriern］（所有事情/东西） / 她什么都喜欢。 / V.喜欢 likellazk］ / P STATUS / RUNNING
+[226-226] 脑洞部长 bif bii / She likes everything.
+[227-227] 脑洞部长 bilfbali
+[228-228] 脑洞部长 / O ENGLISH LEARNING SYSTEM / 提示：什么都就是所有东西都，可以用主语+动作+everything / 「'evrier］（所有事情/东西） / 她什么都喜欢。 / She likes everything. / P STATUS / RUNNING / ：www
+[229-229] 恼洞部长 / O ENGLISH LEARNING SYSTEM / 提示：什么都就是所有东西都，可以用主语+动作+everything / 「'evrier］（所有事情/东西） / 电视上的什么他都相信。 / STATUS / RUNNING
+[230-230] O ENGLISH LEARNING SYSTEM / 提示：什么都就是所有东西都，可以用主语+动作+everything / 「'evrier］（所有事情/东西） / 电视上的什么他都相信。 / STATUS / RUNNING
+[231-232] 脳部长 / O ENGLISH LEARNING SYSTEM / 提示：什么都就是所有东西都，可以用主语+动作teverything / T'evriern］（所有事情/东西） / 电视上的什么他都相信。 / STATUS / RUNNING
+[233-235] 脳部长 / O ENGLISH LEARNING SYSTEM / 提示：什么都就是所有东西都，可以用主语+动作teverything / T'evriern］（所有事情/东西） / 电视上的什么他都相信。 / v.相信 believe ［br'li:v］ / 电视 TV / STATUS / RUNNING / www
+[236-236] 脳部长 / O ENGLISH LEARNING SYSTEM / 提示：什么都就是所有东西都，可以用主语+动作+everything / T'evriern］（所有事情/东西） / 电视上的什么他都相信。 / v.相信 believe ［br'li:v］ / 电视 TV / STATUS /RUNNING
+[237-237] 脑洞部长 bil bii
+[238-238] 脑洞部长 bif bili
+[239-239] 额，上难度了 / 脑洞部长 balfbil
+[240-240] 额，上难度了 / 脑洞部长 bilf bii
+[241-241] 脑洞部长 billbil
+[242-243] 恼洞部长 / ENGLISH LEARNING SYSTEM / 先想主语和动作再想别 / STATUS / RUNNING
+[244-244] 脑洞部长 Bil bir
+[245-245] 脑洞部长 bifbii / 主语是 he 动词是 believe
+[246-246] 脑洞部长 baibii / 主语是 he动词是 believe
+[247-247] 脑洞部长 balfbali / 啊
+[248-249] 脑洞部* bifbii / He believe everything on TV.
+[250-250] 脑洞部长 bilfbili / 啊？
+[251-251] 脑洞部长 bilbil / 奥是
+[252-252] 脑洞部长 bibi / He believes everything on TV.
+[253-253] 脑洞部长 baibal / He believes everything on TV.
+[254-254] 脳洞部长 / ENGLISH LEARNING SYSTEM / 提示：什么都就是所有东西都，可以用主语+动作+everything / 「'evriezn］（所有事情／东西） / 电视上的什么他都相信。 / He believes everything on TV. / STATUS / RUNNING
+[255-255] 脳洞部长 / ◎ / ENGLISH LEARNING SYSTEM / 提示：什么都就是所有东西都，可以用主语+动作+everything / 「'evriezn］（所有事情/东西） / 你什么东西都往包里放。 / STATUS / RUNNING
+[256-259] 脳部长 / ◎ ENGLISH LEARNING SYSTEM / 提示：什么都就是所有东西都，可以用主语+动作+everything / T'evriern］（所有事情/东西） / 你什么东西都往包里放。 / STATUS / RUNNING
+[260-260] ◎ ENGLISH LEARNING SYSTEM / 提示：什么都就是所有东西都，可以用主语+动作+everything / T'evriern］（所有事情/东西） / 你什么东西都往包里放。 / v.放 / put ［pet］ / n.巴 baglbegl / STATUS / RUNNING / www
+[261-263] ◎ ENGLISH LEARNING SYSTEM / 提示：什么都就是所有东西都，可以用主语+动作+everything / T'evriern］（所有事情/东西） / 你什么东西都往包里放。 / V.放 put ［pot］ / n.巴 baglbeg］ / STATUS / RUNNING
+[264-264] 脑洞部长 bil bif
+[265-265] 脑洞部长 bifbili / You put everything in your bag.
+[266-266] 脑洞部长 bilfbii / You put everything in your bag.
+[267-267] 脑銅部长 / © ENGLISH LEARNING SYSTEM / 提示：什么都就是所有东西都，可以用主语+动作teverything / 「'evriern］（所有事情/东西） / 你什么东西都往包里放 / STATUS /RUNNING / You put everything in your bag. / V棒工！ / ww
+[268-268] 脑洞部长 / ENGI / 听说你特别聪明，什么都知道
+[269-269] 脳洞部长 / ENGI / 听说你特别聪明，什么都知道
+[270-270] ENGL / 听说你特别聪明，什么都知道 / STATUS
+[271-271] 脑洞部长 bifbii / I hear you're super smart.you know everything.
+[272-272] 脑洞部长 bif bi / I hear you're super smart.you know everything.
+[273-273] 脑洞部长 bibii / I hear you're super smart.you know everything.
+[274-274] 脑铜部长 / ENGLISH LEARNING SYSTEM / I hear you're super smart.you know everything. / V真棒！ / 7 STATUS / RUNNING
+[275-275] 脳洞部长 / ENGLISH LEARNING SYSTEM / 这里说的都是同一个人，也可以把“特别聪明”和“什么都知道” / 用 and连起来，后面重夏的 you 就不用再说了 / I hear you're super smart.you know everything. / 宣 STATUS / RUNNING
+[276-282] 脳部长 / ENGLISH LEARNING SYSTEM / 这里说的都是同一个人，也可以把“特别聪明”和“什么都知道” / 用 and 连起来，后面重夏的 you 就不用再说了 / I hear you're super smart.you know everything. / 宣 STATUS / RUNNING
+[283-283] 脑洞部长 bifbii / Iheard you're super smart and know everything.
+[284-285] 脑洞部长 bibii / Iheard you're super smart and know everything.
+[286-286] 脑洞部长 biibii / Iheard you're super smart and know everything.
+[287-287] ENGLISH LEARNING SYSTEM / I heard you're super smart and know everything / ♥真棒！ / P STATUS / RUNNING
+[288-288] ENGLISH LEARNING SYSTEM / I heard you're super smart and）know everything. / P STATUS / RUNNING
+[289-289] ENGLISH LEARNING SYSTEM| / I heard you're super smart and）know everything / P STATUS / RUNNING
+[290-290] ENGLISH LEARNING SYSTEM| / I heard you're super smart and）know everything / 间 STATUS / RUNNING
+[292-293] 脑洞部长 biibali / Iheard you're super smart and know everything.
+[294-294] 脑洞部长 レiibali / Iheard you're super smart and know everything.
+[295-295] ENGL / T heard you fe super smart and know everything
+[296-296] 卤洞哥长 / ENGL / I heard you're Super smart and know everything，
+[297-297] 脑洞部长 / ENGI / I heard you're super smart and know everything. / STATUS
+[299-299] 脑洞部长 Bilf bii
+[300-300] 脑洞部长 / ENGLISH LEARNING SYSTEM / 你也可以说得更口语化一点 / 真 STATUS / RUNNING
+[301-301] ENGLISH LEARNING SYSTEM / 你也可以说得更口语化一点 / 宜 STATUS / RUNNING
+[302-302] 脑洞部长 balfbai / Yep.
+[303-303] ENGL / STATUS / Yep.
+[304-305] 脑關部长 / ENG / 这是谁 / STATUS
+[306-306] Who is this？ / 脑洞部长 bilf bili
+[307-307] Who is this？ / 脑洞部长 billbili
+[308-308] ENGLISH LEARNING SYSTEM / Who is this？ / STATUS / RUNNING
+[309-309] ENGLISH LEARNING SYSTEM / STATUS / RUNNING / 脑桐部农 / Who is this？
+[310-310] ENGLISH LEARNING SYSTEM / STATUS / RUNNING / 國洞部长 / guyisarl男人，家伙 / Who is this？
+[311-313] ENGLISH LEARNING SYSTEM / STATUS / RUNNING / 滷銅部長F / guyisarj男人，家伙 / Who is this？
+[314-314] 脑洞部长 bafbil / Who is this guy？
+[315-315] 脑洞部长 Bil bii
+[316-316] ENGLISH LEARNING SYSTEM / STATUS / RUNNING
+[317-317] Who's this guy？ / 脑洞部长 bifbili
+[318-318] Who's this guy？ / 脑洞部长 bafbili
+[319-319] ENGL / STATUS / Who's this guy？
+[320-320] ◎ ENGL / STATUS / Who's this guy？
+[321-321] 脳洞部 / ENGL / 他是哥自尼 / STATUS
+[322-322] 洞部」 / ENGL / 他是哥自尼
+[323-324] 脑铜部长，和 / ENGL / ！提示单词 / 哥日尼 Copernicus Ika p3.nikas」 / 他是哥自尼 / R STATUS
+[325-325] 脑铜部长，分 / ENGL / ！提示单词 / 哥日尼 Copernicus Ika p3:nikas」 / 他是哥自尼 / R STATUS
+[326-326] 脑洞部长 bil bil / He's Copernicus.
+[327-327] 脑洞部* bilbili / He's Copernicus.
+[328-328] ENGLISH LEARNING SYSTEM / He's Copernicus. / V真棒！ / 宣 STATUS/ RUNNING
+[329-330] 脳洞部长 / ENGLISH LEARNING SYSTEM / 辨认照片、画面或者雕像里人物时，也可以用 it's加人昌 / 相当于中文里“这是哥白尼 “ / He's Copernicus. / 宣 STATUS / RUNNING
+[331-335] 脳部长 / ENGLISH LEARNING SYSTEM / 辨认照片、画面或者雕像里人物时，也可以用 it's加人名 / 相当于中文里“这是哥白尼 “ / He's Copernicus. / 宣 STATUS / RUNNING
+[336-336] ENGLISH LEARNING SYSTEM / 辨认照片、画面或者雕像里人物时，也可以用 it's加人名 / 相当于中文里“这是哥白尼 “ / He's Copernicus. / 宣 STATUS / RUNNING
+[337-337] 脑洞部长 billbil / 奥
+[338-338] It's Copernicus. / 脑洞部长 bilbili
+[339-339] 滷洞學隆 / ENGI / It's Copernicus. / STATUS
+[340-340] 滷洞學 / ENGL / It's Copernicus. / STATUS
+[341-341] 脳洞部 / ENGL / 哦我以为是牛顿呢 / STATUS
+[342-342] 脳部长 / ENGL / 哦我以为是牛顿呢 / STATUS
+[343-345] ENGI / ！提示单词 / 牛顿 Newton ［nju:tan］ / 哦我以为是牛顿呢 / S STATUS
+[346-346] 脑洞部长 ballbi / Oh, I think it' Newton.
+[347-347] 脑洞部长 Bilbil / Oh, I think it' Newton.
+[348-348] 脑洞部长 Bif bii / Oh, I think it's Newton.
+[349-350] 脳洞部长 / ENGLISH LEARNING SYSTEM| / thinkrQInk］是“认为”，而奥利现在已经知道自己之前弄错了，说时是以为 / 要用think过去式thought［eo:t］ / P STATUS / RUNNING
+[351-357] 这洞部來 / ENGLISH LEARNING SYSTEM / think［QInk］是“认为”，而奥利现在已经知道自己之前弄错了，说时是以为 / 要用think过去式thought［ea:t］ / P STATUS / RUNNING
+[358-360] ENGLISH LEARNING SYSTEM / 提示：｜ think［eink］（我认为/觉得）说现在想法 / I thought［Bo:t（我以为）说之前的想法 / 我以为你是老师呢。 / STATUS / RUNNING
+[361-365] 國洞部长 / ENGLISH LEARNING SYSTEM / 提示：｜ think［eink （我认为/觉得）说现在想法 / Ithought［eo:t（我以为）说之前的想法 / 我以为你是老师呢。】 / STATUS / RUNNING
+[366-369] 滷洞部來 / ENGLISH LEARNING SYSTEM / 提示：｜ think［eink］（我认为/觉得）说现在想法 / Ithought［eo:t（我以为）说之前的想法 / 我以为你是老师呢。】 / STATUS / RUNNING
+[370-370] ENGLISH LEARNING SYSTEM / 提示：｜ think［eink］（我认为/觉得）说现在想法 / Ithought［eo:t（我以为）说之前的想法 / 我以为你是老师呢。】 / n.老师 / STATUS / RUNNING / 脳有部！ / teacher / lt:ta」 / www
+[371-372] ENGLISH LEARNING SYSTEM / 提示：｜ think［eink］（我认为/觉得）说现在想法 / Ithought［eo:t（我以为）说之前的想法 / 我以为你是老师呢。 / n.老师 / teacher / ［t:ta］ / STATUS / RUNNING
+[373-374] 脑洞部* bifbii / I thought you are a teacher.
+[375-375] 脑洞部长 bifbii / I thought you are a teacher.
+[376-380] ENGLISH LEARNING SYSTEM / “她是老师”也是你之前的想法 / 所以are也要换成过去式were / I thought you are a teacher. / 真 STATUS / RUNNING
+[381-381] 滷洞部長 / ENGLISH LEARNING SYSTEM / “她是老师”也是你之前的想法 / 所以are也要换成过去式were / I thought you are a teacher. / 宣 STATUS / RUNNING
+[382-382] 脑洞部长 bafbif / 那刚才听说的时候
+[383-383] 脑洞部长 bafbil / 那刚才听说的时候
+[384-384] 脑洞部长 bilfbii / 为什么说的就是
+[385-385] 脑洞部长 baibali / Iheard you are a teacher？
+[386-386] 脑洞部长 bibi / I heard you are a teacher？
+[387-387] 國盛农 / ENGLISH LEARNING SYSTEM / 因为你听说事情现在可能依然是事实 / 宜 STATUS/ RUNNING
+[388-390] ENGLISH LEARNING SYSTEM / 因为你听说事情现在可能依然是事实 / 宜 STATUS/ RUNNING
+[391-396] ENGLISH LEARNING SYSTEM / 但以为想法既然说了以为证明现在已经不这么想了 / 是之前白想法 / 宣 STATUS/ RUNNING
+[397-397] 脑洞部长 bil bii / 奥
+[398-398] 脑洞部* bilbii / I thought you were a teacher.
+[399-399] 脑洞部* bifbii / I thought you were a teacher.
+[400-400] 脑洞部* bilbii / I thought you were a teacher.
+[401-401] O ENGLISH LEARNING SYSTEM） / I thought you were a teacher. / V真棒！ / P STATUS / RUNNING
+[402-405] O ENGLISH LEARNING SYSTEM） / I thought you were a teacher. / P STATUS / RUNNING
+[406-406] 脑洞部* bilbii / I thought you were a teacher.
+[407-407] 脑洞部* bifbii / I thought you were a teacher.
+[408-408] 脑铜部这 / ENGLISH LEARNING SYSTEM / 提示：｜ think［eink］（我认为/觉得）说现在想法 / Ithought［ea:t（我以为）说之前的想法 / 我以为你是老师呢。 / I thought you were a teacher. / STATUS / RUNNING
+[409-410] 國洞部长 / ENGLISH LEARNING SYSTEM / 提示：｜ think［eink］（我认为/觉得）说现在想法 / thought［eo:t（我以为）说之前的想法 / 我以为你在家呢。 / STATUS / RUNNING
+[411-414] 脳桐醫 / ENGLISH LEARNING SYSTEM / 提示：｜ think［eink］（我认为/觉得）说现在想法 / Ithought［eo:t（我以为）说之前的想法 / 我以为你在家呢。 / STATUS / RUNNING
+[415-415] 脳洞部 / ENGLISH LEARNING SYSTEM / 提示：｜ think［eink］（我认为/觉得）说现在想法 / Ithought［eo:t（我以为）说之前的想法 / 我以为你在家呢。 / 在家 at home / ［at haom］ / STATUS / RUNNING / www
+[416-417] 脳有部 / ENGLISH LEARNING SYSTEM / 提示：｜ think［eink］（我认为/觉得）说现在想法 / thought［eo:t（我以为）说之前的想法 / 我以为你在家呢。 / 在家 at home / ［at haom］ / STATUS / RUNNING
+[418-418] 脑洞部长 bilbi / I thought you were at home.
+[419-419] 脑洞部长 biibali / I thought you were at home.
+[420-420] 脑銅部长 / ENGLISH LEARNING SYSTEM / 提示：｜ think［eink （我认为／觉得）说现在想法 / Ithought［eo:t］（我以为）说之前的想法 / 我以为你在家呢。 / I thought you were at home. / STATUS / RUNNING
+[421-426] 脳部长 / ENGLISH LEARNING SYSTEM / 提示：｜ think［eink］（我认为/觉得）说现在想法 / thought［eo:t（我以为）说之前的想法 / 我以为是你的呢。 / 宜 STATUS/ RUNNING
+[427-427] 脑洞部长 bil bii / I thought it was yours.
+[428-428] 脑洞部长 bafbi / I thought it was yours.
+[429-429] 脑洞部长 bilbii / I thought it was yours.
+[430-430] ENGLISH LEARNING SYSTEM / I thought it was yours. / P STATUS / RUNNING / …ww
+[431-432] ENGLISH LEARNING SYSTEM / I thought it was yours. / P STATUS / RUNNING
+[433-435] ENGLISH LEARNING SYSTEM / 「Bo:t］［itl / I thought it was yours. / P STATUS / RUNNING
+[436-436] ENGLISH LEARNING SYSTEM / 「Oo:tl「rtl / I thought it was yours. / P STATUS / RUNNING
+[437-438] ENGLISH LEARNING SYSTEM / 「eo:tllrtl / I thought it was yours. / P STATUS / RUNNING
+[439-439] 脑洞部长 bif bii
+[440-440] 脑洞部长 bifbai / I thought it was yours.
+[441-441] 脑洞部快 / ENGLISH LEARNING SYSTEM / 提示：｜ think［eink （我认为/觉得）说现在想法 / Ithoughtleo:t］（我以为）说之前的想法 / 我以为是你的呢。 / I thought it was yours. / 宣 STATUS / RUNNING
+[442-445] ENGLISH LEARNING SYSTEM / 提示：｜ think［eink （我认为/觉得）说现在想法 / Ithoughtleo:t（我以为）说之前想法 / 我以为他是医生呢。 / 真 STATUS/ RUNNING
+[446-448] 脳部长 / ENGLISH LEARNING SYSTEM / 提示：｜ think［eink］（我认为/觉得）说现在想法 / Ithought［eo:t（我以为）说之前的想法 / 我以为他是医生呢。 / STATUS / RUNNING / www
+[449-450] 脑桐部來 / ENGLISH LEARNING SYSTEM / 提示：｜ think［eink］（我认为/觉得）说现在想法 / Ithought［eo:t（我以为）说之前的想法 / 我以为他是医生呢。 / 医生 doctorf'doktal / STATUS / RUNNING / www
+[451-451] 脑洞部长 bifbii / I thought he was a doctor.
+[452-452] 脑洞部长 biibali / I thought he was a doctor.
+[453-453] 脑硐部长 / ENGLISH LEARNING SYSTEM / 提示：｜ think［eink］（我认为/觉得）说现在想法 / Ithought［Bo:t］（我以为）说之前的想法 / 我以为他是医生呢。 / Ithought he was a doctor. / STATUS / RUNNING
+[454-455] 脳洞部长 / ENGL / 哦我以为是牛顿呢 / STATUS
+[456-456] 脑洞部* bifbii / Oh, I thought it was Newton.
+[457-457] 脑洞部长 レabali / Oh, I thought it was Newton.
+[458-458] ENGL / STATUS / 脳洞部长 / Oh, I thought it was Newton，
+[459-459] 脳洞部长 / ENGI / Oh, Ithought it Was Newton. / STATUS
+[460-460] 脑洞部玉 / ENGI / Oh, Ithought it Was Newton. / STATUS
+[461-461] 脑桐部 / ENGL / 这个雕像在哪里 / STATUS
+[462-463] ENGI / ！提示单词 / n.雕像 statuel'staetjiui / 这个雕像在哪里 / → STATUS
+[464-464] ENGI / ！提示单词 / n.雕像 statuelstatjui / 这个雕像在哪里 / → STATUS
+[465-465] 脑洞部长 bil bii
+[466-466] 脑洞部长 baifbii / Where is this statue？
+[467-467] 脑洞部长 babii / Where is this statue？
+[468-468] 脳洞部长 / ENGLISH LEARNING SYSTEM / Where is this statue？ / V真棒！ / P STATUS / RUNNING
+[469-473] ENGLISH LEARNING SYSTEM / Where is this statue？ / P STATUS / RUNNING
+[474-474] 脑洞部长 bil bii
+[475-475] 脑洞部长 babali / ….…... / Where is this statue？
+[476-476] 脑洞部长 bifbii / Where is this statue？
+[477-478] ENGL / Where is this statue？ / STATUS
+[479-479] 脑銅部张 / ENGI / 在波兰托伦
+[480-480] O ENGL / 宜 STATUS / ！提示单词 / 波兰 Poland pacland］ / 托伦 / Torun ［'touru:n］ / 在波兰托伦 / www
+[481-483] ENGL / ！提示单词 / 波兰 Poland pauland / 托伦 / Torun ［'touru:n］ / 在波兰托伦 / S STATUS
+[484-484] 脑洞部长 bil bil
+[485-485] 脑洞部长 bil bii / It's in Poland, Torun.
+[486-486] 脑洞部长 bilfbii / It's in Poland, Torun.
+[487-487] 脑洞部长 bilbii / 我还自己加了主语和介词
+[488-488] 脑洞部长 balbii / 我还自己加了主语和介词
+[489-490] 滷洞部 / ENGLISH LEARNING SYSTEM / 顺序换一下 / 英文里把城市和所属国家连着说时 通常先说城市 再说国家 / It's in Poland, Torun. / 宣 STATUS/ RUNNING
+[491-495] 滷渦部長 / ENGLISH LEARNING SYSTEM / 顺序换一下 / 英文里把城市和所属国家连着说时 通常先说城市 再说国家 / It's in Poland, Torun. / 真 STATUS/ RUNNING
+[496-496] 脑洞部长 bafbil
+[497-497] 脑洞部长 bif bii / It's in Torun, Poland.
+[498-498] 脑洞部长 balbali / It's in Torun, Poland.
+[499-499] ENGL / It's in Torun, Poland，
+[500-500] ENGL / It's in Torun, Poland， / STATUS
+[502-502] 脑關部 / ENGL / 他们是谁一 / STATUS
+[503-503] 脑洞部长 bilf bili
+[504-504] Who are they？ / 脑洞部长 bilbili
+[505-505] ENG / 脳洞部
+[506-506] 脑關部长 / ENGL / Who are they？ / STATUS
+[507-507] - STATUS
+[508-508] 脳部长 / ENGL / 他们是马克思和恩格斯 / STATUS
+[509-509] ENGL / コ STATUS / 脳報部！ / ！提示单词 / 马克思 Marx ［marksi / 恩格斯 Engels［engakz］ / 他们是马克思和恩格斯
+[510-510] ENGL / コ STATUS / 返洞部！ / ！提示单词 / 马克思 Marx ［maiksi / 恩格斯 Engelslengalz］ / 他们是马克思和恩格斯
+[511-513] ENGI / コ STATUS / 脑洞部長 / ！提示单词 / 马克思 Marx ［ma:ksl / 恩格斯 Engels ［engalz］ / 他们是马克思和恩格斯
+[514-514] 脑洞部长 bihbii / They're Marx and Engels.
+[515-515] 脑洞部* bifbii / They're Marx and Engels
+[516-516] 脳洞部长 / O ENGLISH LEARNING SYSTEM / They're Marx and Engels. / V真棒！ / P STATUS / RUNNING
+[517-518] O ENGLISH LEARNING SYSTEM / They're Marx and Engels. / P STATUS / RUNNING
+[519-519] 脑洞部长 bifbii / They're Marx and Engels
+[520-520] 脑洞部长 bifbii / They're Marx and Engels.
+[521-521] ◎ ENGI / STATUS / They're Marx and Engeks.
+[522-522] 洞部玉 / ◎ ENGL / STATUS / Theyre Marx and Engeks.
+[523-523] ENGL / STATUS / 他们关系很好吗
+[524-525] ENGL / ！提示单词 / adj.关系亲近 close ［klaos］ / 他们关系很好吗 / コ STATUS / www
+[526-527] ENGL / ！提示单词 / adj.关系亲近 close［klaos］ / 他们关系很好吗 / S STATUS / www
+[528-528] Are they close？ / 脑洞部长 bill pii
+[529-529] 脑洞部长 bil pii
+[530-530] ENGL / Are they close： / STATUS
+[531-531] 脳部長 / ENGL / 是的他们是很好朋友 / STATUS
+[532-532] 脳部长 / ENGL / 是的他们是很好釣朋友 / STATUS
+[533-533] 脑有部 / ENGL / 提示单词 / 非常好 really good［ riali god］ / 是的他们是很好眗朋友 / P STATUS
+[534-535] 脑有部 / ENGL / 提示单词 / 非常好 really good［riali god］ / 是的他们是很好眗朋友 / P STATUS
+[536-536] 滷铜部长 / ENGL / ！提示单词 / 非常好 really good［riali god］ / 是的他们是很好眗朋友 / S STATUS
+[537-537] 脑洞部* bilbii / they are really good friends.
+[538-538] 脑洞部长 bifbii / they are really good friends.
+[539-539] O ENGLISH LEARNING SYSTEM / Yeah, they are really good friends. / X / 口 STATUS / RUNNING
+[540-540] 脑洞部长 Lafbali / 啊？
+[541-545] ENGLISH LEARNING SYSTEM / 这两个人已经去世了 这句话要用过去时 / 把are换成were / Yeah, they are really good friends. / 真 STATUS / RUNNING
+[546-546] 脑洞部长 bafbali / 啊？
+[547-547] 脑洞部长 bifbii / 那刚才奥利就问的 are they close？
+[548-548] 脑洞部* bihbii / 那刚才奥利就问的 are they close？
+[549-549] 脑洞部长 bafbili / 呀？
+[550-550] 恼洞部 / ENGLISH LEARNING SYSTEM / 因为奥利不知道他们是谁也不知道他们去世了 / 可是丹尼知道 / 真 STATUS/ RUNNING
+[551-554] 这洞部來 / ENGLISH LEARNING SYSTEM / 因为奥利不知道他们是谁也不知道他们去世了 / 可是丹尼知道 / 间 STATUS/ RUNNING
+[555-555] 脑洞部长 bif bilr / 奥
+[556-556] 脑洞部长 Bil bii / Yeah
+[557-557] 脑洞部* bilbii / they were really good friends.
+[558-558] 脑洞部长 baifbii / they were really good friends.
+[559-559] 脳洞盛长 / O） ENGLISH LEARNING SYSTEM / Yeah, they were really good friends. / V真棒！ / 真 STATUS / RUNNING
+[560-560] 脳洞盛长 / ENGLISH- LEARNING SYSTEM / Yeah, they were really good friends. / 宜 STATUS / RUNNING
+[561-561] ENGLISH LEARNING SYSTEM / Yeah, they werereally good friends. / P STATUS / RUNNING
+[562-562] ENGLISH LEARNING SYSTEM / Yeah, they werereally goodfriends. / P STATUS / RUNNING
+[563-563] 脑洞部长 Lafbali / Yeah
+[564-564] 脑洞部长 bifbii / they were really good friends.
+[565-565] 脑洞部长 baibili / they were really good friends.
+[566-566] ENGL / Yeah.They Were really good fhiends. / STATUS
+[567-567] ENGL / Yeah.They were really good friends. / STATUS
+[569-569] 脳部长 / ENGI / 这个雕像在哪个国家？
+[570-570] ENGL / ！提示单词 / n.国家 countryi KAntril / 这个雕像在哪个国家？ / コ STATUS
+[571-572] ENGL / ！提示单词 / n.国家 countryikAntril / 这个雕像在哪个国家？ / コ STATUS
+[573-573] 脑洞部长 bifbili
+[574-575] 脳洞部长 / ENGLISH LEARNING SYSTEM / 问可先说提问词 / P STATUS / RUNNING
+[576-577] 脑洞部长 Lafbil / 提问词，哪个国家
+[578-578] 脑洞部长 bilbii
+[579-579] whatcountry？ / 脑洞部长 bilf bili
+[580-580] 脑洞部长 bif bii / 还是 which country？
+[581-581] 脑洞部* bifbii / 还是 which country？
+[582-582] ENGLISH LEARNING SYSTEM / 真 STATUS/ RUNNING / 都可以
+[583-583] 脑涧部來/ / ENGLISH LEARNING SYSTEM / 这个场景下what更好 / 宣 STATUS/ RUNNING
+[584-584] ENGLISH LEARNING SYSTEM / 这个场景下what更好 / 宣 STATUS/ RUNNING
+[585-585] 这洞部來 / ENGLISH LEARNING SYSTEM / 如果有几个明确国家作为选项来问 / 那 which更 好 / 真 STATUS/ RUNNING
+[586-589] ENGLISH LEARNING SYSTEM / 如果有几个明确国家作为选项来问 / 那 which更 好 / 宣 STATUS/ RUNNING
+[590-590] 脑洞部长 bilbif
+[591-591] 脑洞部长 bil bil / 那
+[592-595] 脑洞部长 bifbii / What country is this statue？
+[596-599] ENGLISH LEARNING SYSTEM| / 你这句话意思是：这个雕像是哪个国家 / What country is this statue？ / STATUS / RUNNING
+[600-600] 滷洞醫 / ENGLISH LEARNING SYSTEM / 最后加介词in / What country is this statue？ / P STATUS / RUNNING
+[601-602] 滷桐部 / ENGLISH LEARNING SYSTEM / 最后加介词in / What country is this statue？ / P STATUS / RUNNING
+[603-605] ENGLISH LEARNING SYSTEM / 提示：介词“在” / 她在哪个城市？ / P STATUS / RUNNING / 恼洞部
+[606-607] O ENGLISH LEARNING SYSTEM / 提示：介词“在” / 她在哪个城市？ / P STATUS / RUNNING / 恼洞部
+[608-610] O ENGLISH LEARNING SYSTEM / 提示：介词“在” / 她在哪个城市？ / P STATUS / RUNNING / 城市 City ［'srti］
+[611-611] 脑洞部长 Billbii
+[612-612] 脑洞部长 bifbili / What city is she in？
+[613-613] 脑洞部长 bilf bil / What city is she in？
+[614-614] 脑洞部长 / O ENGLISH LEARNING SYSTEM / What city is she in？ / V真棒！ / 真 STATUS / RUNNING
+[615-615] O ENGLISH LEARNING SYSTEM / What city is she in？ / 直 STATUS / RUNNING / www
+[616-616] ENGLISH LEARNING SYSTEM / What city is she in？ / P STATUS / RUNNING
+[617-617] 脑洞部长 Bilf bif / What city is she in？
+[618-618] 脑洞部长 bifbii / What city is she in？
+[619-619] O ENGLISH LEARNING SYSTEM / 提示：介词“在” / 她在哪个城市？ / P STATUS / RUNNING / What City is she In？
+[620-620] O ENGLISH LEARNING SYSTEM / 提示：介词“在” / 你在哪个房间？ / T STATUS / RUNNING / 國洞部
+[621-623] ENGLISH LEARNING SYSTEM / 提示：介词“在” / 你在哪个房间？ / STATUS / RUNNING / 恼洞部
+[624-625] ENGLISH LEARNING SYSTEM / 提示：介词“在” / 你在哪个房间？ / STATUS / RUNNING / 房间 room［ru:m］
+[626-626] 脑洞部长 bilf bi / What room are you in？
+[627-627] 脑洞部* bilfbii / What room are you in？
+[628-628] ENGLISH LEARNING SYSTEM / 提示：介词“在” / 你在哪个房间？ / → STATUS / RUNNING / 脳洞部长 / What room are you in？ / ♥棒理！
+[629-630] ENGLISH LEARNING SYSTEM / 提示：介词“在” / 你在几楼？ / 13F / 2F / STATUS / RUNNING
+[631-633] ENGLISH LEARNING SYSTEM / 提示：介词“在” / 你在几楼？ / 13F / 2F / STATUS / RUNNING / 恼洞部
+[634-634] ENGLISH LEARNING SYSTEM / 提示：介词“在” / 你在几楼？ / 13F / 2F / STATUS / RUNNING / 楼层 floor［fa：］
+[635-635] ENGLISH LEARNING SYSTEM / 提示：介词“在” / 你在几楼？ / 13F / 2F / STATUS / RUNNING / 脳桐部 / 楼层 floor［flっ：1
+[636-639] ENGLISH LEARNING SYSTEM / 提示：介词“在” / 你在几楼？ / 13F / 2F / STATUS /RUNNING / 脳有部 / 楼层 floor［flo:1 / 在某个楼层，要说on某个楼层
+[640-640] ENGLISH LEARNING SYSTEM / 提示：介词“在” / 你在几楼？ / 13F / 2F / STATUS / RUNNING / 脳部长 / 楼层 floor［flo:1 / 在某个楼层，要说on某个楼层 / 我在二楼 / I'm on the second floor.
+[641-642] ENGLISH LEARNING SYSTEM / 提示：介词“在” / 你在几楼？ / 13F / 2F / STATUS /RUNNING / 脳部长 / 楼层 floor［flo:1 / 在某个楼层，要说on某个楼层 / 我在二楼 / I'm on the second floor. / www
+[643-643] 脑洞部长 bil bii
+[644-644] 脑洞部长 bifbii / What floor are you on？
+[645-645] 脑洞部长 bafbai / What floor are you on？
+[646-646] O ENGLISH LEARNING SYSTEM / 提示：介词“在” / 你在几号桌？ / 宜 STATUS T RUNNING / 恼洞部
+[647-650] O） ENGLISH LEARNING SYSTEM / 提示：介词“在” / 你在几号桌？ / P STATUST RUNNING / 恼洞部
+[651-652] ENGLISH LEARNING SYSTEM / 提示：介词“在” / 你在几号桌？ / P STATUS/ RUNNING / 恼洞部
+[653-653] ENGLISH LEARNING SYSTEM / 提示：介词“在” / 你在几号桌？ / P STATUS/ RUNNING / 滷銅部長F / 桌子 tablei'terblj
+[654-655] ENGLISH LEARNING SYSTEM / 提示：介词“在” / 你在几号桌？ / P STATUS/ RUNNING / 滷桐部來 / 桌子 tablei'terblj / 我在5号桌 / I'm at table 5.
+[656-658] ENGLISH LEARNING SYSTEM / 提示：介词“在” / 你在几号桌？ / P STATUS/ RUNNING / 脳桐部 / 桌子 tablei'terblj / 我在5号桌 / I'm at table 5.
+[659-659] 脑洞部长 bafbi / Whattable are you at？
+[660-660] 脑洞部长 baifbi / What table are you at？
+[661-661] ENGLISH LEARNING SYSTEM / 提示：介词“在〞 / 你在几号桌？ / 宜 STATUS/RUNNING / 滷洞部 / what table are you at？
+[662-662] 滷桐部來 / ENGL / 这个雕像在哪个国家？
+[663-663] 脳桐部 / ENGL / 这个雕像在哪个国家？ / STATUS
+[664-664] 脑洞部* bafbi / What country is this statue in？
+[665-665] 脑洞部长 bifbii / What country is this statue in？
+[666-666] ENGL / What country is this statue in？ / STATUS
+[667-667] ENGL / What country is this statue in？
+[668-668] 滷銅部長 / ENGL / 在德国柏林呢 / STATUS
+[669-669] 脳部长 / ENGL / 在德国柏林呢 / STATUS
+[670-670] ENGL / ！提示单词 / 德国 Germany［o33:manl / 柏林 / Berlin tb3:Iin］ / 在德国柏林呢 / → STATUS
+[671-672] ENGL / ！提示单词 / 德国 Germany［'d33:manil / 柏林 Berlin tb3: In］ / 在德国柏林呢 / コ STATUS
+[673-673] ENGL / ！提示单词 / 德国 Germany［'d33:manil / 柏林 Berlin tb3: In］ / 在德国柏林呢 / S STATUS
+[674-674] 脑洞部长 bif bii / It's in Berlin, Germany.
+[675-675] 脑洞部长 bilfbii / It's in Berlin, Germany.
+[676-676] ENGLISH LEARNING SYSTEM / It's in Berlin, Germany. / Vな棒理！ / 宜 STATUS/ RUNNING
+[677-680] 脑酮盛较 / ENGLISH LEARNING SYSTEM / It's in Berlin, Germany. / 宜 STATUS/ RUNNING
+[681-681] 西洞學蛋 / ENGL / Is in Berlin, Germany / STATUS
+[682-682] 脳朝部 / ENG / 哇哦你真前好聪明呀 / STATUS
+[683-683] 脳部長 / ENGI / 哇哦你真前好聪明呀 / STATUS
+[684-684] ENGI / ！提示单词 / adv.真_reallyirialil / 哇哦你真前好聪明呀 / S STATUS
+[685-685] ENGI / ！提示单词 / adv.真reallyirialil / 哇哦你真前好聪明呀 / S STATUS
+[686-686] ENGL / ！提示单词 / adv.真reallyiriall / 哇哦你真前好聪明呀 / コ STATUS
+[687-687] 脑洞部长 bilf bii / Wow！
+[688-688] 脑洞部长 babili / You're really super smart！
+[689-689] 脑洞部长 bifbii / You're really super smart！
+[690-690] O ENGLISH LEARNING SYSTEM / Wow! You're really super smart！ / STATUS / RUNNING
+[691-695] ENGLISH LEARNING SYSTEM / Wow! You're really super smart！ / P STATUS / RUNNING
+[696-709] ENGLISH LEARNING SYSTEM / 提示：可以把 really 放到 are 前面，更突出“你确实是/你还真是”感觉 / 你还真是个好朋友。 / STATUS / RUNNING
+[710-710] 脑洞部长 bifbi / You are a good friend.
+[711-711] 脑洞部长 babali / You are a good friend.
+[712-712] ENGLISH LEARNING SYSTEM / You are a good friend. / V真棒！ / P STATUS / RUNNING
+[713-713] 脳部长 / O ENGLISH LEARNING SYSTEM / 提示：可以把 / really 放到 are 前面，更突出“你确实是/你还真是”感觉 / 你还真是个好朋友。 / STATUS /RUNNING
+[714-714] You really are a good friend. / 脑洞部长 bifbii
+[715-715] You really are a good friend. / 脑洞部长 bilbili
+[716-716] 脳洞部长 / ENGLISH LEARNING SYSTEM / You really are a good friend. / V真棒！ / P STATUS / RUNNING / …ww
+[717-718] ENGLISH LEARNING SYSTEM / You really are a good friend. / P STATUS / RUNNING / .w
+[719-720] ENGLISH LEARNING SYSTEM / You really area good friend. / P STATUS / RUNNING / …ww
+[721-721] 脑洞部* bilbii / You really are a good friend.
+[722-722] 脑洞部长 bifbi / You really are a good friend.
+[723-723] 脑洞部长 bifbii / You really are a good friend.
+[724-725] O） ENGLISH LEARNING SYSTEM / 提示：可以把 really 放到 are前面，更突出“你确实是/你还真是”感觉 / 她还真是很善良。 / 宣 STATUS/ RUNNING
+[726-730] 脳朝部 / O ENGLISH LEARNING SYSTEM / 提示：可以把 / really 放到 are 前面，更突出“你确实是/你还真是”感觉 / 她还真是很善良。 / P STATUS / RUNNING
+[731-734] O ENGLISH LEARNING SYSTEM / 提示：可以把 / really 放到 are 前面，更突出“你确实是/你还真是”感觉 / 她还真是很善良。 / adj.善良时 kind / ［kaind］ / P STATUS / RUNNING
+[735-735] She is kind. / 脑洞部长 bilbili
+[736-736] ENGLISH LEARNING SYSTEM / 真 STATUS / RUNNING / 脑洞部长/ / She is kind. / V真棒！
+[737-737] 滷铜部 / O ENGLISH LEARNING SYSTEM / 提示：可以把 really 放到 are 前面，更突出“你确实是/你还真是”感觉 / 她还真是很善良。 / 宣 STATUS/ RUNNING
+[738-738] 脑洞部* bilf bii / She really is kind.
+[739-739] 脑洞部长 bilbii / She really is kind.
+[740-740] 脑銅部！ / OENGLISH LEARNING SYSTEM / 提示：可以把 really 放到 are前面，更突出“你确实是／你还真是”感觉 / 她还真是很善良。 / She really is kina. / ♥太棒で！ / 宜 STATUS / RUNNING
+[741-746] OENGLISH LEARNING SYSTEM / 提示：可以把 really 放到 are 前面，更突出“你确实是/你还真是”感觉 / 他还真是很高。
+[747-748] OENGLISH LEARNING SYSTEM / 提示：可以把 really 放到 are 前面，更突出“你确实是/你还真是”感觉 / 他还真是很高。 / adj.高时 tall / 1to:1
+[749-749] He really is tall. / 脑洞部长 Lifbii
+[750-750] He really is tall. / 脑洞部长 Lalfbili
+[751-751] 胸洞部 / O ENGLISH LEARNING SYSTEM / 提示：可以把 really 放到 are 前面，更突出“你确实是/你还真是”感觉 / 他还真是很高。 / He really is tall. / www
+[752-754] 脳桐部 / O ENGLISH LEARNING SYSTEM / 提示：可以把 really 放到 are 前面，更突出“你确实是/你还真是”感觉 / 他们还真是室友。 / STATUS / RUNNING / ww
+[755-755] O ENGLISH LEARNING SYSTEM / 提示：可以把 really 放到 are 前面，更突出“你确实是/你还真是”感觉 / 他们还真是室友。 / STATUS / RUNNING / ww
+[756-760] 脳朝部 / ENGLISH LEARNING SYSTEM / 提示：可以把 / really 放到 are 前面，更突出“你确实是/你还真是”感觉 / 他们还真是室友。 / STATUS / RUNNING
+[761-762] They really are roommates. / 脑洞部长 bilbii
+[763-763] 胸洞部！ / ◎ ENGLISH LEARNING SYSTEM / 提示：可以把 / really 放到 are 前面，更突出“你确实是/你还真是”时感觉 / 他们还真是室友。 / They really are roommates. / V棒正！ / STATUS /RUNNING
+[764-764] 脑洞部长 bilf bii / Wow！
+[765-765] 脑洞部长 bafbii / You really are super smart！
+[766-766] You really are super smart！ / 脑洞部长 bilbii
+[767-767] ENGL / STATUS / Wow！
+[768-768] ENGI / You really are super smart： / STATUS
+[769-769] ENGI / 很好
+[770-770] ENGL / 现在请再看一遍英文短片 / 脳洞部长
+[771-771] ENGI / 现在请再看一遍英文短片 / 脑硐部巛
+[774-774] 恼洞部
+[776-776] STATUS
+[779-779] 可 STATUS
+[780-780] LNC
+[781-781] ENGI
+[782-784] ENGL
+[785-785] ENG
+[786-787] TNC
+[788-788] ENC
+[789-789] 口 STATUS / 脳部
+[790-790] STATUS
+[791-791] 脳部蛋
+[792-793] ENG
+[795-795] 脳部蛋
+[796-796] 口STATUS
+[797-798] 口 STATUS
+[802-805] ENGL / 现在请屏幕前你完整地逐句说出英文台词
+[806-807] ENGL / 恼洞部长 / 或在弹幕发出你答案 / ww
+[808-808] 脑銅部長 / ENGI / 听说你特别聪明，什么都知道
+[809-809] 脳銅部长 / ENGL / 听说你特别聪明，什么都知道
+[810-810] ENGI / STATUS / 脑桐部快， / 听说你特别聪明，什么都知道
+[811-811] ENGL / STATUS / 脑銅部长 / 听说你特别聪明，什么都知道
+[812-812] ENGI / STATUS / 脳有部長 / 听说你特别聪明，什么都知道
+[813-813] ENGL / STATUS / I heard you're super smart and know everything，
+[814-814] ENGL / STATUS / I heard you're Super smart and know everything，
+[815-815] 脑洞部玉 / ENGL / T heard youte super smart and know everything. / STATUS
+[816-816] 脑關部 / ENGL / 对 / STATUS
+[817-817] 脳部长 / ENGL / 对 / STATUS
+[818-818] ENGL / STATUS / 脳部长 / 2 / 对
+[819-819] 脳部 / ENGL / Yep. / STATUS
+[821-821] 脳部長 / ENGL / 这是谁 / STATUS
+[822-822] ENGI / STATUS / 这是谁-
+[823-823] ENGL / 1021 / 这是谁一 / STATUS
+[824-824] ENGL / STATUS / 这是谁
+[826-826] ENGL / STATUS / Who's this guy？
+[827-827] 脳部長 / ENGL / 他是哥自尼 / STATUS
+[828-828] ENGI / STATUS / 他是哥自尼 / www
+[829-829] ENGL / STATUS / 恼洞部长 / 8 / 他是哥自尼
+[830-830] ENGL / STATUS / 脳部長 / 2 / 他是哥白尼
+[831-831] 西洞學 / ENGI / 他是哥自尼 / STATUS
+[832-832] ， ENGL / It's Copernicus. / STATUS
+[833-833] 脑洞學 / ENGL / It's Copernicus. / STATUS
+[834-834] 脳部长 / ENGL / 哦我以为是牛顿呢 / STATUS
+[835-835] 脑銅部長 / ENGI / 哦我以为是牛顿呢 / STATUS
+[836-836] ENG / STATUS / 悩洞部 / 3 / 哦我以为是牛顿呢
+[837-837] 悩洞部 / ENG / 哦我以为是牛顿呢 / STATUS
+[838-838] 脳洞部 / ENGL / 哦我以为是牛顿呢 / STATUS
+[839-839] ENGL / Oh, I thought it was Newton. / STATUS
+[840-840] ENGI / Oh, Ithought it Was Newton. / STATUS
+[841-841] ENGL
+[842-842] 脳洞部长 / ENGI / 这个雕像在哪里 / STATUS
+[843-843] ENGI / STATUS / 脑相與快 / 3 / 这个雕像在哪里
+[844-844] → STATUS / 这个雕像在哪里
+[845-845] 脳有洞部 / ， ENGL / 这个雕像在哪里 / STATUS
+[846-846] ENGL / Where is this statue？ / STATUS
+[847-847] 脑銅部長 / ENGL / 在波兰托伦
+[848-848] 脳部長 / ENGL / 在波兰托伦 / STATUS
+[849-849] 脑銅部長 / ENGL / 在波兰托伦 / STATUS
+[850-850] ENGI / STATUS / 2 / 在波兰托伦
+[851-851] 脳部长 / ENGL / 在波兰托伦 / STATUS
+[852-852] 脑洞學 / ， ENGL / It's in Torun, Poland， / STATUS
+[854-854] ENG / STATUS / 他们是谁一
+[855-855] 脑銅部長 / ENG / STATUS / 他们是谁一
+[856-856] ENG / STATUS / 他们是谁一
+[857-857] ENGL / STATUS / 他们是谁一
+[858-858] 脑關长 / ENGL / 他们是谁一 / STATUS
+[859-859] ENG
+[860-860] 脳部长 / ENGL / Who are they？ / STATUS
+[862-862] 脑銅部長 / ENGL / 他们是马克思和恩格斯 / STATUS
+[863-863] ENGL / STATUS / 脑桐部 / 3 / 他们是马克思和恩格斯
+[864-864] ENG / 2 / 他们是马克思和恩格斯 / STATUS
+[865-865] 脑銅部长 / ENGL / 他们是马克思和恩格斯 / STATUS
+[866-866] 脳洞啓 / ENGI / Theyre Marx and Engeks. / STATUS / ww
+[867-867] 脳洞部玉 / ENGL / Theyre Marx and Engeks. / STATUS / ww
+[868-868] ENC
+[869-869] 脳部 / ENGL / 他们关系很好吗 / STATUS
+[870-870] ENGL / STATUS / 脑關部长 / 3 / 他们关系很好吗 / TI1114
+[871-871] ENGL / → STATUS / 脳部长 / 2 / 他们关系很好吗
+[872-872] 脳部长 / ENGL / 他们关系很好吗 / STATUS
+[873-873] ENGL / Are they close？
+[874-874] 脳桐部张 / ENGL / 是的他们是很好詢朋友 / STATUS
+[875-875] ENGL / 是的他们是很好朋友 / STATUS
+[876-876] 这涧部 / ENGI / 是的他们是很好朋友 / STATUS
+[877-877] 脳部长 / ENG / 是的他们是很好眗朋友 / STATUS
+[878-878] ENG / STATUS / 脳部长 / 2 / 是的他们是很好詢朋友
+[879-879] ENGL / Yeah.They Were really good ffiends. / STATUS
+[880-880] 脑部长 / ENGI / Yeah.They Were really good friends. / STATUS
+[881-881] ENGL / Yeah.They Were really good friends. / STATUS
+[882-882] 脳部长 / ENGL / 这个雕像在哪个国家？
+[883-883] 脳部长 / ENG / 这个雕像在哪个国家？ / STATUS
+[884-884] 脑桐部快 / ENG / 这个雕像在哪个国家？ / STATUS
+[885-885] ENGI / 这个雕像在哪个国家？ / STATUS
+[886-886] 脳部长 / ENG / 这个雕像在哪个国家？ / STATUS
+[887-887] ENGL / What country is this statue in？ / STATUS
+[888-888] 脳部长 / ENGL / What country is this statue in？ / STATUS
+[889-889] 脳部长 / ENGL / 在德国柏林呢 / STATUS
+[890-890] ENG / STATUS / 脑銅部長 / 8 / 在德国柏林呢
+[891-891] ENG / STATUS / 脳部长 / 2 / 在德国柏林呢
+[892-892] 脑銅部長 / ， ENGI / 在德国柏林呢 / STATUS
+[893-893] 脳洞部玉 / ENGL / It's in Berlin, Germany， / STATUS
+[894-894] 脑部长 / ENGL / It's in Berlin, Germany / STATUS
+[895-895] 滷桐部來 / ENGL / 哇哦你真的好聪明呀 / STATUS
+[896-896] 脳朝部 / ENGL / 哇哦你真前好聪明呀 / STATUS
+[897-897] ENGI / STATUS / 哇哦你真前好聪明呀 / www
+[898-898] ENG / STATUS / 脳朝部！ / 2 / 哇哦你真前好聪明呀
+[899-899] 滷桐部來 / ENGI / 哇哦你真前好聪明呀 / STATUS
+[900-900] ENGL / You really are super Smart： / STATUS
+[901-901] ENGL / You really are super smart： / STATUS
+[902-905] ENGLISH LEARNING SYSTEM / 恭喜你通过第2关 / STATUS / COMPLETE
+[906-915] ENGLISH LEARNING SYSTEM / 本关英文 / 大家可以自己去和Al说一下这些话，如果你语音转文字转出来是 / 对，你说就是标准 / 奥利： / I heard you're super smart and know everything. / 丹尼： / Yep・ / Who's this guy？ / 丹尼 / It's Copernicus. / 奥利 / Oh, I thought it was Newton. / Where is this statue？ / 尼 / It's in Toruh, Poland. / Who are they？ / They're Marx and Engels. / 利 / Are they close？ / Yeah, they were really good friends. / What country is this statue in？ / It's in Berlin, Germany・ / Wow! You really are super smart！ / STATUS / COMPLETE / 演职员表 / 脚本／拍摄／出镜／剪辑／后期 脑洞部长 / 英文小短片/片头转场 Al（seedance2.5） / 片尾曲 AI（seedmusic 1.0 preview）

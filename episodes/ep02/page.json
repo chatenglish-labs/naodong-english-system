@@ -1,0 +1,237 @@
+{
+  "episode": 2,
+  "slug": "ep02",
+  "title": "听说你什么都知道",
+  "summary": "奥利听说丹尼特别聪明，指着电视上的雕像连问他是谁、在哪儿，又打听马克思和恩格斯关系好不好；听完对答如流，从「听说你聪明」变成「你还真聪明」。",
+  "published_at": "2026-09-09",
+  "duration": "15:16",
+  "bvid": "BV1hSYt6EEWs",
+  "source_url": "https://www.bilibili.com/video/BV1hSYt6EEWs?p=1",
+  "status_note": "14 轮主线台词与替换例句原帧已核；实际读音与部分专名音标待复核",
+  "speakers": {
+    "ollie": { "name": "奥利", "tone": "accent" },
+    "danny": { "name": "丹尼", "tone": "express" }
+  },
+  "dialogue": [
+    { "speaker": "ollie", "en": "{{I heard|#pat-1}} you're super smart and {{know everything|#pat-2}}.", "zh": "听说你特别聪明，什么都知道。" },
+    { "speaker": "danny", "en": "Yep.", "zh": "对。" },
+    { "speaker": "ollie", "en": "{{Who's this guy?|#tips-box}}", "zh": "这是谁？" },
+    { "speaker": "danny", "en": "It's Copernicus.", "zh": "他是哥白尼。" },
+    { "speaker": "ollie", "en": "Oh, {{I thought it was Newton.|#pat-3}}", "zh": "哦，我以为是牛顿呢。" },
+    { "speaker": "ollie", "en": "Where is this statue?", "zh": "这个雕像在哪里？" },
+    { "speaker": "danny", "en": "It's in {{Toruń, Poland|#tips-box}}.", "zh": "在波兰托伦。" },
+    { "speaker": "ollie", "en": "Who are they?", "zh": "他们是谁？" },
+    { "speaker": "danny", "en": "They're Marx and Engels.", "zh": "他们是马克思和恩格斯。" },
+    { "speaker": "ollie", "en": "{{Are they close?|#cmp-tense}}", "zh": "他们关系很好吗？" },
+    { "speaker": "danny", "en": "Yeah, {{they were really good friends.|#cmp-tense}}", "zh": "是的，他们是很好的朋友。" },
+    { "speaker": "ollie", "en": "{{What country is this statue in?|#pat-4}}", "zh": "这个雕像在哪个国家？" },
+    { "speaker": "danny", "en": "It's in Berlin, Germany.", "zh": "在德国柏林呢。" },
+    { "speaker": "ollie", "en": "Wow! {{You really are super smart!|#pat-5}}", "zh": "哇哦，你真的好聪明呀！" }
+  ],
+  "patterns": [
+    {
+      "id": "pat-1",
+      "tab": "I heard",
+      "formula": [
+        { "kind": "pill", "text": "I heard" },
+        { "kind": "slot", "text": "听来的消息（保持现在时）" }
+      ],
+      "note": "听说发生在过去，但事实可能现在依然成立",
+      "rows": [
+        { "zh": "听说你是老师。", "en": "**I heard** [you are a teacher]." },
+        { "zh": "听说 Tom 有一只狗。", "en": "**I heard** [Tom has a dog]." },
+        { "zh": "听说你们是室友。", "en": "**I heard** [you're roommates]." },
+        { "zh": "听说你特别聪明，什么都知道。", "en": "**I heard** [you're super smart] **and** [know everything]." }
+      ]
+    },
+    {
+      "id": "pat-2",
+      "tab": "everything",
+      "formula": [
+        { "kind": "slot", "text": "主语" },
+        { "kind": "slot", "text": "动词" },
+        { "kind": "pill", "text": "everything" }
+      ],
+      "note": "用 everything 表达「什么都……」",
+      "rows": [
+        { "zh": "你什么都想要。", "en": "You [want] **everything**." },
+        { "zh": "他什么都吃。", "en": "He [eats] **everything**." },
+        { "zh": "她什么都喜欢。", "en": "She [likes] **everything**." },
+        { "zh": "电视上的什么他都相信。", "en": "He [believes] **everything** [on TV]." },
+        { "zh": "你什么东西都往包里放。", "en": "You [put] **everything** [in your bag]." }
+      ]
+    },
+    {
+      "id": "pat-3",
+      "tab": "I thought",
+      "formula": [
+        { "kind": "pill", "text": "I thought" },
+        { "kind": "slot", "text": "先前的想法（was / were）" }
+      ],
+      "note": "刚得知真相、推翻自己之前的猜测",
+      "rows": [
+        { "zh": "我以为你是老师呢。", "en": "**I thought** you [were a teacher]." },
+        { "zh": "我以为你在家呢。", "en": "**I thought** you [were at home]." },
+        { "zh": "我以为是你的呢。", "en": "**I thought** it [was yours]." },
+        { "zh": "我以为他是医生呢。", "en": "**I thought** he [was a doctor]." },
+        { "zh": "哦，我以为是牛顿呢。", "en": "Oh, **I thought** it [was Newton]." }
+      ]
+    },
+    {
+      "id": "pat-4",
+      "tab": "What ... in/on/at",
+      "formula": [
+        { "kind": "pill", "text": "What" },
+        { "kind": "slot", "text": "地点名词" },
+        { "kind": "pill", "text": "is / are ... in / on / at?" }
+      ],
+      "note": "问具体所在地点，介词放在句末",
+      "rows": [
+        { "zh": "她在哪个城市？", "en": "**What** [city] is she **in**?" },
+        { "zh": "你在哪个房间？", "en": "**What** [room] are you **in**?" },
+        { "zh": "你在几楼？", "en": "**What** [floor] are you **on**?", "alt": "I'm on the second floor." },
+        { "zh": "你在几号桌？", "en": "**What** [table] are you **at**?", "alt": "I'm at table 5." },
+        { "zh": "这个雕像在哪个国家？", "en": "**What** [country] is this statue **in**?" }
+      ]
+    },
+    {
+      "id": "pat-5",
+      "tab": "really + be",
+      "formula": [
+        { "kind": "slot", "text": "主语" },
+        { "kind": "pill", "text": "really" },
+        { "kind": "pill", "text": "is / are" },
+        { "kind": "slot", "text": "评价" }
+      ],
+      "note": "把 really 放到 be 动词前面，突出「还真是……」",
+      "rows": [
+        { "zh": "你还真是个好朋友。", "en": "You **really are** [a good friend]." },
+        { "zh": "她还真是很善良。", "en": "She **really is** [kind]." },
+        { "zh": "他还真是很高。", "en": "He **really is** [tall]." },
+        { "zh": "他们还真是室友。", "en": "They **really are** [roommates]." },
+        { "zh": "哇哦，你真的好聪明呀！", "en": "Wow! You **really are** [super smart]!" }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "cmp-thought",
+      "left": {
+        "label": "I heard you are ...",
+        "def": "只是听说的，现在可能依然如此",
+        "examples": [
+          { "en": "**I heard** you **are** a teacher.", "zh": "听说你是老师。" },
+          { "en": "**I heard** Tom **has** a dog.", "zh": "听说 Tom 养了只狗。" }
+        ]
+      },
+      "right": {
+        "label": "I thought you were ...",
+        "def": "刚发现自己先前猜错了，用过去式",
+        "examples": [
+          { "en": "Oh, **I thought** you **were** a teacher.", "zh": "哦，我还以为你是老师呢。" },
+          { "en": "Wait, **I thought** you **were** at home!", "zh": "等等，我以为你在家呢！" }
+        ]
+      }
+    },
+    {
+      "id": "cmp-tense",
+      "left": {
+        "label": "Are they close?",
+        "def": "提问者还不了解历史背景，自然用现在时",
+        "examples": [
+          { "en": "**Are** they **close**?", "zh": "他们关系很好吗？" },
+          { "en": "You two look alike—**are** you sisters?", "zh": "你俩长得好像，是姐妹吗？" }
+        ]
+      },
+      "right": {
+        "label": "They were good friends.",
+        "def": "回答者知道两人已故，用过去式交代历史关系",
+        "examples": [
+          { "en": "Yeah, they **were** really good friends.", "zh": "是的，他们以前是很好的朋友。" },
+          { "en": "They **were** classmates back in college.", "zh": "他们大学时是同班同学。" }
+        ]
+      }
+    },
+    {
+      "id": "cmp-what-which",
+      "left": {
+        "label": "What country ...?",
+        "def": "没有限定选项范围时更自然",
+        "examples": [
+          { "en": "**What country** is this statue in?", "zh": "这个雕像在哪个国家？" },
+          { "en": "**What city** is she in right now?", "zh": "她现在在哪个城市？" }
+        ]
+      },
+      "right": {
+        "label": "Which country ...?",
+        "def": "有明确候选范围（比如二选一）时更好",
+        "examples": [
+          { "en": "**Which country** do you want to visit, Poland or Germany?", "zh": "波兰和德国，你想去哪个国家？" },
+          { "en": "**Which room** is ours, 301 or 302?", "zh": "301 和 302 哪个是我们的房间？" }
+        ]
+      }
+    },
+    {
+      "id": "cmp-prep",
+      "left": {
+        "label": "in（城市/国家/房间）",
+        "def": "在封闭或较大的区域空间内部",
+        "examples": [
+          { "en": "What room are you **in**?", "zh": "你在哪个房间？" },
+          { "en": "It's **in** Berlin, Germany.", "zh": "它在德国柏林。" }
+        ]
+      },
+      "right": {
+        "label": "on（楼层）/ at（桌号）",
+        "def": "楼层平面用 on，具体点位/桌号用 at",
+        "examples": [
+          { "en": "What floor are you **on**? I'm **on** the second floor.", "zh": "你在几楼？我在二楼。" },
+          { "en": "What table are you **at**? I'm **at** table 5.", "zh": "你在几号桌？我在 5 号桌。" }
+        ]
+      }
+    }
+  ],
+  "tips": [
+    {
+      "key": "城市在前，国家在后",
+      "desc": "英文地点习惯从小到大排列，与中文相反。",
+      "example": "It's in Toruń, Poland. / It's in Berlin, Germany."
+    },
+    {
+      "key": "Who's this guy? / It's ...",
+      "desc": "辨认画面、照片或雕像里的人，问可以用 Who's this guy?，答可以用 It's ... 或 He's ...。",
+      "example": "— Who's this guy? — It's Copernicus."
+    },
+    {
+      "key": "Yep. / Yeah",
+      "desc": "比 Yes 更口语轻快的肯定回应。",
+      "example": "— I heard you know everything. — Yep."
+    }
+  ],
+  "vocab": [
+    {
+      "group": "人物、雕像与地点",
+      "items": [
+        { "en": "statue", "zh": "雕像" },
+        { "en": "Copernicus / Newton", "zh": "哥白尼 / 牛顿" },
+        { "en": "Marx and Engels", "zh": "马克思和恩格斯" },
+        { "en": "Toruń, Poland", "zh": "波兰托伦" },
+        { "en": "Berlin, Germany", "zh": "德国柏林" },
+        { "en": "country / city", "zh": "国家 / 城市" },
+        { "en": "room / floor / table", "zh": "房间 / 楼层 / 桌子" }
+      ]
+    },
+    {
+      "group": "高频动词与形容词",
+      "items": [
+        { "en": "hear / heard", "zh": "听说（原形 / 过去式）" },
+        { "en": "think / thought", "zh": "以为，认为（原形 / 过去式）" },
+        { "en": "everything", "zh": "所有东西，一切" },
+        { "en": "believe", "zh": "相信" },
+        { "en": "super smart", "zh": "特别聪明" },
+        { "en": "close", "zh": "（关系）亲近的" },
+        { "en": "kind / tall", "zh": "善良的 / 高的" }
+      ]
+    }
+  ]
+}

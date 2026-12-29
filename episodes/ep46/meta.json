@@ -1,0 +1,24 @@
+{
+  "bvid": "BV1w12wzVEDp",
+  "cid": 44866864439,
+  "title": "《穿越进英语强制学习系统里》第46集-哪个是油门哪个是刹车？",
+  "duration": 1357,
+  "part": "《穿越进英语强制学习系统里》第46集-哪个是油门哪个是刹车？",
+  "published_at": "2026-12-28T16:07:07.000Z",
+  "source_url": "https://www.bilibili.com/video/BV1w12wzVEDp?p=1",
+  "fetched_at": "2026-12-29T08:59:34.118Z",
+  "page": 1,
+  "audio": {
+    "id": 30280,
+    "bandwidth": 174616,
+    "codecs": "mp4a.40.2",
+    "path": "audio.m4a"
+  },
+  "video": {
+    "id": 32,
+    "codecid": 7,
+    "width": 852,
+    "height": 480,
+    "path": "video.mp4"
+  }
+}

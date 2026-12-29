@@ -1,0 +1,24 @@
+{
+  "bvid": "BV1hSYt6EEWs",
+  "cid": 41732276310,
+  "title": "《穿越进英语强制学习系统里》第2集",
+  "duration": 916,
+  "part": "《穿越进英语强制学习系统里》第2集",
+  "published_at": "2026-09-09T13:18:09.000Z",
+  "source_url": "https://www.bilibili.com/video/BV1hSYt6EEWs?p=1",
+  "fetched_at": "2026-12-27T09:36:55.774Z",
+  "page": 1,
+  "audio": {
+    "id": 30280,
+    "bandwidth": 175783,
+    "codecs": "mp4a.40.2",
+    "path": "audio.m4a"
+  },
+  "video": {
+    "id": 32,
+    "codecid": 7,
+    "width": 852,
+    "height": 480,
+    "path": "video.mp4"
+  }
+}

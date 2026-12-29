@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>穿越进英语强制学习系统 · 脑洞部长英语语料笔记</title>
+  <style>
+    :root {
+      --bg: #fafafa;
+      --surface: #ffffff;
+      --surface-subtle: #f7f7f8;
+      --surface-2: #f0f0f2;
+      --line: #e6e6e9;
+      --line-subtle: rgba(17, 19, 24, 0.07);
+      --line-strong: #d4d4d8;
+
+      --ink: #111113;
+      --ink-body: #3f3f46;
+      --ink-2: #66666e;
+      --ink-3: #8b8b95;
+
+      --accent: #2f6bff;
+      --accent-soft: #eef3ff;
+      --accent-text: #2459e6;
+
+      --express: #0d9488;
+      --express-soft: #e6f7f5;
+      --express-text: #0f766e;
+
+      --mark: #fff1b8;
+
+      --font-sans: 'Geist Variable', -apple-system, BlinkMacSystemFont, 'Segoe UI',
+        'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif;
+      --font-mono: 'Geist Mono Variable', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+      --r-sm: 6px;
+      --r-md: 8px;
+      --r-lg: 12px;
+      --r-full: 999px;
+      --ease: cubic-bezier(0.2, 0, 0, 1);
+    }
+
+    * { box-sizing: border-box; }
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+    }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      font-size: 14px;
+    }
+    a { color: inherit; text-decoration: none; }
+
+    /* ---- 顶栏 ---- */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(250, 250, 250, 0.88);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--line-subtle);
+    }
+    .topbar-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+    }
+    .brand-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      flex: none;
+    }
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: var(--r-md);
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--ink-body);
+      font-size: 12.5px;
+      font-weight: 500;
+      transition: border-color 140ms var(--ease), color 140ms var(--ease), background 140ms var(--ease);
+    }
+    .btn-ghost:hover {
+      border-color: var(--line-strong);
+      color: var(--ink);
+      background: var(--surface-subtle);
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border-radius: var(--r-md);
+      border: 1px solid var(--accent);
+      background: var(--accent);
+      color: #ffffff;
+      font-size: 12.5px;
+      font-weight: 500;
+      transition: background 140ms var(--ease), border-color 140ms var(--ease);
+    }
+    .btn-primary:hover {
+      background: var(--accent-text);
+      border-color: var(--accent-text);
+    }
+
+    /* ---- 主体 ---- */
+    .wrap {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 52px 24px 84px;
+      display: flex;
+      flex-direction: column;
+      gap: 52px;
+    }
+
+    /* ---- Hero ---- */
+    .hero {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      width: fit-content;
+      padding: 4px 10px;
+      border-radius: var(--r-full);
+      background: var(--accent-soft);
+      color: var(--accent-text);
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+    .hero h1 {
+      margin: 0;
+      font-size: 36px;
+      line-height: 1.2;
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      color: var(--ink);
+    }
+    .hero-lead {
+      margin: 0;
+      font-size: 15.5px;
+      line-height: 1.75;
+      color: var(--ink-body);
+      max-width: 680px;
+    }
+    .hero-lead mark {
+      background: var(--mark);
+      color: var(--ink);
+      padding: 1px 5px;
+      border-radius: 4px;
+    }
+
+    /* 指标条 */
+    .stats-bar {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--r-lg);
+      overflow: hidden;
+      margin-top: 6px;
+    }
+    .stat-cell {
+      padding: 16px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      border-right: 1px solid var(--line-subtle);
+    }
+    .stat-cell:last-child { border-right: 0; }
+    .stat-num {
+      font-family: var(--font-mono);
+      font-size: 22px;
+      font-weight: 600;
+      color: var(--ink);
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+    .stat-label {
+      font-size: 12px;
+      color: var(--ink-2);
+    }
+
+    /* ---- 致敬脑洞部长区 ---- */
+    .section {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      scroll-margin-top: 72px;
+    }
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .section-title-group {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .section-kicker {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ink-3);
+    }
+    .section h2 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+    }
+
+    .tribute-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .tribute-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--r-lg);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .tribute-num {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--accent-text);
+    }
+    .tribute-card h3 {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+    }
+    .tribute-card p {
+      margin: 0;
+      font-size: 13px;
+      line-height: 1.65;
+      color: var(--ink-2);
+    }
+    .tribute-quote {
+      margin-top: auto;
+      padding-top: 10px;
+      border-top: 1px solid var(--line-subtle);
+      font-size: 12px;
+      color: var(--ink-3);
+      font-family: var(--font-mono);
+    }
+
+    /* ---- 剧集筛选与搜索 ---- */
+    .toolbar {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .search-input {
+      width: 220px;
+      padding: 6px 11px;
+      border-radius: var(--r-md);
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 12.5px;
+      outline: none;
+      transition: border-color 140ms var(--ease);
+    }
+    .search-input::placeholder { color: var(--ink-3); }
+    .search-input:focus { border-color: var(--accent); }
+
+    .segmented {
+      display: inline-flex;
+      padding: 3px;
+      border-radius: var(--r-md);
+      background: var(--surface-2);
+      border: 1px solid var(--line-subtle);
+      gap: 2px;
+    }
+    .segmented button {
+      border: 0;
+      background: transparent;
+      color: var(--ink-2);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 500;
+      padding: 4px 10px;
+      border-radius: var(--r-sm);
+      cursor: pointer;
+      transition: background 140ms var(--ease), color 140ms var(--ease);
+    }
+    .segmented button:hover { color: var(--ink); }
+    .segmented button.is-active {
+      background: var(--surface);
+      color: var(--ink);
+      box-shadow: 0 1px 2px rgba(17, 17, 19, 0.05);
+    }
+
+    /* ---- 剧集卡片列表 ---- */
+    .list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .ep-card {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding: 20px 22px;
+      border-radius: var(--r-lg);
+      border: 1px solid var(--line);
+      background: var(--surface);
+      transition: border-color 140ms var(--ease), background 140ms var(--ease);
+    }
+    .ep-card:hover {
+      border-color: var(--line-strong);
+      background: var(--surface-subtle);
+    }
+    .ep-card.is-hidden { display: none; }
+    .ep-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .ep-meta {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-3);
+    }
+    .ep-badge {
+      padding: 2px 8px;
+      border-radius: var(--r-full);
+      background: var(--accent-soft);
+      color: var(--accent-text);
+      font-weight: 600;
+      font-size: 11.5px;
+    }
+    .ep-stats {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--ink-3);
+    }
+    .ep-title-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .ep-title {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+    }
+    .ep-arrow {
+      font-size: 14px;
+      color: var(--ink-3);
+      transition: transform 140ms var(--ease), color 140ms var(--ease);
+    }
+    .ep-card:hover .ep-arrow {
+      transform: translateX(3px);
+      color: var(--accent);
+    }
+    .ep-summary {
+      margin: 0;
+      font-size: 13.5px;
+      line-height: 1.65;
+      color: var(--ink-2);
+    }
+    .ep-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding-top: 4px;
+    }
+    .ep-tag {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 8px;
+      border-radius: var(--r-sm);
+      background: var(--surface-2);
+      color: var(--ink-body);
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+    }
+    .empty-tip {
+      display: none;
+      padding: 32px;
+      text-align: center;
+      color: var(--ink-3);
+      font-size: 13px;
+      border: 1px dashed var(--line);
+      border-radius: var(--r-lg);
+    }
+
+    /* ---- 页脚 ---- */
+    .footer {
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 12.5px;
+      color: var(--ink-3);
+    }
+    .footer strong { color: var(--ink-2); font-weight: 500; }
+
+    @media (max-width: 780px) {
+      .wrap { padding: 32px 16px 64px; gap: 36px; }
+      .hero h1 { font-size: 26px; }
+      .stats-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .stat-cell:nth-child(1), .stat-cell:nth-child(2) { border-bottom: 1px solid var(--line-subtle); }
+      .stat-cell:nth-child(2) { border-right: 0; }
+      .tribute-grid { grid-template-columns: 1fr; }
+      .search-input { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>脑洞部长 · 英语语料笔记</span>
+      </div>
+      <div class="topbar-actions">
+        <a class="btn-ghost" href="#episodes">全部剧集</a>
+        <a class="btn-primary" href="./{{LATEST_SLUG}}.html">看最新一集 →</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <!-- Hero -->
+    <section class="hero">
+      <span class="hero-kicker">100 关英语通关笔记 · 致敬 B 站 UP 主脑洞部长</span>
+      <h1>穿越进英语强制学习系统</h1>
+      <p class="hero-lead">
+        很少有英语系列能让人像追番一样一口气刷完——<mark>脑洞部长</mark>用「被困在强制学习系统、通关 100 关才能回到现实世界」的巧思，把枯燥的零基础口语拍成了笑点不断、节奏紧凑的日常轻喜剧。这里把每集最精华的<strong>主线台词</strong>、<strong>可迁移句型</strong>与<strong>易混表达辨析</strong>整理成安静好查的卡片，方便看完原片后随时复盘开口。
+      </p>
+
+      <div class="stats-bar" aria-label="语料统计">
+        <div class="stat-cell">
+          <span class="stat-num">{{COUNT}}</span>
+          <span class="stat-label">已整理剧集</span>
+        </div>
+        <div class="stat-cell">
+          <span class="stat-num">{{TOTAL_DIALOGUE}}</span>
+          <span class="stat-label">主线对话台词</span>
+        </div>
+        <div class="stat-cell">
+          <span class="stat-num">{{TOTAL_PATTERNS}}</span>
+          <span class="stat-label">可迁移替换句型</span>
+        </div>
+        <div class="stat-cell">
+          <span class="stat-num">{{TOTAL_COMPARISONS}}</span>
+          <span class="stat-label">易混表达 A/B 辨析</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 夸一夸脑洞部长 -->
+    <section class="section">
+      <div class="section-head">
+        <div class="section-title-group">
+          <span class="section-kicker">Why It Works</span>
+          <h2>为什么脑洞部长这套系列让人越看越上头</h2>
+        </div>
+      </div>
+
+      <div class="tribute-grid">
+        <article class="tribute-card">
+          <span class="tribute-num">01 / 脑洞设定</span>
+          <h3>把背句子拍成通关连续剧</h3>
+          <p>
+            奥利、丹尼、欧文、尼克轮番出场，从初次见面加微信、看电视聊雕像，到路边搭车摸方向盘——每一集都有完整小故事，句子全长在真实生活场景里，看完画面就记得住台词。
+          </p>
+          <div class="tribute-quote">看短片 → 拆句 → 试答 → 倒计时通关</div>
+        </article>
+
+        <article class="tribute-card">
+          <span class="tribute-num">02 / 精准懂你</span>
+          <h3>替学习者问出最真实的困惑</h3>
+          <p>
+            她演的不是完美老师，而是会卡壳、会反问的真实学习者——「head 不是头吗？」「坐座位为啥用 in 不用 on？」「park 和 pull over 差在哪？」，句句踩中中式英语最容易迷糊的地方。
+          </p>
+          <div class="tribute-quote">先踩坑，再一语点破，听完就忘不了</div>
+        </article>
+
+        <article class="tribute-card">
+          <span class="tribute-num">03 / 地道克制</span>
+          <h3>教的全是真能脱口而出的活英语</h3>
+          <p>
+            不堆砌生僻语法术语，专挑母语者每天挂在嘴边的短小表达：<code>Hop in!</code>、<code>Not really.</code>、<code>Go ahead!</code>、<code>Never mind then.</code>，轻快、自然、一点都不端着。
+          </p>
+          <div class="tribute-quote">英语不是一个词一个词往外蹦</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 剧集目录 -->
+    <section id="episodes" class="section">
+      <div class="section-head">
+        <div class="section-title-group">
+          <span class="section-kicker">Episodes</span>
+          <h2>已整理剧集</h2>
+        </div>
+
+        <div class="toolbar">
+          <input
+            type="search"
+            id="searchInput"
+            class="search-input"
+            placeholder="搜集数、标题或句型（如 pull over）"
+            aria-label="搜索剧集"
+          />
+          <div class="segmented" role="group" aria-label="排序方式">
+            <button type="button" class="is-active" data-sort="desc">最新优先</button>
+            <button type="button" data-sort="asc">按集数正序</button>
+          </div>
+        </div>
+      </div>
+
+      <main class="list" id="episodeList">
+        {{EPISODE_CARDS_HTML}}
+      </main>
+      <div class="empty-tip" id="emptyTip">没有找到匹配的剧集，换个关键词试试。</div>
+    </section>
+
+    <footer class="footer">
+      <div>
+        向原作者 <strong>B 站 UP 主「脑洞部长」</strong> 致敬——强烈推荐先去 B 站看原片、一键三连，再来这里复盘开口。
+      </div>
+      <div>个人学习整理 · 非官方站点</div>
+    </footer>
+  </div>
+
+  <script>
+    const list = document.getElementById('episodeList');
+    const emptyTip = document.getElementById('emptyTip');
+    const searchInput = document.getElementById('searchInput');
+    const cards = [...list.querySelectorAll('.ep-card')];
+
+    function applyFilter() {
+      const q = searchInput.value.trim().toLowerCase();
+      let visible = 0;
+      for (const card of cards) {
+        const match = !q || card.dataset.search.includes(q);
+        card.classList.toggle('is-hidden', !match);
+        if (match) visible++;
+      }
+      emptyTip.style.display = visible === 0 ? 'block' : 'none';
+    }
+
+    searchInput.addEventListener('input', applyFilter);
+
+    document.querySelectorAll('[data-sort]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('[data-sort]').forEach((b) => b.classList.remove('is-active'));
+        btn.classList.add('is-active');
+        const dir = btn.dataset.sort === 'asc' ? 1 : -1;
+        cards
+          .sort((a, b) => (Number(a.dataset.ep) - Number(b.dataset.ep)) * dir)
+          .forEach((card) => list.appendChild(card));
+      });
+    });
+  </script>
+</body>
+</html>
