@@ -51,7 +51,10 @@
     }
     body {
       margin: 0;
-      background: var(--bg);
+      background:
+        radial-gradient(ellipse 70% 340px at 15% -60px, rgba(47, 107, 255, 0.07), transparent 70%),
+        radial-gradient(ellipse 55% 320px at 90% -40px, rgba(13, 148, 136, 0.06), transparent 70%),
+        var(--bg);
       color: var(--ink);
       line-height: 1.6;
       font-size: 14px;
@@ -173,11 +176,52 @@
     }
 
     .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 268px;
+      gap: 24px;
+      align-items: center;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--line);
+    }
+    .hero.no-cover {
+      grid-template-columns: 1fr;
+    }
+    .hero-copy {
       display: flex;
       flex-direction: column;
       gap: 12px;
-      padding-bottom: 28px;
-      border-bottom: 1px solid var(--line);
+    }
+    .hero-cover {
+      position: relative;
+      border-radius: var(--r-lg);
+      overflow: hidden;
+      aspect-ratio: 16 / 9;
+      border: 1px solid rgba(17, 19, 24, 0.1);
+      background: #0d111a;
+      box-shadow: 0 12px 32px rgba(17, 19, 24, 0.1);
+      display: block;
+    }
+    .hero-cover img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 320ms var(--ease);
+    }
+    .hero-cover:hover img {
+      transform: scale(1.04);
+    }
+    .hero-cover-pill {
+      position: absolute;
+      right: 8px;
+      bottom: 8px;
+      padding: 3px 9px;
+      border-radius: var(--r-full);
+      background: rgba(17, 17, 19, 0.72);
+      backdrop-filter: blur(8px);
+      color: #ffffff;
+      font-size: 11px;
+      font-weight: 500;
     }
     .hero-meta {
       display: flex;
@@ -622,7 +666,7 @@
         gap: 6px;
       }
       .toc a.is-active { border-color: transparent; }
-      .compare-grid, .vocab-grid, .meta-grid, .ep-nav { grid-template-columns: 1fr; }
+      .compare-grid, .vocab-grid, .meta-grid, .ep-nav, .hero { grid-template-columns: 1fr; }
       .pattern-row, .tip-row { grid-template-columns: 1fr; gap: 4px; }
       .script-line { grid-template-columns: 1fr; gap: 4px; padding: 12px 16px; }
       .line-idx { margin-left: 6px; }
@@ -662,16 +706,22 @@
 
     <main class="main">
       <section class="hero">
-        <div class="hero-meta">
-          <span class="ep-badge">EP 02</span>
-          <span>2026-09-09</span>
-          <span>·</span>
-          <span>15:16</span>
-          <span>·</span>
-          <span>BV1hSYt6EEWs</span>
+        <div class="hero-copy">
+          <div class="hero-meta">
+            <span class="ep-badge">EP 02</span>
+            <span>2026-09-09</span>
+            <span>·</span>
+            <span>15:16</span>
+            <span>·</span>
+            <span>BV1hSYt6EEWs</span>
+          </div>
+          <h1>听说你什么都知道</h1>
+          <p class="hero-desc">奥利听说丹尼特别聪明，指着电视上的雕像连问他是谁、在哪儿，又打听马克思和恩格斯关系好不好；听完对答如流，从「听说你聪明」变成「你还真聪明」。</p>
         </div>
-        <h1>听说你什么都知道</h1>
-        <p class="hero-desc">奥利听说丹尼特别聪明，指着电视上的雕像连问他是谁、在哪儿，又打听马克思和恩格斯关系好不好；听完对答如流，从「听说你聪明」变成「你还真聪明」。</p>
+        <a class="hero-cover" href="https://www.bilibili.com/video/BV1hSYt6EEWs?p=1" target="_blank" rel="noopener" aria-label="在 B 站观看原片">
+          <img src="./assets/ep02-cover.jpg" alt="第 2 集视频剧照" />
+          <span class="hero-cover-pill">原片 ↗</span>
+        </a>
       </section>
 
       <section id="dialogue" class="section">

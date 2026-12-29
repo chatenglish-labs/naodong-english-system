@@ -3,7 +3,7 @@
  * Build static episode pages and index from episodes/epNN/page.json.
  * Usage: node tools/build-site.mjs
  */
-import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join, resolve } from 'node:path'
 
 const ROOT = resolve(import.meta.dirname, '..')
@@ -198,6 +198,10 @@ for (const entry of readdirSync(EPISODES_DIR, { withFileTypes: true })) {
 
 episodes.sort((a, b) => a.episode - b.episode)
 mkdirSync(DIST_DIR, { recursive: true })
+const ASSETS_DIR = join(SITE_DIR, 'assets')
+if (existsSync(ASSETS_DIR)) {
+  cpSync(ASSETS_DIR, join(DIST_DIR, 'assets'), { recursive: true })
+}
 
 const epTemplate = readFileSync(join(SITE_DIR, 'template.html'), 'utf8')
 const indexTemplate = readFileSync(join(SITE_DIR, 'index-template.html'), 'utf8')
@@ -206,6 +210,12 @@ for (let i = 0; i < episodes.length; i++) {
   const ep = episodes[i]
   const epBadge = `EP ${String(ep.episode).padStart(2, '0')}`
   const vocabCount = ep.vocab.reduce((sum, g) => sum + g.items.length, 0)
+  const heroCoverHtml = ep.cover
+    ? `<a class="hero-cover" href="${esc(ep.source_url)}" target="_blank" rel="noopener" aria-label="在 B 站观看原片">
+          <img src="./${esc(ep.cover)}" alt="第 ${ep.episode} 集视频剧照" />
+          <span class="hero-cover-pill">原片 ↗</span>
+        </a>`
+    : ''
   const html = fill(epTemplate, {
     PAGE_TITLE: `${epBadge} · ${ep.title} · 脑洞部长英语语料`,
     EP_BADGE: epBadge,
@@ -213,6 +223,8 @@ for (let i = 0; i < episodes.length; i++) {
     EP_SLUG: ep.slug,
     EP_TITLE: esc(ep.title),
     EP_SUMMARY: esc(ep.summary),
+    HERO_CLASS: ep.cover ? '' : ' no-cover',
+    HERO_COVER_HTML: heroCoverHtml,
     PUBLISHED_AT: esc(ep.published_at),
     DURATION: esc(ep.duration),
     BVID: esc(ep.bvid),
@@ -255,23 +267,33 @@ const indexCards = [...episodes]
     ]
       .join(' ')
       .toLowerCase()
+    const thumbHtml = ep.cover
+      ? `<img src="./${esc(ep.cover)}" alt="第 ${ep.episode} 集封面" loading="lazy" />`
+      : `<div class="ep-thumb-fallback">
+            <span class="ep-thumb-fallback-num">${epBadge} · ${esc(ep.bvid)}</span>
+            <span class="ep-thumb-fallback-text">${esc(ep.title)}</span>
+          </div>`
     return `
       <a class="ep-card" href="./${esc(ep.slug)}.html" data-ep="${ep.episode}" data-search="${esc(searchIndex)}">
-        <div class="ep-top">
-          <div class="ep-meta">
-            <span class="ep-badge">${epBadge}</span>
-            <span>${esc(ep.published_at)}</span>
-            <span>·</span>
-            <span>${esc(ep.duration)}</span>
+        <div class="ep-thumb">
+          ${thumbHtml}
+          <span class="ep-duration-pill">${esc(ep.duration)}</span>
+        </div>
+        <div class="ep-content">
+          <div class="ep-top">
+            <div class="ep-meta">
+              <span class="ep-badge">${epBadge}</span>
+              <span>${esc(ep.published_at)}</span>
+            </div>
+            <span class="ep-stats">${ep.dialogue.length} 句台词 · ${ep.patterns.length} 组句型 · ${ep.comparisons.length} 对辨析</span>
           </div>
-          <span class="ep-stats">${ep.dialogue.length} 句台词 · ${ep.patterns.length} 组句型 · ${ep.comparisons.length} 对辨析</span>
+          <div class="ep-title-row">
+            <h3 class="ep-title">${esc(ep.title)}</h3>
+            <span class="ep-arrow" aria-hidden="true">→</span>
+          </div>
+          <p class="ep-summary">${esc(ep.summary)}</p>
+          <div class="ep-tags">${tags}</div>
         </div>
-        <div class="ep-title-row">
-          <h3 class="ep-title">${esc(ep.title)}</h3>
-          <span class="ep-arrow" aria-hidden="true">→</span>
-        </div>
-        <p class="ep-summary">${esc(ep.summary)}</p>
-        <div class="ep-tags">${tags}</div>
       </a>`
   })
   .join('\n')
@@ -282,6 +304,8 @@ const indexHtml = fill(indexTemplate, {
   TOTAL_PATTERNS: totalPatterns,
   TOTAL_COMPARISONS: totalComparisons,
   LATEST_SLUG: latest ? esc(latest.slug) : 'index',
+  LATEST_EP: latest ? String(latest.episode) : '',
+  LATEST_URL: latest ? esc(latest.source_url) : '#',
   EPISODE_CARDS_HTML: indexCards,
 })
 writeFileSync(join(DIST_DIR, 'index.html'), indexHtml, 'utf8')
